@@ -289,24 +289,8 @@ async function openCam(){
   }catch(e){msg('Não consegui abrir a câmera. Confira se o Safari tem permissão de câmera e microfone (Ajustes > Safari > Câmera / Microfone).');return}
   msg('');cam.srcObject=stream;cam.play().catch(()=>{});
   show('rec');setMat(0);setPlay(false);
-  await preferExternalMic();
   listMics();startVU();
-  const at=stream.getAudioTracks()[0];
-  let nm=0;try{nm=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='audioinput').length}catch(e){}
-  toast('Microfone: '+(at?at.label||'padrão':'nenhum')+' ('+nm+' encontrado'+(nm==1?'':'s')+')');
-}
-async function preferExternalMic(){
-  try{
-    const ds=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='audioinput'&&d.label);
-    let pick=cfg.mic?ds.find(d=>d.deviceId===cfg.mic):null;
-    if(!pick)pick=ds.find(d=>!/iphone|built.?in|interno|default|padr/i.test(d.label));
-    const cur=stream.getAudioTracks()[0];
-    if(!pick||(cur&&cur.label===pick.label))return;
-    const ns=await navigator.mediaDevices.getUserMedia({audio:{deviceId:{exact:pick.deviceId},echoCancellation:false,noiseSuppression:false,autoGainControl:false}});
-    const nt=ns.getAudioTracks()[0];if(!nt)return;
-    if(cur){stream.removeTrack(cur);cur.stop()}
-    stream.addTrack(nt);
-  }catch(e){}
+  const at=stream.getAudioTracks()[0];toast('Microfone: '+(at?at.label||'padrão':'nenhum'));
 }
 async function listMics(){try{const ds=await navigator.mediaDevices.enumerateDevices();const s=$('#micSel');const cur=cfg.mic||'';
   s.innerHTML='<option value="">Automático</option>';
