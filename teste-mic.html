@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teste de microfone</title>
+<style>body{font-family:-apple-system,system-ui,sans-serif;background:#0e0f12;color:#f4f4f5;padding:20px;max-width:560px;margin:auto}
+button,select{font-size:17px;padding:12px;border-radius:12px;border:1px solid #333;background:#1a1c21;color:#fff;width:100%;margin:6px 0}
+button.p{background:#e11d48;border-color:#e11d48;font-weight:700}#log{font-size:14px;color:#9aa0a6;white-space:pre-wrap}audio{width:100%;margin-top:10px}</style></head>
+<body>
+<h2>Teste de microfone</h2>
+<p>Com a lapela ligada no iPhone, toque nos botões na ordem.</p>
+<button id="b1" class="p">1. Liberar microfone e listar</button>
+<select id="sel"></select>
+<button id="b2" class="p">2. Gravar 5 segundos com o microfone escolhido</button>
+<audio id="au" controls></audio>
+<div id="log"></div>
+<script>
+{
+const L=m=>{document.getElementById('log').textContent+=m+'\n'};
+const sel=document.getElementById('sel');
+document.getElementById('b1').onclick=async()=>{
+  try{const s=await navigator.mediaDevices.getUserMedia({audio:true});L('Microfone padrão: '+s.getAudioTracks()[0].label);s.getTracks().forEach(t=>t.stop());
+  const ds=(await navigator.mediaDevices.enumerateDevices()).filter(d=>d.kind==='audioinput');
+  sel.innerHTML='';ds.forEach(d=>{const o=document.createElement('option');o.value=d.deviceId;o.textContent=d.label||'sem nome';sel.append(o)});
+  L(ds.length+' microfone(s): '+ds.map(d=>d.label).join(' | '));}catch(e){L('Erro: '+e.name+' '+e.message)}
+};
+document.getElementById('b2').onclick=async()=>{
+  try{const s=await navigator.mediaDevices.getUserMedia({audio:sel.value?{deviceId:{exact:sel.value}}:true});
+  L('Gravando com: '+s.getAudioTracks()[0].label);
+  const r=new MediaRecorder(s),ch=[];r.ondataavailable=e=>ch.push(e.data);
+  r.onstop=()=>{s.getTracks().forEach(t=>t.stop());document.getElementById('au').src=URL.createObjectURL(new Blob(ch,{type:r.mimeType}));L('Pronto. Toque no play e escute.')};
+  r.start();setTimeout(()=>r.stop(),5000);}catch(e){L('Erro: '+e.name+' '+e.message)}
+};
+}
+</script></body></html>
