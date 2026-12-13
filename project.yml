@@ -1,0 +1,26 @@
+name: Gravador
+options:
+  bundleIdPrefix: com.brunobraz
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  Gravador:
+    type: application
+    platform: iOS
+    sources: [ios/Gravador]
+    info:
+      path: ios/Gravador/Info.plist
+      properties:
+        CFBundleDisplayName: Gravador
+        UILaunchScreen: {}
+        NSCameraUsageDescription: Para gravar seus videos.
+        NSMicrophoneUsageDescription: Para gravar o audio da lapela.
+        NSPhotoLibraryAddUsageDescription: Para salvar os videos na galeria.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        UIRequiresFullScreen: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.brunobraz.gravador
+        CODE_SIGNING_ALLOWED: "NO"
+        TARGETED_DEVICE_FAMILY: "1"
+        SWIFT_VERSION: "5.0"
