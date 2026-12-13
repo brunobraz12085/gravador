@@ -283,8 +283,9 @@ async function openCam(){
   try{
     if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}
     const vc={facingMode:'user',width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}};
-    try{stream=await navigator.mediaDevices.getUserMedia({video:vc,audio:cfg.mic?{deviceId:{exact:cfg.mic}}:true})}
-    catch(e){if(!cfg.mic)throw e;cfg.mic='';LS.set('cfg',cfg);stream=await navigator.mediaDevices.getUserMedia({video:vc,audio:true})}
+    const ac0={echoCancellation:false,noiseSuppression:false,autoGainControl:false};
+    try{stream=await navigator.mediaDevices.getUserMedia({video:vc,audio:cfg.mic?Object.assign({deviceId:{exact:cfg.mic}},ac0):ac0})}
+    catch(e){cfg.mic='';LS.set('cfg',cfg);stream=await navigator.mediaDevices.getUserMedia({video:vc,audio:true})}
   }catch(e){msg('Não consegui abrir a câmera. Confira se o Safari tem permissão de câmera e microfone (Ajustes > Safari > Câmera / Microfone).');return}
   msg('');cam.srcObject=stream;cam.play().catch(()=>{});
   show('rec');setMat(0);setPlay(false);
