@@ -381,7 +381,12 @@ function renderOuts(){
     const mb=files.reduce((a,f)=>a+f.size,0)/1048576;
     const r=document.createElement('div');r.className='res';
     const h=document.createElement('b');h.textContent=(k==='v'?'Em pé (Reels/TikTok)':'Deitado (YouTube)')+' · '+(files.length>1?files.length+' partes · ':'1 vídeo · ')+mb.toFixed(0)+' MB';
-    const vid=document.createElement('video');vid.controls=true;vid.playsInline=true;vid.src=URL.createObjectURL(files[0]);
+    const vid=document.createElement('video');vid.controls=true;vid.playsInline=true;
+    const urls=files.map(f=>URL.createObjectURL(f));let pi=0;vid.src=urls[0];
+    const pl=document.createElement('small');pl.className='mut';
+    const setP=()=>{pl.textContent=files.length>1?' Assistindo parte '+(pi+1)+' de '+files.length+' (passa sozinho pra próxima)':''};setP();
+    vid.onended=()=>{if(pi<urls.length-1){pi++;vid.src=urls[pi];setP();vid.play().catch(()=>{})}else{pi=0;vid.src=urls[0];setP()}};
+    h.append(pl);
     const row=document.createElement('div');row.className='row';
     const b1=document.createElement('button');b1.className='pri';b1.textContent=files.length>1?'Salvar as partes separadas':'Salvar vídeo';b1.onclick=()=>shareFiles(files);
     row.append(b1);r.append(h,vid,row);box.append(r);
