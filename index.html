@@ -37,6 +37,7 @@ textarea{width:100%;min-height:32vh;background:var(--card);color:var(--fg);borde
 #segs{background:rgba(0,0,0,.45);padding:6px 10px;border-radius:10px}#segs:empty{display:none}
 #clock.live{background:var(--ac)}#clock.pz{background:#b45309}
 #pz{position:absolute;right:16px;top:calc(env(safe-area-inset-top) + 8px);font-size:13px;background:var(--ac);padding:3px 8px;border-radius:8px;display:none}
+#vu{position:absolute;left:12px;right:12px;top:calc(var(--tph,38%) + 46px);height:6px;background:rgba(255,255,255,.25);border-radius:3px;overflow:hidden}#vu i{display:block;height:100%;width:0;background:#22c55e}
 #mini{position:absolute;right:10px;bottom:150px;width:26vw;max-width:150px;border:2px solid rgba(255,255,255,.6);border-radius:8px;overflow:hidden;background:#000}
 #mini canvas{display:block;width:100%;height:auto}
 #miniH{position:absolute;left:10px;bottom:150px;width:40vw;max-width:240px;border:2px solid rgba(255,255,255,.6);border-radius:8px;overflow:hidden;background:#000}
@@ -77,6 +78,8 @@ textarea{width:100%;min-height:32vh;background:var(--card);color:var(--fg);borde
   <label class="opt"><span>Tamanho da letra</span><input id="fs" type="range" min="18" max="56" step="2"><b id="fsV"></b></label>
   <label class="opt"><span>Altura do texto</span><input id="th" type="range" min="20" max="60" step="2"><b id="thV"></b></label>
   <label class="opt"><span>Fundo do texto</span><input id="to" type="range" min="0" max="90" step="5"><b id="toV"></b></label>
+  <label class="opt"><span>Microfone</span><select id="micSel"><option value="">Automático</option></select></label>
+  <p class="mut">Ligue o microfone de lapela <b>antes</b> de tocar em "Abrir câmera". Se ele não aparecer na lista, toque em Abrir câmera uma vez, volte e escolha.</p>
   <label class="opt"><span>Espelhar na tela</span><input id="mir" type="checkbox" style="width:24px;height:24px"><b></b></label>
   <p class="mut">O espelho é só na tela. O vídeo salvo sai sempre do lado certo.</p>
 
@@ -91,6 +94,7 @@ textarea{width:100%;min-height:32vh;background:var(--card);color:var(--fg);borde
   <div id="tp"><div id="tpIn"></div></div>
   <div id="pz">TEXTO PARADO</div>
   <div id="info"><div class="t" id="mTit"></div><div id="segs"></div><div id="clock">00:00</div></div>
+  <div id="vu"><i></i></div>
   <div id="mini"><small>como vai sair</small></div>
   <div id="cd"></div><div id="toast"></div>
   <div id="ctl">
@@ -204,6 +208,7 @@ $('#mir').addEventListener('change',e=>{cfg.mir=e.target.checked;applyCfg()});
 $('#lv').addEventListener('change',e=>{cfg.lv=e.target.value;applyCfg()});
 $('#lh').addEventListener('change',e=>{cfg.lh=e.target.value;applyCfg()});
 applyCfg();
+$('#micSel').addEventListener('change',e=>{cfg.mic=e.target.value;LS.set('cfg',cfg)});
 
 /* ---------- montagem das telas (em pé e deitado) ---------- */
 const cam=$('#cam');
@@ -276,11 +281,23 @@ async function openCam(){
   renderMats();
   if(!pauta.length){msg('Cole pelo menos uma matéria na pauta.');return}
   try{
-    if(!stream)stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user',width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}},audio:true});
+    if(stream){stream.getTracks().forEach(t=>t.stop());stream=null}
+    const vc={facingMode:'user',width:{ideal:1920},height:{ideal:1080},frameRate:{ideal:30}};
+    try{stream=await navigator.mediaDevices.getUserMedia({video:vc,audio:cfg.mic?{deviceId:{exact:cfg.mic}}:true})}
+    catch(e){if(!cfg.mic)throw e;cfg.mic='';LS.set('cfg',cfg);stream=await navigator.mediaDevices.getUserMedia({video:vc,audio:true})}
   }catch(e){msg('Não consegui abrir a câmera. Confira se o Safari tem permissão de câmera e microfone (Ajustes > Safari > Câmera / Microfone).');return}
   msg('');cam.srcObject=stream;cam.play().catch(()=>{});
   show('rec');setMat(0);setPlay(false);
+  listMics();startVU();
+  const at=stream.getAudioTracks()[0];toast('Microfone: '+(at?at.label||'padrão':'nenhum'));
 }
+async function listMics(){try{const ds=await navigator.mediaDevices.enumerateDevices();const s=$('#micSel');const cur=cfg.mic||'';
+  s.innerHTML='<option value="">Automático</option>';
+  ds.filter(d=>d.kind==='audioinput').forEach((d,i)=>{const o=document.createElement('option');o.value=d.deviceId;o.textContent=d.label||('Microfone '+(i+1));s.append(o)});
+  s.value=cur;if(s.value!==cur)s.value=''}catch(e){}}
+let vuAC=null;
+function startVU(){try{if(vuAC)vuAC.close();vuAC=new (window.AudioContext||window.webkitAudioContext)();const an=vuAC.createAnalyser();an.fftSize=512;vuAC.createMediaStreamSource(stream).connect(an);const d=new Uint8Array(an.fftSize),bar=$('#vu i');
+  (function f(){if(!vuAC||vuAC.state==='closed')return;an.getByteTimeDomainData(d);let m=0;for(const v of d)m=Math.max(m,Math.abs(v-128));bar.style.width=Math.min(100,m*1.2)+'%';requestAnimationFrame(f)})()}catch(e){}}
 async function keepAwake(on){try{if(on&&navigator.wakeLock)wake=await navigator.wakeLock.request('screen');else if(wake){await wake.release();wake=null}}catch(e){}}
 function saveMeta(done){dbMeta({mime,events,dropped,done:!!done})}
 function updClock(){$('#clock').textContent=fmt(elapsed())}
@@ -486,6 +503,7 @@ dbOpen().then(async()=>{
   renderMats();
 });
 renderMats();uiState();requestAnimationFrame(compose);
+try{navigator.mediaDevices.addEventListener('devicechange',()=>listMics())}catch(e){}
 }
 </script>
 </body>
