@@ -1,80 +1,76 @@
-FONTES DA PAUTA - 13/12/2026
-Obs.: não achei notícia nova e confirmada de Inhumas nas últimas 48h. A pauta puxa Goiás e Brasil e cita Inhumas na opinião.
+FONTES DA PAUTA - gerada em 13/12/2026 (noite), para gravar em 14/12
+Obs.: não achei notícia nova e confirmada de Inhumas nas últimas 48h. Inhumas aparece só na opinião da matéria 2 (Goiânia e região metropolitana).
 
 ==================================================
-MATÉRIA 1 - Alego quer auxílio-alimentação em dobro
+MATÉRIA 1 - Tarifa zero pode custar R$ 20,8 bi
 ==================================================
 Links:
-- O Hoje (09/12/2026): https://ohoje.com/2026/12/09/assembleia-legislativa-de-goias-tenta-liberar-pagamento-extra-a-servidores/
-Atenção: antes de gravar, veja se o TJGO já decidiu o pedido da Alego. A reportagem não informa o valor total do pagamento.
+- SouBrasília, PEC 18/2026, custo do governo x custo da NTU: https://soubrasilia.com/pec-18-2026-tarifa-zero-fins-de-semana-r-12-bilhoes-emendas-custo-ntu-df-domingos/
+- Terra, estimativa de R$ 20 bi da associação: https://www.terra.com.br/economia/tarifa-zero-de-onibus-proposta-por-lula-aos-fins-de-semana-tem-custo-de-r-20-bi-estima-associacao,839510e2a48cde367ea75916689d28a5t8p7yt8a.html
+- Jornal Opção (09/12/2026), Mabel questiona o financiamento: https://www.jornalopcao.com.br/ultimas-noticias/mabel-questiona-financiamento-da-tarifa-zero-no-transporte-coletivo-e-teme-que-conta-sobre-para-os-municipios-903730/
+- O Hoje (08/12/2026), prefeitos goianos no Senado: https://ohoje.com/2026/12/08/no-senado-prefeitos-goianos-pressionam-por-mais-recursos-para-municipios/
 Vídeo para procurar:
-- TV Alego / YouTube da Alego: sessões de dezembro. Corte de 10 a 15s de qualquer fala sobre o auxílio-alimentação ou sobre a autonomia do Legislativo.
-- Se não achar nada, use imagens de fachada e plenário da Alego (TV Alego).
+- TV Senado, sessão de debates com prefeitos (Frente Nacional de Prefeitas e Prefeitos), 08/12/2026: corte da fala de Sandro Mabel sobre transporte e "fonte segura".
 Fotos:
-- Fachada ou plenário da Alego (portal.al.go.leg.br, galeria de fotos) -> alego-plenario.jpg
-- Presidente da Alego, Bruno Peixoto (foto oficial da Alego) -> bruno-peixoto.jpg
+- Sandro Mabel (goiania.go.gov.br, foto oficial) -> sandro-mabel.jpg
+- Ônibus do transporte coletivo da Grande Goiânia (goias.gov.br/metrobus ou Agência Brasil) -> onibus-goiania.jpg
 
 ==================================================
-MATÉRIA 2 - Teto de R$ 954 milhões para comissionados
+MATÉRIA 2 - Mabel quer empréstimo de R$ 590 milhões
 ==================================================
 Links:
-- O Hoje (02/12/2026), aprovação relâmpago: https://ohoje.com/2026/12/02/com-tramitacao-relampago-alego-aprova-reforma-administrativa-de-daniel/
-- O Hoje (01/12/2026), reforma e o PL na base: https://ohoje.com/2026/12/01/reforma-administrativa-muda-secretariado-extingue-pasta-e-abre-caminho-para-pl-na-base-do-governo-em-goias/
+- Jornal Opção (11/12/2026): https://www.jornalopcao.com.br/ultimas-noticias/mabel-diz-que-goiania-tera-de-devolver-r-200-milhoes-se-camara-barrar-remanejamento-e-que-marginal-botafogo-fica-sem-obras-se-emprestimo-for-rejeitado-904200/
+Atenção: antes de gravar, veja se a Câmara de Goiânia já votou os dois projetos em plenário.
 Vídeo para procurar:
-- TV Alego, sessões extraordinárias de 01 e 02/12/2026: corte do momento da votação final ou do pedido de vista de Eduardo Prado e Antônio Gomide.
-- Daniel Vilela falando da reforma (YouTube do Governo de Goiás ou entrevistas da TV Anhanguera): 10 a 15s.
+- YouTube da Câmara Municipal de Goiânia: votação na CCJ dos projetos de crédito (BNDES e remanejamento do Banco do Brasil). Corte de algum vereador da oposição perguntando sobre o superávit.
+- Entrevista de Mabel sobre a "devolução de R$ 200 milhões" (TV Anhanguera, Sagres ou canais da Prefeitura).
 Fotos:
-- Governador Daniel Vilela (goias.gov.br, foto oficial) -> daniel-vilela.jpg
-- Gean Carvalho (goias.gov.br, foto oficial da Secretaria-Geral de Governo) -> gean-carvalho.jpg
-- Deputado Delegado Eduardo Prado (foto oficial da Alego) -> eduardo-prado.jpg
-- Deputado Antônio Gomide (foto oficial da Alego) -> antonio-gomide.jpg
+- Reaproveitar sandro-mabel.jpg
+- Fachada da Câmara Municipal de Goiânia (goiania.go.leg.br) -> camara-goiania.jpg
+- Ex-prefeito Rogério Cruz (foto oficial da Prefeitura, arquivo 2024) -> rogerio-cruz.jpg
 
 ==================================================
-MATÉRIA 3 - Déficit de R$ 2,94 bi: "Não existe rombo"
+MATÉRIA 3 - R$ 57,5 bi em emendas no Orçamento
 ==================================================
 Links:
-- Jornal Opção (10/12/2026): https://www.jornalopcao.com.br/politica/revisao-da-ldo-gera-debate-na-alego-secretaria-da-economia-explica-projecao-de-deficit-e-afirma-que-nao-existe-rombo-904086/
-- O Popular (revisão da LDO avança na Comissão Mista): https://opopular.com.br/politica/revis-o-da-ldo-para-deficit-de-r-3-bilh-es-em-2026-avanca-na-comiss-o-mista-1.3490116
+- Agência Brasil (26/11/2026): https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/cmo-aprova-relatorio-do-orcamento-de-2027-com-corte-de-r-209-bilhoes
+- Exame: https://exame.com/economia/cmo-aprova-orcamento-de-2027-com-corte-de-r-209-bilhoes-para-emendas-parlamentares/
+- Agência Câmara, calendário da LOA 2027: https://www.camara.leg.br/noticias/1315797-orcamento-de-2027-deve-ser-votado-ate-o-dia-17-de-dezembro
+Atenção: a votação do relatório final pode acontecer nesta semana. Confira se os números mudaram.
 Vídeo para procurar:
-- TV Alego, reunião da Comissão Mista de 10/12/2026 sobre o PL 1062/2026: corte da fala de Eduardo Prado ("preocupante") ou de Antônio Gomide ("Precisamos saber qual é, realmente, o investimento desse dinheiro").
+- TV Senado / TV Câmara: reunião da Comissão Mista de Orçamento que aprovou o relatório preliminar (fim de novembro). Corte do senador Eduardo Braga explicando o corte de R$ 2,09 bi.
 Fotos:
-- Secretária da Economia, Renata Lacerda Noleto (goias.gov.br/economia, foto oficial) -> renata-lacerda-noleto.jpg
-- Deputado Talles Barreto, líder do governo (foto oficial da Alego) -> talles-barreto.jpg
-- Reaproveitar eduardo-prado.jpg e antonio-gomide.jpg
+- Senador Eduardo Braga (Agência Senado) -> eduardo-braga.jpg
+- Plenário do Congresso / Comissão Mista de Orçamento (Agência Senado ou Agência Câmara) -> cmo-orcamento.jpg
 
 ==================================================
-MATÉRIA 4 - Imposto de 5% chega na LCI e LCA
+MATÉRIA 4 - Lula: "acabando com os altos salários"
 ==================================================
 Links:
-- Seu Dinheiro (11/12/2026): https://www.seudinheiro.com/2026/economia/camara-aprova-projeto-que-taxa-big-techs-bancos-e-titulos-hoje-isentos-texto-vai-a-sancao-rejk/
-- O Hoje (10/12/2026), resumo do pacote: https://ohoje.com/2026/12/10/congresso-aprova-em-1a-votacao-novo-ajuste-fiscal-com-gatilhos-de-gastos-e-taxacoes/
-- Reforma Tributária: https://www.reformatributaria.com/camara-aprova-irrf-de-5-sobre-lci-lca-cide-sobre-big-techs-e-25-de-csll-sobre-bancos/
-Atenção: confira antes de gravar se Lula já sancionou ou vetou algum trecho.
+- O Sul (13/12/2026): https://www.osul.com.br/projeto-de-combate-aos-supersalarios-deve-chegar-ao-congresso-nesta-segunda/
+- RD Liberdade (mesma matéria): https://www.rdliberdade.com.br/projeto-de-combate-aos-supersalarios-deve-chegar-ao-congresso-nesta-segunda/
+Atenção: se o projeto for enviado na segunda antes da gravação, atualize com o que o texto diz de verdade.
 Vídeo para procurar:
-- TV Câmara (YouTube "Câmara dos Deputados"), sessão de 10 para 11/12/2026: corte do resultado da votação do projeto do pacote fiscal.
-- Senado: fala do relator Renan Filho, "a cobrança seria 22,5%" (TV Senado).
+- Live de Lula com o deputado André Janones (canais do Lula ou do Janones no YouTube/Instagram): corte do trecho "Se prepare que eu vou mandar essa segunda-feira..." até "acabando com os altos salários desse país".
+- Fala do ministro Dario Durigan sobre penduricalhos (canal do Ministério da Fazenda / TV Brasil).
 Fotos:
-- Presidente Lula (Agência Brasil / Planalto, foto oficial) -> lula.jpg
-- Senador Renan Filho (Agência Senado) -> renan-filho.jpg
-- Ministro do Planejamento, Bruno Moretti (Agência Brasil / gov.br) -> bruno-moretti.jpg
+- Presidente Lula (Agência Brasil / Planalto) -> lula.jpg
+- Ministro da Fazenda Dario Durigan (gov.br/fazenda ou Agência Brasil) -> dario-durigan.jpg
+- Deputado André Janones (camara.leg.br) -> andre-janones.jpg
 
 ==================================================
-MATÉRIA 5 (BOMBA DO DIA) - PEC libera doação de empresas sem teto
+MATÉRIA 5 (BOMBA DO DIA) - Posse de Lula com 38 shows
 ==================================================
 Links:
-- ND Mais (11/12/2026), a queda das travas: https://ndmais.com.br/politica/empresas-campanhas-eleitorais-senado-fundao/
-- Congresso em Foco (11/12/2026), destaques e placares: https://www.congressoemfoco.com.br/noticia/132392/camara-rejeita-destaques-e-pec-do-ajuste-fiscal-sera-promulgada-hoje
-- O Tempo (11/12/2026), 2º turno, 362 a 121: https://www.otempo.com.br/politica/congresso/2026/12/11/camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-texto-segue-para-a-promulgacao
-- NC News, teto de cerca de R$ 1,5 bi que caiu: https://ncnews.com.br/2026/12/11/pec-do-ajuste-fiscal/
-- Mix Vale (12/12/2026), promulgação: https://www.mixvale.com.br/2026/12/12/congresso-promulga-pec-que-volta-a-permitir-doacoes-de-empresas/
-- ISTOÉ: https://istoe.com.br/camara-aprova-doacoes-empresas-campanhas-eleitorais
+- TV Sim Brasil (13/12/2026), quem paga a conta: https://tvsimbrasil.com.br/df/brasilia/politica/noticia/2026/12/13/quem-paga-conta-megaestrutura-posse-lula
+- Jornal do Comércio, R$ 15 milhões para o MinC e lista dos shows: https://www.jornaldocomercio.com/politica/2026/12/1273892-como-sera-a-posse-de-lula-data-horarios-cerimonia-subida-da-rampa-e-shows.html
+- CNN Brasil (09/12/2026), dinheiro público e patrocínio: https://www.cnnbrasil.com.br/politica/shows-da-posse-de-lula-serao-custeados-por-dinheiro-publico-e-patrocinio/
+- ND Mais (09/12/2026), ônibus gratuitos no DF em 5 e 6/1: https://ndmais.com.br/politica/janjapalooza-posse-lula-2027-dinheiro-publico-roger-waters/
+- Band: https://www.band.com.br/politica/shows-da-posse-de-lula-serao-pagos-com-dinheiro-publico-e-patrocinio-privado
 Vídeo para procurar:
-- TV Câmara, sessão de 11/12/2026: corte do resultado do destaque sobre doações de empresas (212 votos, faltaram para os 308). E corte de Mauro Benevides Filho (União-CE) defendendo a mudança.
-- TV Senado: sessão de promulgação da PEC 26/2026 (11/12, às 17h).
-- TV Senado: Camilo Santana (PT-CE) dizendo que a volta das doações "é uma compensação".
+- Vídeo da Janja anunciando as atrações (redes oficiais da primeira-dama ou do Planalto, 12/12/2026): corte de 10s.
+- Imagens da festa da posse de 2023 na Esplanada (TV Brasil) para comparação.
 Fotos:
-- Hugo Motta, presidente da Câmara (camara.leg.br, foto oficial) -> hugo-motta.jpg
-- Davi Alcolumbre, presidente do Senado (Agência Senado) -> davi-alcolumbre.jpg
-- Camilo Santana, relator no Senado (Agência Senado) -> camilo-santana.jpg
-- Mauro Benevides Filho, relator na Câmara (camara.leg.br) -> mauro-benevides-filho.jpg
-- Plenário da Câmara no dia da votação (Agência Câmara / Agência Brasil) -> plenario-camara-pec.jpg
+- Presidente Lula (reaproveitar lula.jpg)
+- Primeira-dama Janja Lula da Silva (Agência Brasil / Planalto, foto oficial) -> janja.jpg
+- Esplanada dos Ministérios / Congresso Nacional (Agência Brasil) -> esplanada.jpg

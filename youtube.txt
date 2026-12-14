@@ -1,12 +1,12 @@
-YOUTUBE - 13/12/2026
-Matéria principal: PEC do ajuste fiscal libera de novo doação de empresas para campanhas, sem teto geral.
+YOUTUBE - pauta gerada em 13/12/2026 (noite)
+Matéria principal: festa da posse de Lula com 38 shows, paga com dinheiro público e patrocínio, sem custo total divulgado.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Congresso libera dinheiro de empresa pra campanha, e sem teto!
-2. Imposto novo pra você, doação de empresa pra eles. Entenda a PEC
-3. Proibido desde 2015, voltou: empresa pode bancar campanha de novo
+1. Posse de Lula terá 38 shows com dinheiro público. Quanto custa?
+2. Imposto novo pra você, festival de 38 shows na posse de Lula
+3. A festa da posse de Lula já tem 38 shows, mas a conta ninguém mostra
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,24 +14,24 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use as duas fotos anexadas como rostos recortados, com contorno branco grosso: Hugo Motta recortado no lado esquerdo e Davi Alcolumbre recortado no lado direito, separados, sem interagir, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, uma urna eletrônica com uma maleta cheia de notas de dinheiro saindo de dentro. Fundo vermelho escuro com textura de jornal. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "EMPRESA PAGA CAMPANHA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use as duas fotos anexadas como rostos recortados com contorno branco grosso: Lula recortado no lado esquerdo e Janja recortada no lado direito, separados e sem interagir, claramente como montagem ilustrativa e não como uma cena real. No centro, um palco de show com luzes e caixas de som, e uma nota fiscal gigante com um ponto de interrogação vermelho. Fundo escuro com holofotes. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "QUEM PAGA A FESTA".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo e azul escuro), alto contraste. Use as fotos anexadas como rostos recortados com contorno amarelo: Camilo Santana no canto esquerdo e Mauro Benevides Filho no canto direito, separados, claramente como ilustração e não como uma cena real. No centro, um cadeado aberto e quebrado em cima de um cofre cheio de dinheiro, com a fachada do Congresso Nacional desfocada ao fundo. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "VOLTOU SEM TETO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, metade esquerda em fundo cinza e metade direita em fundo vermelho vivo, cores saturadas. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco, claramente como ilustração. No lado esquerdo, uma carteira vazia com moedas caindo, simbolizando o imposto do cidadão. No lado direito, abaixo do rosto, um palco de show com confete. Texto grande em branco com contorno preto, escrito exatamente assim: "38 SHOWS".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, metade esquerda em fundo azul e metade direita em fundo vermelho, cores saturadas. Use as fotos anexadas como rostos recortados: Lula no lado esquerdo e Hugo Motta no lado direito, separados pela divisão das cores, claramente como montagem ilustrativa e não como cena real. No lado esquerdo, um cofrinho de porco rachado com a etiqueta "LCI" e moedas caindo. No lado direito, uma urna eletrônica com notas de dinheiro. Texto grande em branco com contorno preto, escrito exatamente assim: "IMPOSTO PRA VOCÊ".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul escuro e amarelo). Use a foto anexada da Janja como rosto recortado no lado esquerdo, com contorno amarelo, claramente como montagem ilustrativa. No lado direito, a Esplanada dos Ministérios em Brasília com um palco iluminado e fogos, e um cifrão gigante dourado em cima do palco. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "FESTA COM SEU DINHEIRO".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-O Congresso promulgou a PEC do ajuste fiscal, e dentro dela voltou uma coisa proibida pelo STF desde 2015: a doação de empresas para campanhas eleitorais. A Câmara ainda derrubou as duas travas que o Senado tinha posto, o gatilho fiscal e o teto geral de cerca de R$ 1,5 bilhão. Na mesma semana, o pacote do governo Lula criou IR de 5% sobre LCI, LCA e outros investimentos que eram isentos.
+A posse de Lula, no dia 5 de janeiro, vai ter 38 shows na Esplanada dos Ministérios, pagos com dinheiro público e patrocínio de empresas. O custo total não foi divulgado, e o governo destinou R$ 15 milhões ao Ministério da Cultura que podem ser usados na festa. Tudo isso na mesma semana em que o Congresso aprovou imposto novo.
 
-Em Goiás: a Alego tenta pagar auxílio-alimentação em dobro aos servidores mesmo depois de decisão contrária na Justiça, a reforma administrativa de Daniel Vilela passou em dois dias com teto de R$ 954 milhões para comissionados, e a meta das contas do Estado virou um déficit de R$ 2,94 bilhões.
+Também no vídeo: a tarifa zero aos fins de semana, que o governo calcula em R$ 12 bilhões e o setor em até R$ 20,8 bilhões. O empréstimo de até R$ 590 milhões que Sandro Mabel quer para Goiânia. As emendas de até R$ 57,5 bilhões no Orçamento de 2027. E a promessa de Lula contra os supersalários.
 
-Fontes: O Hoje, Jornal Opção, Seu Dinheiro, Congresso em Foco, O Tempo, ND Mais e ISTOÉ. Inscreva-se e ative o sininho.
+Fontes: TV Sim Brasil, Jornal do Comércio, CNN Brasil, Agência Brasil, Jornal Opção, O Hoje, SouBrasília e O Sul. Inscreva-se e ative o sininho.
 
 ==================================================
 HASHTAGS
 ==================================================
-#FalaBrunoBraz #Inhumas #Goias #PolíticaGoiana #Congresso #PECdoAjusteFiscal #Fundão #FinanciamentoDeCampanha #LCI #LCA #Impostos #Alego #DanielVilela #Lula #HugoMotta
+#FalaBrunoBraz #Inhumas #Goias #Goiania #PosseDeLula #Lula #Janja #DinheiroPublico #TarifaZero #SandroMabel #Orcamento2027 #Emendas #Supersalarios #Brasilia #Politica
