@@ -16,7 +16,12 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
     @Published var status = ""
 
     func start() {
-        if configured { DispatchQueue.global().async { self.session.startRunning() }; return }
+        if configured {
+            let s = AVAudioSession.sharedInstance()
+            if let ext = s.availableInputs?.first(where: { $0.portType != .builtInMic }) { try? s.setPreferredInput(ext) } else { try? s.setPreferredInput(nil) }
+            DispatchQueue.global().async { self.session.startRunning(); DispatchQueue.main.async { self.updateMic() } }
+            return
+        }
         configured = true
         let s = AVAudioSession.sharedInstance()
         try? s.setCategory(.playAndRecord, mode: .videoRecording, options: [.allowBluetooth, .defaultToSpeaker])
@@ -262,6 +267,7 @@ struct ContentView: View {
     @State var idx = 0
     @State var off: CGFloat = 0
     @State var rolando = false
+    @State var dragUlt: CGFloat = 0
     let tick = Timer.publish(every: 1.0/30, on: .main, in: .common).autoconnect()
 
     @State var baixando = false
@@ -342,6 +348,10 @@ struct ContentView: View {
                             .offset(y: -off)
                     }
                     .frame(height: UIScreen.main.bounds.height * 0.36).clipped()
+                    .contentShape(Rectangle())
+                    .gesture(DragGesture(minimumDistance: 6)
+                        .onChanged { v in let d = v.translation.height - dragUlt; dragUlt = v.translation.height; off = max(0, off - d) }
+                        .onEnded { _ in dragUlt = 0 })
                     .onTapGesture { rolando.toggle() }
                     HStack {
                         Text("\(min(idx + 1, mats.count))/\(mats.count) · trechos: \(cam.parts.count + (cam.recording ? 1 : 0))" + (rolando ? "" : " · TEXTO PARADO"))
