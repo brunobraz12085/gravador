@@ -102,7 +102,11 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
         }
     }
     static let fundoURL = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("fundo.img")
-    func trocaFundo(_ url: URL, mats: [String], ev: [(t: Double, i: Int)]) {
+    func trocaFundo(_ url: URL, mats: [String], ev: [(t: Double, i: Int)], tentativa: Int = 1) {
+        DispatchQueue.main.async { UIApplication.shared.isIdleTimerDisabled = true }
+        if session.isRunning { session.stopRunning() }
+        var bgTask: UIBackgroundTaskIdentifier = .invalid
+        bgTask = UIApplication.shared.beginBackgroundTask { UIApplication.shared.endBackgroundTask(bgTask) }
         let fundoOn = UserDefaults.standard.bool(forKey: "fundoOn"), matOn = UserDefaults.standard.bool(forKey: "matOn"), matBaixo = UserDefaults.standard.bool(forKey: "matBaixo")
         let asset = AVURLAsset(url: url)
         guard let vt = asset.tracks(withMediaType: .video).first else { return }
@@ -162,9 +166,16 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
         guard let ex = AVAssetExportSession(asset: asset, presetName: AVAssetExportPresetHighestQuality) else { return }
         ex.videoComposition = comp; ex.outputURL = out; ex.outputFileType = .mov
         ex.exportAsynchronously {
+            defer { UIApplication.shared.endBackgroundTask(bgTask) }
             guard ex.status == .completed else {
-                DispatchQueue.main.async { self.status = "Erro no fundo (o original foi salvo): \(ex.error?.localizedDescription ?? "")" }; return
+                if tentativa < 3 {
+                    DispatchQueue.main.async { self.status = "Interrompido, tentando de novo (\(tentativa + 1)/3)..." }
+                    DispatchQueue.global().asyncAfter(deadline: .now() + 1) { self.trocaFundo(url, mats: mats, ev: ev, tentativa: tentativa + 1) }
+                    return
+                }
+                DispatchQueue.main.async { UIApplication.shared.isIdleTimerDisabled = false; self.status = "Erro no video final (o original foi salvo): \(ex.error?.localizedDescription ?? "")"; DispatchQueue.global().async { self.session.startRunning() } }; return
             }
+            DispatchQueue.main.async { UIApplication.shared.isIdleTimerDisabled = false; DispatchQueue.global().async { self.session.startRunning() } }
             PHPhotoLibrary.shared().performChanges({
                 PHAssetChangeRequest.creationRequestForAssetFromVideo(atFileURL: out)
             }) { ok, _ in DispatchQueue.main.async { self.status = ok ? "Pronto! Original + video final salvos na galeria" : "Erro ao salvar o fundo" } }
