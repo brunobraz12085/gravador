@@ -1,6 +1,9 @@
 import SwiftUI
 import AVFoundation
 import Photos
+import PhotosUI
+import Vision
+import CoreImage
 
 @main struct GravadorApp: App { var body: some Scene { WindowGroup { ContentView() } } }
 
@@ -78,9 +81,56 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
         ex.outputURL = out; ex.outputFileType = .mov
         ex.exportAsynchronously {
             DispatchQueue.main.async {
-                if ex.status == .completed { self.save(out, n: urls.count); urls.forEach { try? FileManager.default.removeItem(at: $0) }; self.parts.removeAll() }
+                if ex.status == .completed { self.save(out, n: urls.count); if UserDefaults.standard.bool(forKey: "fundoOn") { self.trocaFundo(out) }; urls.forEach { try? FileManager.default.removeItem(at: $0) }; self.parts.removeAll() }
                 else { self.status = "Erro ao juntar: \(ex.error?.localizedDescription ?? "")" }
             }
+        }
+    }
+    static let fundoURL = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("fundo.img")
+    func trocaFundo(_ url: URL) {
+        let asset = AVURLAsset(url: url)
+        guard let vt = asset.tracks(withMediaType: .video).first else { return }
+        DispatchQueue.main.async { self.status = "Trocando o fundo... aguarde, pode demorar uns minutos" }
+        let t = vt.preferredTransform
+        let sz = vt.naturalSize.applying(t); let W = abs(sz.width), H = abs(sz.height)
+        let ext = CGRect(x: 0, y: 0, width: W, height: H)
+        var bg = CIImage(color: CIColor(red: 0.05, green: 0.12, blue: 0.28)).cropped(to: ext)
+        if let d = try? Data(contentsOf: Camera.fundoURL), let i = CIImage(data: d, options: [.applyOrientationProperty: true]) {
+            let s = max(W / i.extent.width, H / i.extent.height)
+            let sc = i.transformed(by: CGAffineTransform(scaleX: s, y: s))
+            bg = sc.transformed(by: CGAffineTransform(translationX: -sc.extent.minX - (sc.extent.width - W) / 2, y: -sc.extent.minY - (sc.extent.height - H) / 2)).cropped(to: ext)
+        }
+        let req = VNGeneratePersonSegmentationRequest()
+        req.qualityLevel = .balanced
+        req.outputPixelFormat = kCVPixelFormatType_OneComponent8
+        let comp = AVMutableVideoComposition(asset: asset) { r in
+            var src = r.sourceImage
+            if src.extent.size != ext.size {
+                src = src.transformed(by: t)
+                src = src.transformed(by: CGAffineTransform(translationX: -src.extent.minX, y: -src.extent.minY))
+            }
+            var outImg = src
+            let hd = VNImageRequestHandler(ciImage: src, options: [:])
+            if (try? hd.perform([req])) != nil, let mb = req.results?.first?.pixelBuffer {
+                var mask = CIImage(cvPixelBuffer: mb)
+                mask = mask.transformed(by: CGAffineTransform(scaleX: W / mask.extent.width, y: H / mask.extent.height))
+                if let f = CIFilter(name: "CIBlendWithMask", parameters: [kCIInputImageKey: src, kCIInputBackgroundImageKey: bg, kCIInputMaskImageKey: mask]), let o = f.outputImage {
+                    outImg = o.cropped(to: ext)
+                }
+            }
+            r.finish(with: outImg, context: nil)
+        }
+        comp.renderSize = CGSize(width: W, height: H)
+        let out = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".mov")
+        guard let ex = AVAssetExportSession(asset: asset, presetName: AVAssetExportPresetHighestQuality) else { return }
+        ex.videoComposition = comp; ex.outputURL = out; ex.outputFileType = .mov
+        ex.exportAsynchronously {
+            guard ex.status == .completed else {
+                DispatchQueue.main.async { self.status = "Erro no fundo (o original foi salvo): \(ex.error?.localizedDescription ?? "")" }; return
+            }
+            PHPhotoLibrary.shared().performChanges({
+                PHAssetChangeRequest.creationRequestForAssetFromVideo(atFileURL: out)
+            }) { ok, _ in DispatchQueue.main.async { self.status = ok ? "Pronto! Original + versao com fundo salvos na galeria" : "Erro ao salvar o fundo" } }
         }
     }
     func save(_ url: URL, n: Int) {
@@ -115,6 +165,9 @@ struct ContentView: View {
     @AppStorage("vel") var vel = 40.0
     @AppStorage("fonte") var fonte = 30.0
     @StateObject var cam = Camera()
+    @AppStorage("fundoOn") var fundoOn = false
+    @State var fundoItem: PhotosPickerItem?
+    @State var temFundo = FileManager.default.fileExists(atPath: Camera.fundoURL.path)
     @State var aberta = false
     @State var idx = 0
     @State var off: CGFloat = 0
@@ -132,12 +185,19 @@ struct ContentView: View {
                     Section(header: Text("Pauta (separe as materias com ---)")) {
                         TextEditor(text: $pauta).frame(minHeight: 280)
                     }
+                    Section(header: Text("Fundo")) {
+                        Toggle("Trocar o fundo no video final", isOn: $fundoOn)
+                        PhotosPicker(selection: $fundoItem, matching: .images) { Text(temFundo ? "Trocar imagem de fundo (ja escolhida)" : "Escolher imagem de fundo") }
+                    }
                     Section(header: Text("Teleprompter")) {
                         HStack { Text("Velocidade"); Slider(value: $vel, in: 10...150) }
                         HStack { Text("Letra"); Slider(value: $fonte, in: 18...56) }
                     }
                     Button("Abrir camera") { cam.start(); idx = 0; off = 0; rolando = false; aberta = true }
                 }.navigationTitle("Gravador")
+                .onChange(of: fundoItem) { it in
+                    Task { if let d = try? await it?.loadTransferable(type: Data.self) { try? d.write(to: Camera.fundoURL); temFundo = true } }
+                }
             }
         } else {
             ZStack {
