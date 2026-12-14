@@ -43,26 +43,41 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
     func stop() { DispatchQueue.global().async { self.session.stopRunning() } }
     func updateMic() { mic = AVAudioSession.sharedInstance().currentRoute.inputs.first?.portName ?? "?" }
     @Published var parts: [URL] = []
+    var acc: Double = 0
+    var segT0: CFTimeInterval = 0
+    var partDur: [Double] = []
+    var eventos: [(t: Double, i: Int)] = []
+    var curIdx = 0
+    func nowT() -> Double { acc + (output.isRecording ? CACurrentMediaTime() - segT0 : 0) }
+    func mark(_ i: Int) {
+        curIdx = i; let t = nowT()
+        eventos.removeAll { abs($0.t - t) < 0.001 }
+        eventos.append((t: t, i: i))
+    }
     func toggle() {
         if output.isRecording { output.stopRecording(); return }
         let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".mov")
         output.startRecording(to: url, recordingDelegate: self)
+        segT0 = CACurrentMediaTime(); mark(curIdx)
         recording = true; status = ""; updateMic()
     }
     func fileOutput(_ o: AVCaptureFileOutput, didFinishRecordingTo url: URL, from c: [AVCaptureConnection], error: Error?) {
         DispatchQueue.main.async {
             self.recording = false
-            if FileManager.default.fileExists(atPath: url.path) { self.parts.append(url); self.status = "Trecho \(self.parts.count) gravado. Respira e continua." }
+            if FileManager.default.fileExists(atPath: url.path) { let d = AVURLAsset(url: url).duration.seconds; self.partDur.append(d); self.acc += d; self.parts.append(url); self.status = "Trecho \(self.parts.count) gravado. Respira e continua." }
             else { self.status = "Erro no trecho" }
         }
     }
     func deleteLast() {
         guard !recording, let u = parts.popLast() else { return }
         try? FileManager.default.removeItem(at: u)
+        if let d = partDur.popLast() { acc -= d }
+        eventos.removeAll { $0.t >= acc - 0.001 }
         status = "Ultimo trecho apagado. Sobraram \(parts.count)."
     }
-    func finish() {
+    func finish(mats: [String]) {
         let urls = parts
+        let ev = eventos
         guard !recording, !urls.isEmpty else { return }
         status = "Juntando \(urls.count) trecho(s)..."
         let comp = AVMutableComposition()
@@ -81,16 +96,17 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
         ex.outputURL = out; ex.outputFileType = .mov
         ex.exportAsynchronously {
             DispatchQueue.main.async {
-                if ex.status == .completed { self.save(out, n: urls.count); if UserDefaults.standard.bool(forKey: "fundoOn") { self.trocaFundo(out) }; urls.forEach { try? FileManager.default.removeItem(at: $0) }; self.parts.removeAll() }
+                if ex.status == .completed { self.save(out, n: urls.count); if UserDefaults.standard.bool(forKey: "fundoOn") || UserDefaults.standard.bool(forKey: "matOn") { self.trocaFundo(out, mats: mats, ev: ev) }; self.acc = 0; self.partDur = []; self.eventos = []; urls.forEach { try? FileManager.default.removeItem(at: $0) }; self.parts.removeAll() }
                 else { self.status = "Erro ao juntar: \(ex.error?.localizedDescription ?? "")" }
             }
         }
     }
     static let fundoURL = FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("fundo.img")
-    func trocaFundo(_ url: URL) {
+    func trocaFundo(_ url: URL, mats: [String], ev: [(t: Double, i: Int)]) {
+        let fundoOn = UserDefaults.standard.bool(forKey: "fundoOn"), matOn = UserDefaults.standard.bool(forKey: "matOn"), matBaixo = UserDefaults.standard.bool(forKey: "matBaixo")
         let asset = AVURLAsset(url: url)
         guard let vt = asset.tracks(withMediaType: .video).first else { return }
-        DispatchQueue.main.async { self.status = "Trocando o fundo... aguarde, pode demorar uns minutos" }
+        DispatchQueue.main.async { self.status = "Montando o video final... aguarde, pode demorar uns minutos" }
         let t = vt.preferredTransform
         let sz = vt.naturalSize.applying(t); let W = abs(sz.width), H = abs(sz.height)
         let ext = CGRect(x: 0, y: 0, width: W, height: H)
@@ -108,6 +124,8 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
             let sc = i.transformed(by: CGAffineTransform(scaleX: s, y: s))
             bg = sc.transformed(by: CGAffineTransform(translationX: -sc.extent.minX - (sc.extent.width - W) / 2, y: -sc.extent.minY - (sc.extent.height - H) / 2)).cropped(to: ext)
         }
+        let half = (H / 2).rounded()
+        let cards = mats.enumerated().map { Camera.card($0.element, $0.offset, CGSize(width: W, height: half)) }
         let req = VNGeneratePersonSegmentationRequest()
         req.qualityLevel = .balanced
         req.outputPixelFormat = kCVPixelFormatType_OneComponent8
@@ -119,12 +137,21 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
             }
             var outImg = src
             let hd = VNImageRequestHandler(ciImage: src, options: [:])
-            if (try? hd.perform([req])) != nil, let mb = req.results?.first?.pixelBuffer {
+            if fundoOn, (try? hd.perform([req])) != nil, let mb = req.results?.first?.pixelBuffer {
                 var mask = CIImage(cvPixelBuffer: mb)
                 mask = mask.transformed(by: CGAffineTransform(scaleX: W / mask.extent.width, y: H / mask.extent.height))
                 if let f = CIFilter(name: "CIBlendWithMask", parameters: [kCIInputImageKey: src, kCIInputBackgroundImageKey: bg, kCIInputMaskImageKey: mask]), let o = f.outputImage {
                     outImg = o.cropped(to: ext)
                 }
+            }
+            if matOn, !cards.isEmpty {
+                let tt = r.compositionTime.seconds
+                let mi = min(ev.last(where: { $0.t <= tt + 0.05 })?.i ?? 0, cards.count - 1)
+                let card = cards[mi].transformed(by: CGAffineTransform(translationX: 0, y: matBaixo ? 0 : H - half))
+                let pessoa = matBaixo
+                    ? outImg.transformed(by: CGAffineTransform(translationX: 0, y: H - half - H * 0.3)).cropped(to: CGRect(x: 0, y: H - half, width: W, height: half))
+                    : outImg.transformed(by: CGAffineTransform(translationX: 0, y: -H * 0.3)).cropped(to: CGRect(x: 0, y: 0, width: W, height: half))
+                outImg = card.composited(over: pessoa).composited(over: CIImage(color: .black).cropped(to: ext)).cropped(to: ext)
             }
             r.finish(with: outImg, context: nil)
         }
@@ -138,8 +165,47 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
             }
             PHPhotoLibrary.shared().performChanges({
                 PHAssetChangeRequest.creationRequestForAssetFromVideo(atFileURL: out)
-            }) { ok, _ in DispatchQueue.main.async { self.status = ok ? "Pronto! Original + versao com fundo salvos na galeria" : "Erro ao salvar o fundo" } }
+            }) { ok, _ in DispatchQueue.main.async { self.status = ok ? "Pronto! Original + video final salvos na galeria" : "Erro ao salvar o fundo" } }
         }
+    }
+    static func card(_ texto: String, _ i: Int, _ size: CGSize) -> CIImage {
+        let titulo = texto.components(separatedBy: "\n").first?.trimmingCharacters(in: .whitespaces) ?? ""
+        let f = UIGraphicsImageRendererFormat(); f.scale = 1
+        let pal: [(UIColor, UIColor, UIColor)] = [
+            (UIColor(red: 0.04, green: 0.09, blue: 0.24, alpha: 1), .systemRed, .white),
+            (UIColor(red: 0.97, green: 0.96, blue: 0.93, alpha: 1), UIColor(red: 0.78, green: 0.08, blue: 0.1, alpha: 1), .black),
+            (UIColor(red: 0.08, green: 0.08, blue: 0.09, alpha: 1), .systemYellow, .white),
+            (UIColor(red: 0.36, green: 0.02, blue: 0.07, alpha: 1), .white, .white),
+            (UIColor(red: 0.02, green: 0.24, blue: 0.2, alpha: 1), .systemYellow, .white)]
+        let (bg, ac, fg) = pal[i % pal.count]
+        let numero = titulo.range(of: #"R\$ ?[0-9\.,]+( mil| milh[õo]es| milh[ãa]o| bilh[õo]es| bilh[ãa]o)?|[0-9]+ ?%"#, options: .regularExpression).map { String(titulo[$0]) }
+        let cit = titulo.hasPrefix("\"") || titulo.hasPrefix("“")
+        let estilo = numero != nil ? 1 : (cit ? 2 : (i % 2 == 0 ? 0 : 3))
+        let img = UIGraphicsImageRenderer(size: size, format: f).image { ctx in
+            bg.setFill(); ctx.fill(CGRect(origin: .zero, size: size))
+            let W = size.width, H = size.height, m = W * 0.07
+            func d(_ s: String, _ fo: UIFont, _ c: UIColor, _ r: CGRect, _ al: NSTextAlignment = .left) {
+                let p = NSMutableParagraphStyle(); p.alignment = al
+                (s as NSString).draw(with: r, options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], attributes: [.font: fo, .foregroundColor: c, .paragraphStyle: p], context: nil)
+            }
+            switch estilo {
+            case 1:
+                d(numero ?? "", .systemFont(ofSize: W * 0.15, weight: .black), ac, CGRect(x: m, y: H * 0.1, width: W - 2 * m, height: H * 0.3), .center)
+                d(titulo, .systemFont(ofSize: W * 0.06, weight: .bold), fg, CGRect(x: m, y: H * 0.46, width: W - 2 * m, height: H * 0.48), .center)
+            case 2:
+                d("“", .systemFont(ofSize: W * 0.3, weight: .black), ac, CGRect(x: m, y: -H * 0.04, width: W * 0.4, height: H * 0.4))
+                d(titulo.trimmingCharacters(in: CharacterSet(charactersIn: "\"“”")), .italicSystemFont(ofSize: W * 0.065), fg, CGRect(x: m, y: H * 0.3, width: W - 2 * m, height: H * 0.62))
+            case 3:
+                ac.setFill(); ctx.fill(CGRect(x: 0, y: 0, width: W * 0.04, height: H))
+                d("ENTENDA", .systemFont(ofSize: W * 0.045, weight: .heavy), ac, CGRect(x: m + W * 0.02, y: H * 0.1, width: W, height: H * 0.1))
+                d(titulo, .systemFont(ofSize: W * 0.075, weight: .heavy), fg, CGRect(x: m + W * 0.02, y: H * 0.22, width: W - 2 * m - W * 0.02, height: H * 0.7))
+            default:
+                ac.setFill(); ctx.fill(CGRect(x: m, y: H * 0.1, width: W * 0.34, height: H * 0.1))
+                d("NOTICIA", .systemFont(ofSize: W * 0.045, weight: .heavy), ac == .white ? .black : .white, CGRect(x: m + W * 0.03, y: H * 0.118, width: W * 0.32, height: H * 0.08))
+                d(titulo, .systemFont(ofSize: W * 0.075, weight: .heavy), fg, CGRect(x: m, y: H * 0.26, width: W - 2 * m, height: H * 0.68))
+            }
+        }
+        return CIImage(cgImage: img.cgImage!)
     }
     func save(_ url: URL, n: Int) {
         status = "Salvando..."
@@ -175,6 +241,8 @@ struct ContentView: View {
     @StateObject var cam = Camera()
     @AppStorage("fundoOn") var fundoOn = false
     @AppStorage("cenario") var cenario = 0
+    @AppStorage("matOn") var matOn = false
+    @AppStorage("matBaixo") var matBaixo = false
     @State var fundoItem: PhotosPickerItem?
     @State var temFundo = FileManager.default.fileExists(atPath: Camera.fundoURL.path)
     @State var aberta = false
@@ -202,6 +270,10 @@ struct ContentView: View {
                         if cenario == 3 {
                             PhotosPicker(selection: $fundoItem, matching: .images) { Text(temFundo ? "Trocar imagem (ja escolhida)" : "Escolher imagem da galeria") }
                         }
+                    }
+                    Section(header: Text("Materia na tela")) {
+                        Toggle("Mostrar a materia (tela dividida)", isOn: $matOn)
+                        Picker("Posicao", selection: $matBaixo) { Text("Materia em cima").tag(false); Text("Materia embaixo").tag(true) }
                     }
                     Section(header: Text("Teleprompter")) {
                         HStack { Text("Velocidade"); Slider(value: $vel, in: 10...150) }
@@ -255,7 +327,7 @@ struct ContentView: View {
                         Button("⏯ Texto") { rolando.toggle() }.btn()
                         if !cam.recording && !cam.parts.isEmpty {
                             Button("🗑 Último") { cam.deleteLast() }.btn()
-                            Button("■ Finalizar") { rolando = false; cam.finish() }.btn(Color.green.opacity(0.8))
+                            Button("■ Finalizar") { rolando = false; cam.finish(mats: mats) }.btn(Color.green.opacity(0.8))
                         } else {
                             Button("Sair") { if !cam.recording { cam.stop(); aberta = false } }.btn()
                         }
@@ -263,6 +335,7 @@ struct ContentView: View {
                 }
             }
             .onReceive(tick) { _ in if rolando { off += CGFloat(vel / 30) } }
+            .onChange(of: idx) { cam.mark($0) }
         }
     }
 }
