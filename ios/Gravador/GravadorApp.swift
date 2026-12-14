@@ -319,6 +319,19 @@ struct ContentView: View {
         } else {
             ZStack {
                 Preview(session: cam.session).ignoresSafeArea()
+                if matOn {
+                    GeometryReader { g in
+                        ZStack(alignment: .topLeading) {
+                            Color.black.opacity(0.45).frame(height: g.size.height * 0.2)
+                            Color.black.opacity(0.45).frame(height: g.size.height * 0.3).offset(y: g.size.height * 0.7)
+                            Rectangle().stroke(Color.yellow, style: StrokeStyle(lineWidth: 3, dash: [10, 6]))
+                                .frame(width: g.size.width, height: g.size.height * 0.5).offset(y: g.size.height * 0.2)
+                            Text("Fique dentro da faixa amarela: e o que aparece no video com a materia")
+                                .font(.caption2.bold()).foregroundColor(.yellow).padding(4).background(Color.black.opacity(0.6))
+                                .offset(x: 8, y: g.size.height * 0.7 - 24)
+                        }
+                    }.ignoresSafeArea().allowsHitTesting(false)
+                }
                 VStack(spacing: 0) {
                     ZStack(alignment: .topLeading) {
                         Color.black.opacity(0.5)
