@@ -206,21 +206,30 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
                 let p = NSMutableParagraphStyle(); p.alignment = al
                 (s as NSString).draw(with: r, options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], attributes: [.font: fo, .foregroundColor: c, .paragraphStyle: p], context: nil)
             }
+            func centro(_ s: String, _ fo: UIFont, _ c: UIColor, _ x: CGFloat, _ w: CGFloat, _ top: CGFloat, _ bot: CGFloat, _ al: NSTextAlignment = .left) {
+                let p = NSMutableParagraphStyle(); p.alignment = al; p.lineSpacing = fo.pointSize * 0.08
+                let at: [NSAttributedString.Key: Any] = [.font: fo, .foregroundColor: c, .paragraphStyle: p]
+                let hh = (s as NSString).boundingRect(with: CGSize(width: w, height: bot - top), options: .usesLineFragmentOrigin, attributes: at, context: nil).height
+                (s as NSString).draw(with: CGRect(x: x, y: top + max(0, (bot - top - hh) / 2), width: w, height: bot - top), options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], attributes: at, context: nil)
+            }
+            let fx = H * 0.13
+            ac.setFill(); ctx.fill(CGRect(x: 0, y: H - fx, width: W, height: fx))
+            d("FALA BRUNO BRAZ", .systemFont(ofSize: fx * 0.42, weight: .black), ac == .white || ac == .systemYellow ? .black : .white, CGRect(x: m, y: H - fx * 0.75, width: W - 2 * m, height: fx), .center)
             switch estilo {
             case 1:
                 d(numero ?? "", .systemFont(ofSize: W * 0.15, weight: .black), ac, CGRect(x: m, y: H * 0.1, width: W - 2 * m, height: H * 0.3), .center)
-                d(titulo, .systemFont(ofSize: W * 0.06, weight: .bold), fg, CGRect(x: m, y: H * 0.46, width: W - 2 * m, height: H * 0.48), .center)
+                centro(titulo, .systemFont(ofSize: W * 0.07, weight: .heavy), fg, m, W - 2 * m, H * 0.42, H - fx - H * 0.03, .center)
             case 2:
                 d("“", .systemFont(ofSize: W * 0.3, weight: .black), ac, CGRect(x: m, y: -H * 0.04, width: W * 0.4, height: H * 0.4))
-                d(titulo.trimmingCharacters(in: CharacterSet(charactersIn: "\"“”")), .italicSystemFont(ofSize: W * 0.065), fg, CGRect(x: m, y: H * 0.3, width: W - 2 * m, height: H * 0.62))
+                centro(titulo.trimmingCharacters(in: CharacterSet(charactersIn: "\"“”")), .systemFont(ofSize: W * 0.085, weight: .heavy), fg, m, W - 2 * m, H * 0.25, H - fx - H * 0.04)
             case 3:
                 ac.setFill(); ctx.fill(CGRect(x: 0, y: 0, width: W * 0.04, height: H))
                 d("ENTENDA", .systemFont(ofSize: W * 0.045, weight: .heavy), ac, CGRect(x: m + W * 0.02, y: H * 0.1, width: W, height: H * 0.1))
-                d(titulo, .systemFont(ofSize: W * 0.075, weight: .heavy), fg, CGRect(x: m + W * 0.02, y: H * 0.22, width: W - 2 * m - W * 0.02, height: H * 0.7))
+                centro(titulo.uppercased(), .systemFont(ofSize: W * 0.1, weight: .black), fg, m + W * 0.02, W - 2 * m - W * 0.02, H * 0.2, H - fx - H * 0.04)
             default:
                 ac.setFill(); ctx.fill(CGRect(x: m, y: H * 0.1, width: W * 0.34, height: H * 0.1))
                 d("NOTICIA", .systemFont(ofSize: W * 0.045, weight: .heavy), ac == .white ? .black : .white, CGRect(x: m + W * 0.03, y: H * 0.118, width: W * 0.32, height: H * 0.08))
-                d(titulo, .systemFont(ofSize: W * 0.075, weight: .heavy), fg, CGRect(x: m, y: H * 0.26, width: W - 2 * m, height: H * 0.68))
+                centro(titulo.uppercased(), .systemFont(ofSize: W * 0.1, weight: .black), fg, m, W - 2 * m, H * 0.22, H - fx - H * 0.04)
             }
         }
         return CIImage(cgImage: img.cgImage!)
