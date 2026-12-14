@@ -39,6 +39,7 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
     }
     func stop() { DispatchQueue.global().async { self.session.stopRunning() } }
     func updateMic() { mic = AVAudioSession.sharedInstance().currentRoute.inputs.first?.portName ?? "?" }
+    @Published var parts: [URL] = []
     func toggle() {
         if output.isRecording { output.stopRecording(); return }
         let url = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".mov")
@@ -46,11 +47,48 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
         recording = true; status = ""; updateMic()
     }
     func fileOutput(_ o: AVCaptureFileOutput, didFinishRecordingTo url: URL, from c: [AVCaptureConnection], error: Error?) {
-        DispatchQueue.main.async { self.recording = false; self.status = "Salvando..." }
+        DispatchQueue.main.async {
+            self.recording = false
+            if FileManager.default.fileExists(atPath: url.path) { self.parts.append(url); self.status = "Trecho \(self.parts.count) gravado. Respira e continua." }
+            else { self.status = "Erro no trecho" }
+        }
+    }
+    func deleteLast() {
+        guard !recording, let u = parts.popLast() else { return }
+        try? FileManager.default.removeItem(at: u)
+        status = "Ultimo trecho apagado. Sobraram \(parts.count)."
+    }
+    func finish() {
+        let urls = parts
+        guard !recording, !urls.isEmpty else { return }
+        status = "Juntando \(urls.count) trecho(s)..."
+        let comp = AVMutableComposition()
+        guard let vt = comp.addMutableTrack(withMediaType: .video, preferredTrackID: kCMPersistentTrackID_Invalid),
+              let at = comp.addMutableTrack(withMediaType: .audio, preferredTrackID: kCMPersistentTrackID_Invalid) else { return }
+        var cur = CMTime.zero
+        for u in urls {
+            let a = AVURLAsset(url: u)
+            let r = CMTimeRange(start: .zero, duration: a.duration)
+            if let v = a.tracks(withMediaType: .video).first { try? vt.insertTimeRange(r, of: v, at: cur); vt.preferredTransform = v.preferredTransform }
+            if let s = a.tracks(withMediaType: .audio).first { try? at.insertTimeRange(r, of: s, at: cur) }
+            cur = CMTimeAdd(cur, a.duration)
+        }
+        let out = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString + ".mov")
+        guard let ex = AVAssetExportSession(asset: comp, presetName: AVAssetExportPresetPassthrough) else { status = "Erro ao juntar"; return }
+        ex.outputURL = out; ex.outputFileType = .mov
+        ex.exportAsynchronously {
+            DispatchQueue.main.async {
+                if ex.status == .completed { self.save(out, n: urls.count); urls.forEach { try? FileManager.default.removeItem(at: $0) }; self.parts.removeAll() }
+                else { self.status = "Erro ao juntar: \(ex.error?.localizedDescription ?? "")" }
+            }
+        }
+    }
+    func save(_ url: URL, n: Int) {
+        status = "Salvando..."
         PHPhotoLibrary.requestAuthorization(for: .addOnly) { _ in
             PHPhotoLibrary.shared().performChanges({
                 PHAssetChangeRequest.creationRequestForAssetFromVideo(atFileURL: url)
-            }) { ok, _ in DispatchQueue.main.async { self.status = ok ? "Video salvo na galeria" : "Erro ao salvar" } }
+            }) { ok, _ in DispatchQueue.main.async { self.status = ok ? "Video salvo na galeria (\(n) trecho(s) juntos)" : "Erro ao salvar" } }
         }
     }
 }
@@ -116,7 +154,7 @@ struct ContentView: View {
                     .frame(height: UIScreen.main.bounds.height * 0.36).clipped()
                     .onTapGesture { rolando.toggle() }
                     HStack {
-                        Text("\(min(idx + 1, mats.count))/\(mats.count)" + (rolando ? "" : "  TEXTO PARADO"))
+                        Text("\(min(idx + 1, mats.count))/\(mats.count) · trechos: \(cam.parts.count + (cam.recording ? 1 : 0))" + (rolando ? "" : " · TEXTO PARADO"))
                         Spacer()
                         Text("Microfone: \(cam.mic)")
                     }.font(.caption.bold()).foregroundColor(.white).padding(8).background(Color.black.opacity(0.5))
@@ -126,15 +164,21 @@ struct ContentView: View {
                     }
                     HStack(spacing: 10) {
                         Button("◀") { if idx > 0 { idx -= 1; off = 0 } }.btn()
-                        Button(cam.recording ? "■ Parar" : "● Gravar") {
+                        Button(cam.recording ? "❚❚ Pausar" : (cam.parts.isEmpty ? "● Gravar" : "● Continuar")) {
                             let comecando = !cam.recording
-                            cam.toggle(); rolando = comecando; if comecando { off = 0 }
-                        }.btn(cam.recording ? Color.white.opacity(0.85) : Color.red)
+                            if comecando && cam.parts.isEmpty { off = 0 }
+                            cam.toggle(); rolando = comecando
+                        }.btn(cam.recording ? Color.orange : Color.red)
                         Button("▶") { if idx < mats.count - 1 { idx += 1; off = 0 } }.btn()
                     }.padding(.horizontal, 10)
                     HStack(spacing: 10) {
                         Button("⏯ Texto") { rolando.toggle() }.btn()
-                        Button("Sair") { if !cam.recording { cam.stop(); aberta = false } }.btn()
+                        if !cam.recording && !cam.parts.isEmpty {
+                            Button("🗑 Último") { cam.deleteLast() }.btn()
+                            Button("■ Finalizar") { rolando = false; cam.finish() }.btn(Color.green.opacity(0.8))
+                        } else {
+                            Button("Sair") { if !cam.recording { cam.stop(); aberta = false } }.btn()
+                        }
                     }.padding(10)
                 }
             }
