@@ -95,7 +95,15 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
         let sz = vt.naturalSize.applying(t); let W = abs(sz.width), H = abs(sz.height)
         let ext = CGRect(x: 0, y: 0, width: W, height: H)
         var bg = CIImage(color: CIColor(red: 0.05, green: 0.12, blue: 0.28)).cropped(to: ext)
-        if let d = try? Data(contentsOf: Camera.fundoURL), let i = CIImage(data: d, options: [.applyOrientationProperty: true]) {
+        let cen = UserDefaults.standard.integer(forKey: "cenario")
+        let cores: [(CIColor, CIColor)] = [
+            (CIColor(red: 0.02, green: 0.07, blue: 0.20), CIColor(red: 0.10, green: 0.32, blue: 0.65)),
+            (CIColor(red: 0.08, green: 0.01, blue: 0.03), CIColor(red: 0.45, green: 0.03, blue: 0.08)),
+            (CIColor(red: 0.04, green: 0.04, blue: 0.05), CIColor(red: 0.24, green: 0.24, blue: 0.28))]
+        if cen < 3, let g = CIFilter(name: "CILinearGradient", parameters: ["inputPoint0": CIVector(x: 0, y: 0), "inputPoint1": CIVector(x: W, y: H), "inputColor0": cores[cen].0, "inputColor1": cores[cen].1])?.outputImage {
+            bg = g.cropped(to: ext)
+        }
+        if cen == 3, let d = try? Data(contentsOf: Camera.fundoURL), let i = CIImage(data: d, options: [.applyOrientationProperty: true]) {
             let s = max(W / i.extent.width, H / i.extent.height)
             let sc = i.transformed(by: CGAffineTransform(scaleX: s, y: s))
             bg = sc.transformed(by: CGAffineTransform(translationX: -sc.extent.minX - (sc.extent.width - W) / 2, y: -sc.extent.minY - (sc.extent.height - H) / 2)).cropped(to: ext)
@@ -166,6 +174,7 @@ struct ContentView: View {
     @AppStorage("fonte") var fonte = 30.0
     @StateObject var cam = Camera()
     @AppStorage("fundoOn") var fundoOn = false
+    @AppStorage("cenario") var cenario = 0
     @State var fundoItem: PhotosPickerItem?
     @State var temFundo = FileManager.default.fileExists(atPath: Camera.fundoURL.path)
     @State var aberta = false
@@ -187,7 +196,12 @@ struct ContentView: View {
                     }
                     Section(header: Text("Fundo")) {
                         Toggle("Trocar o fundo no video final", isOn: $fundoOn)
-                        PhotosPicker(selection: $fundoItem, matching: .images) { Text(temFundo ? "Trocar imagem de fundo (ja escolhida)" : "Escolher imagem de fundo") }
+                        Picker("Cenario", selection: $cenario) {
+                            Text("Estudio azul").tag(0); Text("Jornal vermelho").tag(1); Text("Escuro").tag(2); Text("Minha imagem da galeria").tag(3)
+                        }
+                        if cenario == 3 {
+                            PhotosPicker(selection: $fundoItem, matching: .images) { Text(temFundo ? "Trocar imagem (ja escolhida)" : "Escolher imagem da galeria") }
+                        }
                     }
                     Section(header: Text("Teleprompter")) {
                         HStack { Text("Velocidade"); Slider(value: $vel, in: 10...150) }
