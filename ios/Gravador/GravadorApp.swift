@@ -136,7 +136,7 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
             bg = sc.transformed(by: CGAffineTransform(translationX: -sc.extent.minX - (sc.extent.width - W) / 2, y: -sc.extent.minY - (sc.extent.height - H) / 2)).cropped(to: ext)
         }
         let half = (H / 2).rounded()
-        let cards = mats.enumerated().map { Camera.card($0.element, $0.offset, CGSize(width: W, height: half)) }
+        let cards = mats.enumerated().map { CIImage(image: Camera.card($0.element, $0.offset, CGSize(width: W, height: half))) ?? CIImage(color: .white).cropped(to: CGRect(x: 0, y: 0, width: W, height: half)) }
         let req = VNGeneratePersonSegmentationRequest()
         req.qualityLevel = .balanced
         req.outputPixelFormat = kCVPixelFormatType_OneComponent8
@@ -186,53 +186,43 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
             }) { ok, _ in DispatchQueue.main.async { self.status = ok ? "Pronto! Original + video final salvos na galeria" : "Erro ao salvar o fundo" } }
         }
     }
-    static func card(_ texto: String, _ i: Int, _ size: CGSize) -> CIImage {
+    static func fotoURL(_ t: String) -> URL {
+        var x: UInt64 = 5381; for c in t.utf8 { x = (x &* 33) &+ UInt64(c) }
+        return FileManager.default.urls(for: .documentDirectory, in: .userDomainMask)[0].appendingPathComponent("foto_\(x).img")
+    }
+    static func card(_ texto: String, _ i: Int, _ size: CGSize) -> UIImage {
         let titulo = texto.components(separatedBy: "\n").first?.trimmingCharacters(in: .whitespaces) ?? ""
+        let foto: UIImage? = (try? Data(contentsOf: fotoURL(titulo))).flatMap { UIImage(data: $0) }
         let f = UIGraphicsImageRendererFormat(); f.scale = 1
-        let pal: [(UIColor, UIColor, UIColor)] = [
-            (UIColor(red: 0.04, green: 0.09, blue: 0.24, alpha: 1), .systemRed, .white),
-            (UIColor(red: 0.97, green: 0.96, blue: 0.93, alpha: 1), UIColor(red: 0.78, green: 0.08, blue: 0.1, alpha: 1), .black),
-            (UIColor(red: 0.08, green: 0.08, blue: 0.09, alpha: 1), .systemYellow, .white),
-            (UIColor(red: 0.36, green: 0.02, blue: 0.07, alpha: 1), .white, .white),
-            (UIColor(red: 0.02, green: 0.24, blue: 0.2, alpha: 1), .systemYellow, .white)]
-        let (bg, ac, fg) = pal[i % pal.count]
-        let numero = titulo.range(of: #"R\$ ?[0-9\.,]+( mil| milh[õo]es| milh[ãa]o| bilh[õo]es| bilh[ãa]o)?|[0-9]+ ?%"#, options: .regularExpression).map { String(titulo[$0]) }
-        let cit = titulo.hasPrefix("\"") || titulo.hasPrefix("“")
-        let estilo = numero != nil ? 1 : (cit ? 2 : (i % 2 == 0 ? 0 : 3))
-        let img = UIGraphicsImageRenderer(size: size, format: f).image { ctx in
-            bg.setFill(); ctx.fill(CGRect(origin: .zero, size: size))
-            let W = size.width, H = size.height, m = W * 0.07
-            func d(_ s: String, _ fo: UIFont, _ c: UIColor, _ r: CGRect, _ al: NSTextAlignment = .left) {
-                let p = NSMutableParagraphStyle(); p.alignment = al
-                (s as NSString).draw(with: r, options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], attributes: [.font: fo, .foregroundColor: c, .paragraphStyle: p], context: nil)
+        let eds = ["Politica", "Brasil", "Goias", "Dinheiro publico", "Bastidores"]
+        let verm = UIColor(red: 0.74, green: 0.13, blue: 0.1, alpha: 1)
+        return UIGraphicsImageRenderer(size: size, format: f).image { ctx in
+            let W = size.width, H = size.height, m = W * 0.06
+            UIColor.white.setFill(); ctx.fill(CGRect(origin: .zero, size: size))
+            func at(_ fo: UIFont, _ c: UIColor) -> [NSAttributedString.Key: Any] {
+                let p = NSMutableParagraphStyle(); p.lineSpacing = fo.pointSize * 0.06
+                return [.font: fo, .foregroundColor: c, .paragraphStyle: p]
             }
-            func centro(_ s: String, _ fo: UIFont, _ c: UIColor, _ x: CGFloat, _ w: CGFloat, _ top: CGFloat, _ bot: CGFloat, _ al: NSTextAlignment = .left) {
-                let p = NSMutableParagraphStyle(); p.alignment = al; p.lineSpacing = fo.pointSize * 0.08
-                let at: [NSAttributedString.Key: Any] = [.font: fo, .foregroundColor: c, .paragraphStyle: p]
-                let hh = (s as NSString).boundingRect(with: CGSize(width: w, height: bot - top), options: .usesLineFragmentOrigin, attributes: at, context: nil).height
-                (s as NSString).draw(with: CGRect(x: x, y: top + max(0, (bot - top - hh) / 2), width: w, height: bot - top), options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], attributes: at, context: nil)
+            let fx = H * 0.09
+            (eds[i % eds.count] as NSString).draw(at: CGPoint(x: m, y: H * 0.05), withAttributes: at(.systemFont(ofSize: W * 0.045, weight: .medium), .darkGray))
+            let fo = UIFont.systemFont(ofSize: foto == nil ? W * 0.085 : W * 0.065, weight: .heavy)
+            let a = at(fo, verm)
+            let topo = H * 0.05 + W * 0.075
+            let hh = min((titulo as NSString).boundingRect(with: CGSize(width: W - 2 * m, height: H), options: .usesLineFragmentOrigin, attributes: a, context: nil).height, H * 0.5)
+            let y0 = foto == nil ? topo + max(0, (H - fx - topo - hh) / 2) : topo + H * 0.015
+            (titulo as NSString).draw(with: CGRect(x: m, y: y0, width: W - 2 * m, height: hh + 4), options: [.usesLineFragmentOrigin, .truncatesLastVisibleLine], attributes: a, context: nil)
+            if let ft = foto {
+                let r = CGRect(x: 0, y: y0 + hh + H * 0.03, width: W, height: H - fx - (y0 + hh + H * 0.03))
+                if r.height > 20 {
+                    ctx.cgContext.saveGState(); ctx.cgContext.clip(to: r)
+                    let s = max(r.width / ft.size.width, r.height / ft.size.height)
+                    let w = ft.size.width * s, hgt = ft.size.height * s
+                    ft.draw(in: CGRect(x: r.midX - w / 2, y: r.midY - hgt / 2, width: w, height: hgt))
+                    ctx.cgContext.restoreGState()
+                }
             }
-            let fx = H * 0.13
-            ac.setFill(); ctx.fill(CGRect(x: 0, y: H - fx, width: W, height: fx))
-            d("FALA BRUNO BRAZ", .systemFont(ofSize: fx * 0.42, weight: .black), ac == .white || ac == .systemYellow ? .black : .white, CGRect(x: m, y: H - fx * 0.75, width: W - 2 * m, height: fx), .center)
-            switch estilo {
-            case 1:
-                d(numero ?? "", .systemFont(ofSize: W * 0.15, weight: .black), ac, CGRect(x: m, y: H * 0.1, width: W - 2 * m, height: H * 0.3), .center)
-                centro(titulo, .systemFont(ofSize: W * 0.07, weight: .heavy), fg, m, W - 2 * m, H * 0.42, H - fx - H * 0.03, .center)
-            case 2:
-                d("“", .systemFont(ofSize: W * 0.3, weight: .black), ac, CGRect(x: m, y: -H * 0.04, width: W * 0.4, height: H * 0.4))
-                centro(titulo.trimmingCharacters(in: CharacterSet(charactersIn: "\"“”")), .systemFont(ofSize: W * 0.085, weight: .heavy), fg, m, W - 2 * m, H * 0.25, H - fx - H * 0.04)
-            case 3:
-                ac.setFill(); ctx.fill(CGRect(x: 0, y: 0, width: W * 0.04, height: H))
-                d("ENTENDA", .systemFont(ofSize: W * 0.045, weight: .heavy), ac, CGRect(x: m + W * 0.02, y: H * 0.1, width: W, height: H * 0.1))
-                centro(titulo.uppercased(), .systemFont(ofSize: W * 0.1, weight: .black), fg, m + W * 0.02, W - 2 * m - W * 0.02, H * 0.2, H - fx - H * 0.04)
-            default:
-                ac.setFill(); ctx.fill(CGRect(x: m, y: H * 0.1, width: W * 0.34, height: H * 0.1))
-                d("NOTICIA", .systemFont(ofSize: W * 0.045, weight: .heavy), ac == .white ? .black : .white, CGRect(x: m + W * 0.03, y: H * 0.118, width: W * 0.32, height: H * 0.08))
-                centro(titulo.uppercased(), .systemFont(ofSize: W * 0.1, weight: .black), fg, m, W - 2 * m, H * 0.22, H - fx - H * 0.04)
-            }
+            ("Ha poucos minutos  —  Fala Bruno Braz" as NSString).draw(at: CGPoint(x: m, y: H - fx * 0.75), withAttributes: at(.systemFont(ofSize: W * 0.04), .gray))
         }
-        return CIImage(cgImage: img.cgImage!)
     }
     func save(_ url: URL, n: Int) {
         status = "Salvando..."
@@ -277,6 +267,9 @@ struct ContentView: View {
     @State var off: CGFloat = 0
     @State var rolando = false
     @State var dragUlt: CGFloat = 0
+    @State var fotoItem: PhotosPickerItem?
+    @State var previa: UIImage?
+    func atualizaPrevia() { previa = mats.isEmpty ? nil : Camera.card(mats[min(idx, mats.count - 1)], idx, CGSize(width: 540, height: 480)) }
     let tick = Timer.publish(every: 1.0/30, on: .main, in: .common).autoconnect()
 
     @State var baixando = false
@@ -352,6 +345,7 @@ struct ContentView: View {
                         Color.black.opacity(0.5)
                         Text(mats.isEmpty ? "" : mats[min(idx, mats.count - 1)])
                             .font(.system(size: fonte, weight: .bold)).foregroundColor(.white)
+                            .fixedSize(horizontal: false, vertical: true)
                             .shadow(radius: 3).padding(.horizontal, 16)
                             .frame(maxWidth: .infinity, alignment: .leading)
                             .offset(y: -off)
@@ -368,6 +362,9 @@ struct ContentView: View {
                         Text("Microfone: \(cam.mic)")
                     }.font(.caption.bold()).foregroundColor(.white).padding(8).background(Color.black.opacity(0.5))
                     Spacer()
+                    if matOn, let pv = previa {
+                        HStack { Spacer(); Image(uiImage: pv).resizable().aspectRatio(1080.0 / 960.0, contentMode: .fit).frame(width: 150).cornerRadius(6).overlay(RoundedRectangle(cornerRadius: 6).stroke(Color.white, lineWidth: 2)) }.padding(.horizontal, 12)
+                    }
                     if !cam.status.isEmpty {
                         Text(cam.status).foregroundColor(.white).padding(8).background(Color.black.opacity(0.7)).cornerRadius(8)
                     }
@@ -376,6 +373,7 @@ struct ContentView: View {
                         Button("+ Vel") { vel = min(150, vel + 5) }.btn()
                         Button("A−") { fonte = max(18, fonte - 2) }.btn()
                         Button("A+") { fonte = min(56, fonte + 2) }.btn()
+                        PhotosPicker(selection: $fotoItem, matching: .images) { Text("📷") }.btn()
                     }.padding(.horizontal, 10).padding(.bottom, 8)
                     HStack(spacing: 10) {
                         Button("◀") { if idx > 0 { idx -= 1; off = 0 } }.btn()
@@ -398,7 +396,16 @@ struct ContentView: View {
                 }
             }
             .onReceive(tick) { _ in if rolando { off += CGFloat(vel / 30) } }
-            .onChange(of: idx) { cam.mark($0) }
+            .onChange(of: idx) { cam.mark($0); atualizaPrevia() }
+            .onAppear { atualizaPrevia() }
+            .onChange(of: fotoItem) { it in
+                Task {
+                    if let d = try? await it?.loadTransferable(type: Data.self), !mats.isEmpty {
+                        let t = mats[min(idx, mats.count - 1)].components(separatedBy: "\n").first?.trimmingCharacters(in: .whitespaces) ?? ""
+                        try? d.write(to: Camera.fotoURL(t)); atualizaPrevia()
+                    }
+                }
+            }
         }
     }
 }
