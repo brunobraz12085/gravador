@@ -1,0 +1,5 @@
+Pauta de teste: o app baixou sozinho
+Se você está lendo isso no teleprompter, a pauta automática funcionou. A partir de amanhã de manhã, aqui vão aparecer as notícias do dia.
+---
+Câmara gasta R$ 2 milhões com festa
+Exemplo de matéria com número em destaque. Repare que o valor aparece grande na tela.

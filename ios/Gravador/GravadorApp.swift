@@ -253,6 +253,17 @@ struct ContentView: View {
     @State var rolando = false
     let tick = Timer.publish(every: 1.0/30, on: .main, in: .common).autoconnect()
 
+    @State var baixando = false
+    @State var avisoPauta = ""
+    func baixarPauta() async {
+        baixando = true; defer { baixando = false }
+        guard let u = URL(string: "https://raw.githubusercontent.com/brunobraz12085/gravador/main/pauta.txt?t=\(Int(Date().timeIntervalSince1970))") else { return }
+        var req = URLRequest(url: u); req.cachePolicy = .reloadIgnoringLocalCacheData
+        if let (d, r) = try? await URLSession.shared.data(for: req), (r as? HTTPURLResponse)?.statusCode == 200, let t = String(data: d, encoding: .utf8), !t.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            pauta = t.trimmingCharacters(in: .whitespacesAndNewlines)
+            avisoPauta = "Pauta atualizada: \(mats.count) materia(s)"
+        } else { avisoPauta = "Nao consegui baixar a pauta (sem internet?). Usando a ultima." }
+    }
     var mats: [String] {
         pauta.components(separatedBy: "---").map { $0.trimmingCharacters(in: .whitespacesAndNewlines) }.filter { !$0.isEmpty }
     }
@@ -261,6 +272,10 @@ struct ContentView: View {
         if !aberta {
             NavigationView {
                 Form {
+                    Section(header: Text("Pauta do dia")) {
+                        Button(baixando ? "Baixando pauta..." : "Baixar pauta do dia") { Task { await baixarPauta() } }
+                        if !avisoPauta.isEmpty { Text(avisoPauta).font(.caption).foregroundColor(.secondary) }
+                    }
                     Section(header: Text("Pauta (separe as materias com ---)")) {
                         TextEditor(text: $pauta).frame(minHeight: 280)
                     }
@@ -285,6 +300,7 @@ struct ContentView: View {
                     }
                     Button("Abrir camera") { cam.start(); idx = 0; off = 0; rolando = false; aberta = true }
                 }.navigationTitle("Gravador")
+                .task { await baixarPauta() }
                 .onChange(of: fundoItem) { it in
                     Task { if let d = try? await it?.loadTransferable(type: Data.self) { try? d.write(to: Camera.fundoURL); temFundo = true } }
                 }
