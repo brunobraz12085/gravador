@@ -162,6 +162,12 @@ struct ContentView: View {
                     if !cam.status.isEmpty {
                         Text(cam.status).foregroundColor(.white).padding(8).background(Color.black.opacity(0.7)).cornerRadius(8)
                     }
+                    HStack(spacing: 8) {
+                        Button("− Vel") { vel = max(10, vel - 5) }.btn()
+                        Button("+ Vel") { vel = min(150, vel + 5) }.btn()
+                        Button("A−") { fonte = max(18, fonte - 2) }.btn()
+                        Button("A+") { fonte = min(56, fonte + 2) }.btn()
+                    }.padding(.horizontal, 10).padding(.bottom, 8)
                     HStack(spacing: 10) {
                         Button("◀") { if idx > 0 { idx -= 1; off = 0 } }.btn()
                         Button(cam.recording ? "❚❚ Pausar" : (cam.parts.isEmpty ? "● Gravar" : "● Continuar")) {
