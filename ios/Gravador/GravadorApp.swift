@@ -116,10 +116,12 @@ final class Camera: NSObject, ObservableObject, AVCaptureFileOutputRecordingDele
             (CIColor(red: 0.02, green: 0.07, blue: 0.20), CIColor(red: 0.10, green: 0.32, blue: 0.65)),
             (CIColor(red: 0.08, green: 0.01, blue: 0.03), CIColor(red: 0.45, green: 0.03, blue: 0.08)),
             (CIColor(red: 0.04, green: 0.04, blue: 0.05), CIColor(red: 0.24, green: 0.24, blue: 0.28))]
-        if cen < 3, let g = CIFilter(name: "CILinearGradient", parameters: ["inputPoint0": CIVector(x: 0, y: 0), "inputPoint1": CIVector(x: W, y: H), "inputColor0": cores[cen].0, "inputColor1": cores[cen].1])?.outputImage {
+        if cen >= 6, cen <= 8, let g = CIFilter(name: "CILinearGradient", parameters: ["inputPoint0": CIVector(x: 0, y: 0), "inputPoint1": CIVector(x: W, y: H), "inputColor0": cores[cen - 6].0, "inputColor1": cores[cen - 6].1])?.outputImage {
             bg = g.cropped(to: ext)
         }
-        if cen == 3, let d = try? Data(contentsOf: Camera.fundoURL), let i = CIImage(data: d, options: [.applyOrientationProperty: true]) {
+        var imgURL: URL? = cen == 9 ? Camera.fundoURL : nil
+        if cen < 6 { imgURL = Bundle.main.url(forResource: "cen\(cen + 1)", withExtension: "jpg") }
+        if let u = imgURL, let d = try? Data(contentsOf: u), let i = CIImage(data: d, options: [.applyOrientationProperty: true]) {
             let s = max(W / i.extent.width, H / i.extent.height)
             let sc = i.transformed(by: CGAffineTransform(scaleX: s, y: s))
             bg = sc.transformed(by: CGAffineTransform(translationX: -sc.extent.minX - (sc.extent.width - W) / 2, y: -sc.extent.minY - (sc.extent.height - H) / 2)).cropped(to: ext)
@@ -265,9 +267,11 @@ struct ContentView: View {
                     Section(header: Text("Fundo")) {
                         Toggle("Trocar o fundo no video final", isOn: $fundoOn)
                         Picker("Cenario", selection: $cenario) {
-                            Text("Estudio azul").tag(0); Text("Jornal vermelho").tag(1); Text("Escuro").tag(2); Text("Minha imagem da galeria").tag(3)
+                            Text("Estante com abajur").tag(0); Text("Escritorio com janela").tag(1); Text("Bandeira do Brasil").tag(2)
+                            Text("Painel de madeira com LED").tag(3); Text("Biblioteca classica").tag(4); Text("Moderno com cidade").tag(5)
+                            Text("Degrade azul").tag(6); Text("Degrade vermelho").tag(7); Text("Degrade escuro").tag(8); Text("Minha imagem da galeria").tag(9)
                         }
-                        if cenario == 3 {
+                        if cenario == 9 {
                             PhotosPicker(selection: $fundoItem, matching: .images) { Text(temFundo ? "Trocar imagem (ja escolhida)" : "Escolher imagem da galeria") }
                         }
                     }
