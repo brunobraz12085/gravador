@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 13/12/2026 (noite)
-Matéria principal: festa da posse de Lula com 38 shows, paga com dinheiro público e patrocínio, sem custo total divulgado.
+YOUTUBE - pauta gerada em 14/12/2026 (manhã)
+Matéria principal: Lula diz que não concorda com o fundo eleitoral nem com o partidário, depois de a campanha dele receber cerca de R$ 126 milhões, e no dia seguinte o ajuste fiscal deixa o Fundo Partidário fora do corte.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Posse de Lula terá 38 shows com dinheiro público. Quanto custa?
-2. Imposto novo pra você, festival de 38 shows na posse de Lula
-3. A festa da posse de Lula já tem 38 shows, mas a conta ninguém mostra
+1. Lula critica fundo eleitoral, mas campanha dele recebeu R$ 126 mi
+2. "Não concordo com o fundo": a frase de Lula que não virou corte
+3. Pro idoso, regra mais dura. Pro partido, fundo protegido
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,24 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use as duas fotos anexadas como rostos recortados com contorno branco grosso: Lula recortado no lado esquerdo e Janja recortada no lado direito, separados e sem interagir, claramente como montagem ilustrativa e não como uma cena real. No centro, um palco de show com luzes e caixas de som, e uma nota fiscal gigante com um ponto de interrogação vermelho. Fundo escuro com holofotes. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "QUEM PAGA A FESTA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, uma pilha enorme de notas de dinheiro com uma etiqueta escrita "FUNDO ELEITORAL" e um selo vermelho de proibido meio rasgado. Fundo escuro com holofote. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "CONTRA? R$ 126 MI".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, metade esquerda em fundo cinza e metade direita em fundo vermelho vivo, cores saturadas. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco, claramente como ilustração. No lado esquerdo, uma carteira vazia com moedas caindo, simbolizando o imposto do cidadão. No lado direito, abaixo do rosto, um palco de show com confete. Texto grande em branco com contorno preto, escrito exatamente assim: "38 SHOWS".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo cinza e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Lula no lado esquerdo e o senador Camilo Santana no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, um cofre aberto cheio de dinheiro com um cadeado dourado. Texto grande em branco com contorno preto, escrito exatamente assim: "FUNDO PROTEGIDO".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul escuro e amarelo). Use a foto anexada da Janja como rosto recortado no lado esquerdo, com contorno amarelo, claramente como montagem ilustrativa. No lado direito, a Esplanada dos Ministérios em Brasília com um palco iluminado e fogos, e um cifrão gigante dourado em cima do palco. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "FESTA COM SEU DINHEIRO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul escuro, branco e vermelho). Use a foto anexada de Lula como rosto recortado no lado direito, com contorno vermelho, claramente como montagem ilustrativa. No lado esquerdo, uma balança: num prato, uma bengala de idoso e uma carteira vazia; no outro prato, um saco de dinheiro com o símbolo de cifrão, pesando mais. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "DISCURSO X PRÁTICA".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-A posse de Lula, no dia 5 de janeiro, vai ter 38 shows na Esplanada dos Ministérios, pagos com dinheiro público e patrocínio de empresas. O custo total não foi divulgado, e o governo destinou R$ 15 milhões ao Ministério da Cultura que podem ser usados na festa. Tudo isso na mesma semana em que o Congresso aprovou imposto novo.
+Na diplomação no TSE, Lula disse que não concorda com o fundo eleitoral nem com o fundo partidário. Segundo levantamento do JB News, a campanha dele recebeu cerca de R$ 126 milhões desses fundos. No dia seguinte, o ajuste fiscal foi promulgado com o Fundo Partidário fora do corte, enquanto as regras da perícia do BPC e do INSS na Justiça ficaram mais duras.
 
-Também no vídeo: a tarifa zero aos fins de semana, que o governo calcula em R$ 12 bilhões e o setor em até R$ 20,8 bilhões. O empréstimo de até R$ 590 milhões que Sandro Mabel quer para Goiânia. As emendas de até R$ 57,5 bilhões no Orçamento de 2027. E a promessa de Lula contra os supersalários.
+Também no vídeo: o TCU encontrou R$ 312 milhões em problemas em compras de remédio, com amoxicilina orçada 16 vezes acima do mercado. Inhumas previu R$ 1,2 milhão para a decoração de Natal. O governo criou o 39º ministério, com mil cargos comissionados. E o corte nas emendas parlamentares caiu de 30% para 10%, com ex-deputados ainda indicando emendas em 2027.
 
-Fontes: TV Sim Brasil, Jornal do Comércio, CNN Brasil, Agência Brasil, Jornal Opção, O Hoje, SouBrasília e O Sul. Inscreva-se e ative o sininho.
+Fontes: TCU, Gazeta do Povo, Mais Goiás, Casa Civil, Agência Brasil, O Tempo, InfoMoney, JB News, Brasil de Fato e Agência GBC. Os links estão no material de apoio do canal.
 
-==================================================
-HASHTAGS
-==================================================
-#FalaBrunoBraz #Inhumas #Goias #Goiania #PosseDeLula #Lula #Janja #DinheiroPublico #TarifaZero #SandroMabel #Orcamento2027 #Emendas #Supersalarios #Brasilia #Politica
+#FalaBrunoBraz #Lula #FundoEleitoral #FundoPartidario #AjusteFiscal #EmendasParlamentares #Inhumas #Goias #TCU #BPC #INSS #Congresso #PoliticaBrasileira #DinheiroPublico
