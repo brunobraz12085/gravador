@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 14/12/2026 (manhã)
-Matéria principal: Lula diz que não concorda com o fundo eleitoral nem com o partidário, depois de a campanha dele receber cerca de R$ 126 milhões, e no dia seguinte o ajuste fiscal deixa o Fundo Partidário fora do corte.
+YOUTUBE - pauta gerada em 16/12/2026 (manhã)
+Matéria principal: depois da campanha em que Lula criticou quem propunha mexer na Farmácia Popular e no Pé-de-Meia, o próprio governo mandou ao Congresso uma proposta que tira R$ 1 bi da Farmácia Popular, R$ 2 bi do Pé-de-Meia Universitário e R$ 5,5 bi da Saúde no Orçamento de 2027 (segundo o Estadão). O governo nega corte na Farmácia Popular.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Lula critica fundo eleitoral, mas campanha dele recebeu R$ 126 mi
-2. "Não concordo com o fundo": a frase de Lula que não virou corte
-3. Pro idoso, regra mais dura. Pro partido, fundo protegido
+1. Passou a eleição e o corte caiu na Farmácia Popular
+2. Governo Lula propõe tirar R$ 1 bi da Farmácia Popular em 2027
+3. Remédio perde R$ 1 bi, Saúde perde R$ 5,5 bi. E as emendas?
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, uma pilha enorme de notas de dinheiro com uma etiqueta escrita "FUNDO ELEITORAL" e um selo vermelho de proibido meio rasgado. Fundo escuro com holofote. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "CONTRA? R$ 126 MI".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, uma caixa de remédio grande com uma tesoura vermelha cortando a caixa ao meio e algumas cápsulas caindo. Fundo escuro com holofote. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "CORTOU O REMÉDIO?".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo cinza e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Lula no lado esquerdo e o senador Camilo Santana no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, um cofre aberto cheio de dinheiro com um cadeado dourado. Texto grande em branco com contorno preto, escrito exatamente assim: "FUNDO PROTEGIDO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Lula no lado esquerdo e o ministro Bruno Moretti no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, uma seta vermelha grande apontando para baixo sobre um frasco de remédio. Texto grande em branco com contorno preto, escrito exatamente assim: "R$ 1 BI A MENOS".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul escuro, branco e vermelho). Use a foto anexada de Lula como rosto recortado no lado direito, com contorno vermelho, claramente como montagem ilustrativa. No lado esquerdo, uma balança: num prato, uma bengala de idoso e uma carteira vazia; no outro prato, um saco de dinheiro com o símbolo de cifrão, pesando mais. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "DISCURSO X PRÁTICA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e vermelho). Use a foto anexada de Lula como rosto recortado no lado direito, com contorno vermelho, claramente como montagem ilustrativa. No lado esquerdo, uma balança: num prato, uma cartela de comprimidos pequena e leve; no outro prato, uma pilha alta de notas de dinheiro com uma etiqueta escrita "EMENDAS", pesando muito mais. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "PROMESSA X ORÇAMENTO".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-Na diplomação no TSE, Lula disse que não concorda com o fundo eleitoral nem com o fundo partidário. Segundo levantamento do JB News, a campanha dele recebeu cerca de R$ 126 milhões desses fundos. No dia seguinte, o ajuste fiscal foi promulgado com o Fundo Partidário fora do corte, enquanto as regras da perícia do BPC e do INSS na Justiça ficaram mais duras.
+Na campanha, o remédio do povo era bandeira. Depois da eleição, o governo mandou ao Congresso uma proposta para o Orçamento de 2027 que, segundo o Estadão, tira R$ 1 bilhão da Farmácia Popular, R$ 2 bilhões do Pé-de-Meia Universitário e R$ 5,5 bilhões da Saúde, enquanto as emendas parlamentares podem chegar a R$ 57,5 bilhões. O governo nega corte na Farmácia Popular.
 
-Também no vídeo: o TCU encontrou R$ 312 milhões em problemas em compras de remédio, com amoxicilina orçada 16 vezes acima do mercado. Inhumas previu R$ 1,2 milhão para a decoração de Natal. O governo criou o 39º ministério, com mil cargos comissionados. E o corte nas emendas parlamentares caiu de 30% para 10%, com ex-deputados ainda indicando emendas em 2027.
+Também no vídeo: a Embratur garante R$ 12 milhões para as escolas de samba do Rio, um aposentado de 68 anos de Inhumas briga na Justiça para não perder a casa, o governo de Goiás troca a previsão de sobra por um rombo de R$ 2,9 bilhões depois da eleição, e a redução da maioridade penal aos 16 anos, aprovada por 22 a 7 na comissão, fica fora da pauta da Câmara.
 
-Fontes: TCU, Gazeta do Povo, Mais Goiás, Casa Civil, Agência Brasil, O Tempo, InfoMoney, JB News, Brasil de Fato e Agência GBC. Os links estão no material de apoio do canal.
+Fontes: Estadão, Metrópoles, Mais Goiás, O Popular, Jornal Opção, Portal Democrata, O Tempo, Diário do Rio e Gazeta do Povo. Os links estão no material de apoio do canal.
 
-#FalaBrunoBraz #Lula #FundoEleitoral #FundoPartidario #AjusteFiscal #EmendasParlamentares #Inhumas #Goias #TCU #BPC #INSS #Congresso #PoliticaBrasileira #DinheiroPublico
+#FalaBrunoBraz #FarmaciaPopular #Lula #Orcamento2027 #PeDeMeia #Saude #EmendasParlamentares #MaioridadePenal #HugoMotta #Carnaval #Embratur #Inhumas #Goias #DanielVilela #PoliticaBrasileira
