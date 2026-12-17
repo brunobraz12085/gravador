@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 16/12/2026 (manhã)
-Matéria principal: depois da campanha em que Lula criticou quem propunha mexer na Farmácia Popular e no Pé-de-Meia, o próprio governo mandou ao Congresso uma proposta que tira R$ 1 bi da Farmácia Popular, R$ 2 bi do Pé-de-Meia Universitário e R$ 5,5 bi da Saúde no Orçamento de 2027 (segundo o Estadão). O governo nega corte na Farmácia Popular.
+YOUTUBE - pauta gerada em 17/12/2026 (manhã)
+Matéria principal: uma semana depois de promulgar a PEC do ajuste fiscal, o Senado aprovou entre a noite de quarta (16) e a madrugada de quinta (17), em votação simbólica e em poucos minutos, cinco projetos que criam cerca de R$ 520 milhões em despesas em 2027 (cálculo do jornal O Tempo), incluindo 21,55% de reajuste até 2030 para os servidores da Câmara. Vai à sanção de Lula.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Passou a eleição e o corte caiu na Farmácia Popular
-2. Governo Lula propõe tirar R$ 1 bi da Farmácia Popular em 2027
-3. Remédio perde R$ 1 bi, Saúde perde R$ 5,5 bi. E as emendas?
+1. Meia-noite, 8 minutos: Senado aprova R$ 520 milhões em gastos
+2. Depois do ajuste fiscal, Senado aprova aumento na calada da noite
+3. "Rapidamente": o aumento de 21,55% que passou à meia-noite
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, uma caixa de remédio grande com uma tesoura vermelha cortando a caixa ao meio e algumas cápsulas caindo. Fundo escuro com holofote. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "CORTOU O REMÉDIO?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (azul escuro, amarelo e vermelho), alto contraste. Use a foto anexada de Davi Alcolumbre como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, um relógio grande marcando meia-noite, com uma pilha de notas de dinheiro saindo dele. Fundo noturno com a cúpula do Congresso Nacional em silhueta. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "AUMENTO À MEIA-NOITE".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Lula no lado esquerdo e o ministro Bruno Moretti no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, uma seta vermelha grande apontando para baixo sobre um frasco de remédio. Texto grande em branco com contorno preto, escrito exatamente assim: "R$ 1 BI A MENOS".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Davi Alcolumbre no lado esquerdo e Hugo Motta no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, um cronômetro digital vermelho marcando 8 minutos e um saco de dinheiro. Texto grande em branco com contorno preto, escrito exatamente assim: "R$ 520 MILHÕES".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e vermelho). Use a foto anexada de Lula como rosto recortado no lado direito, com contorno vermelho, claramente como montagem ilustrativa. No lado esquerdo, uma balança: num prato, uma cartela de comprimidos pequena e leve; no outro prato, uma pilha alta de notas de dinheiro com uma etiqueta escrita "EMENDAS", pesando muito mais. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "PROMESSA X ORÇAMENTO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de Davi Alcolumbre como rosto recortado no lado direito, com contorno vermelho, claramente como montagem ilustrativa. No lado esquerdo, um cinto de couro bem apertado com a fivela estourando e moedas voando, simbolizando o ajuste fiscal. Seta vermelha grande subindo com "21,55%" desenhado nela. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "CINTO SÓ PRA VOCÊ".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-Na campanha, o remédio do povo era bandeira. Depois da eleição, o governo mandou ao Congresso uma proposta para o Orçamento de 2027 que, segundo o Estadão, tira R$ 1 bilhão da Farmácia Popular, R$ 2 bilhões do Pé-de-Meia Universitário e R$ 5,5 bilhões da Saúde, enquanto as emendas parlamentares podem chegar a R$ 57,5 bilhões. O governo nega corte na Farmácia Popular.
+Uma semana depois de promulgar a PEC do ajuste fiscal, o Senado aprovou à meia-noite, em votação simbólica e em menos de oito minutos, um reajuste de 21,55% até 2030 para os servidores da Câmara. Junto com outros quatro projetos, a conta chega a cerca de R$ 520 milhões em 2027, segundo o jornal O Tempo. Tudo vai à sanção de Lula.
 
-Também no vídeo: a Embratur garante R$ 12 milhões para as escolas de samba do Rio, um aposentado de 68 anos de Inhumas briga na Justiça para não perder a casa, o governo de Goiás troca a previsão de sobra por um rombo de R$ 2,9 bilhões depois da eleição, e a redução da maioridade penal aos 16 anos, aprovada por 22 a 7 na comissão, fica fora da pauta da Câmara.
+Também no vídeo: a Assembleia de Goiás recebe 14 projetos do governo Daniel Vilela para votar às pressas antes do recesso, Goiânia aprova empréstimo de R$ 590 milhões e muda a regra do IPTU Social, o projeto contra os supersalários é adiado para 2027 e o Congresso vota vetos que podem liberar reajuste acumulado de 16,64% para o Judiciário.
 
-Fontes: Estadão, Metrópoles, Mais Goiás, O Popular, Jornal Opção, Portal Democrata, O Tempo, Diário do Rio e Gazeta do Povo. Os links estão no material de apoio do canal.
+Fontes: O Tempo, Agência Senado, Agência Câmara, Correio Braziliense, CNN Brasil, Exame, InfoMoney/O Globo, Jornal Opção e Diário de Goiás. Os links estão no material de apoio do canal.
 
-#FalaBrunoBraz #FarmaciaPopular #Lula #Orcamento2027 #PeDeMeia #Saude #EmendasParlamentares #MaioridadePenal #HugoMotta #Carnaval #Embratur #Inhumas #Goias #DanielVilela #PoliticaBrasileira
+#FalaBrunoBraz #Senado #DaviAlcolumbre #HugoMotta #AjusteFiscal #Supersalarios #Penduricalhos #GastoPublico #Congresso #Vetos #Goiania #SandroMabel #IPTU #Alego #DanielVilela

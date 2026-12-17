@@ -1,84 +1,89 @@
-FONTES DA PAUTA - gerada em 16/12/2026 (manhã)
-Obs.: antes de gravar, confira se o Congresso votou alguma coisa na quarta (16) ou se Hugo Motta pautou a maioridade penal. Na Bomba do Dia, deixe claro que é uma PROPOSTA do governo ao Congresso e que o governo nega corte na Farmácia Popular.
+FONTES DA PAUTA - gerada em 17/12/2026 (manhã)
+Obs.: antes de gravar, confira o resultado da sessão do Congresso desta quinta (17), marcada para 12h: se os vetos aos reajustes foram derrubados ou não, e se o Orçamento 2027 foi aprovado. Ajuste o bloco 5 conforme o resultado. Na Bomba do Dia, deixe claro que os projetos ainda vão à sanção de Lula e que a Câmara diz respeitar os limites da Lei de Responsabilidade Fiscal.
+Sem notícia nova verificada de Inhumas nas últimas 48h; a pauta regional ficou com Goiânia (região metropolitana) e a Alego.
 
 ==================================================
-MATÉRIA 1 - R$ 12 milhões pro Carnaval do Rio
+MATÉRIA 1 - Alego: 14 projetos "no afogadilho"
 ==================================================
 Links:
-- Metrópoles, coluna Gustavo Zucchi (15/12/2026), pedido de Nikolas: https://www.metropoles.com/colunas/gustavo-zucchi/nikolas-questiona-governo-por-gasto-de-r-12-milhoes-com-carnaval-do-rio
-- Diário do Rio (07/12/2026): https://diariodorio.com/carnaval/2026/12/07/embratur-garante-rs-12-milhoes-para-escolas-de-samba-do-grupo-especial-do-rio-no-carnaval-2027.html
-- Brasil de Fato (09/12/2026): https://www.brasildefato.com.br/2026/12/09/carnaval-no-rio-escolas-de-samba-receberao-r-12-milhoes-da-embratur/
-- Brasilturis (03/02/2026), TCU analisa repasse após enredo sobre Lula: https://brasilturis.com.br/2026/02/03/tcu-analisa-repasse-da-embratur-ao-carnaval-apos-enredo-sobre-lula/
-- Gazeta do Povo (repasse de 2026 e enredo da Acadêmicos de Niterói): https://www.gazetadopovo.com.br/republica/governo-federal-destina-12-milhoes-escolas-samba-carnaval/
-Atenção: não achei decisão final do TCU sobre o caso de 2026. Não diga que houve irregularidade.
+- Jornal Opção (15/12/2026), Cilas Gontijo: https://www.jornalopcao.com.br/goias/chegada-de-14-projetos-do-executivo-pode-estender-trabalhos-da-alego-ate-a-proxima-semana-veja-os-principais-905471/
+- O Hoje (15/12/2026), Daniel prepara pacote para a Alego: https://ohoje.com/2026/12/15/daniel-vilela-prepara-pacote-de-projetos-para-a-alego-e-manifesta-apoio-a-candidatura-de-issy-quinan-a-presidencia/
+- O Popular, pacote de ajuste de incentivos à reforma tributária: https://opopular.com.br/politica/daniel-vilela-envia-pacote-para-ajustar-incentivos-a-reforma-tributaria-1.3491799
+Fatos usados: 14 projetos chegaram na terça (15/12); entre eles Ipasgo Saúde, Código Tributário (Lei 11.651/91), contratos de obras, 11 convênios de ICMS com prazos até 2027/2028, resíduos sólidos. Fala literal de Wagner Neto (SD), presidente da CCJ: "Quatorze projetos são bastante para se voltar a apreciar no afogadilho das últimas horas". Delegado Eduardo Prado (PL): assessoria recebeu às 10h de terça, propostas com cerca de 100 páginas, alerta sobre "jabutis".
+Atenção: a matéria não detalha o que muda no Ipasgo. Não diga que vai haver aumento de mensalidade sem confirmar no texto do projeto (portal.al.go.leg.br).
 Vídeo para procurar:
-- Desfile da Acadêmicos de Niterói no Carnaval 2026 (Globoplay/YouTube): corte de 5 a 10 segundos da comissão de frente ou do carro com a imagem de Lula.
-- Redes do deputado Nikolas Ferreira: vídeo dele falando do repasse, se houver.
+- Canal da Alego no YouTube (TV Alego): sessões de 16 e 17/12; fala de Delegado Eduardo Prado ou Wagner Neto sobre o prazo curto.
 Fotos:
-- Nikolas Ferreira, foto oficial (camara.leg.br, página do deputado) -> nikolas-ferreira.jpg
-- Desfile na Sapucaí (Agência Brasil, Tomaz Silva / Fernando Frazão) -> sapucai-desfile.jpg
-
-==================================================
-MATÉRIA 2 - Idoso de 68 anos ameaçado de despejo
-==================================================
-Links:
-- Mais Goiás (15/12/2026): https://www.maisgoias.com.br/brasil/justica/prefeitura-manda-idoso-deixar-casa-onde-vive-ha-12-anos-com-familia-e-tres-netos-em-inhumas/
-Fatos usados: aposentado de 68 anos, mora desde 2014 com mais 7 pessoas (3 crianças); autorização verbal da prefeitura em 2014; casa de 134 m² em área pública de 21.095 m² para esporte; notificação em 02/06/2026 para sair em 30 dias; 1ª instância negou liminar em 03/12; TJ-GO concedeu urgência em 04/12 até o julgamento do recurso; Procuradoria do Município sem interesse em ceder; prefeitura não respondeu ao jornal.
-Atenção: o nome do aposentado não foi divulgado. Não exponha a família. Se for gravar no local, só com autorização deles.
-Vídeo para procurar:
-- Não há vídeo oficial. Se a prefeitura de Inhumas se manifestar nas redes, use o trecho da nota.
-Fotos:
-- Fachada da Prefeitura de Inhumas (inhumas.go.gov.br ou foto própria) -> prefeitura-inhumas.jpg
-- Fachada do TJ-GO (tjgo.jus.br, sala de imprensa) -> tjgo-fachada.jpg
-
-==================================================
-MATÉRIA 3 - Goiás: de sobra a rombo de R$ 2,9 bi
-==================================================
-Links:
-- Portal Democrata (06/12/2026): https://portaldemocrata.com.br/2026/12/06/goias-preve-deficit-de-r-3185-bilhoes-em-2026-apos-mudanca-na-ldo/
-- Folha de Jaraguá (06/12/2026): https://www.folhadejaragua.com.br/post/rombo-de-r-3-bilh%C3%B5es-goi%C3%A1s-admite-que-d%C3%A9ficit-de-2026-%C3%A9-30-vezes-maior-que-o-previsto
-- CBN Goiânia / O Popular, "Goiás consome 74% da poupança acumulada e reduz reserva para R$ 2 bilhões": https://cbngoiania.com.br/cbn-goiania/papo-politico/goias-consome-74-da-poupanca-acumulada-e-reduz-reserva-para-r-2-bilh-es-1.3490680
-- O Popular, "Governo de Goiás consome 74% da poupança e freia gasto novo": https://opopular.com.br/politica/governo-de-goias-consome-74-da-poupanca-e-freia-gasto-novo-1.3490549
-- Jornal Opção (04/09/2026), falas de Daniel na campanha: https://www.jornalopcao.com.br/ultimas-noticias/absolutamente-risivel-diz-daniel-sobre-criticas-de-adversarios-as-contas-de-goias-865211/
-Números usados: meta antiga = superávit primário de R$ 658,8 mi; nova previsão = déficit primário de R$ 2,944 bi (R$ 3,02 bi com a previdência). Causas segundo o governo: R$ 1,339 bi de restos a pagar, R$ 1,334 bi a mais em investimentos, fim do Fundeinfra (cerca de R$ 1 bi a menos).
-Atenção: não consegui abrir as matérias do O Popular/CBN (site bloqueou); o dado dos 74% e dos R$ 2 bi vem do título publicado. Vale ler a matéria antes de gravar.
-Vídeo para procurar:
-- Canal da Alego no YouTube: sessão em que o projeto de alteração da LDO 2026 foi votado (dezembro).
-- Entrevista do governador sobre as contas (redes do Governo de Goiás).
-Fotos:
+- Wagner Neto, foto oficial (al.go.leg.br, página do deputado) -> wagner-neto.jpg
+- Delegado Eduardo Prado, foto oficial (al.go.leg.br) -> eduardo-prado.jpg
 - Daniel Vilela, foto oficial (goias.gov.br, Secom) -> daniel-vilela.jpg
-- Palácio das Esmeraldas ou fachada da Alego (al.go.leg.br) -> alego-fachada.jpg
+- Plenário da Alego (Agência Assembleia de Notícias) -> alego-plenario.jpg
 
 ==================================================
-MATÉRIA 4 - Maioridade penal aos 16 travada na Câmara
+MATÉRIA 2 - Goiânia: R$ 590 milhões e IPTU mudando
 ==================================================
 Links:
-- O Tempo (15/12/2026), falas de Motta: https://www.otempo.com.br/politica/congresso/2026/12/15/motta-diz-que-tem-que-conversar-com-liderancas-antes-de-pautar-pec-da-reducao-da-maioridade-penal
-- O Tempo (13/12/2026), posição do PT e de Lula: https://www.otempo.com.br/politica/congresso/2026/12/13/congresso-vota-orcamento-de-2027-na-ultima-semana-do-ano-e-motta-decide-se-pauta-maioridade-penal
-- TV Sim Brasil (15/12/2026), relator e proposta do PT: https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/15/camara-negocia-votar-maioridade-penal-16-anos-antes-recesso
-- InfoMoney: https://www.infomoney.com.br/politica/ajuste-fiscal-adia-definicao-sobre-votacao-da-reducao-da-maioridade-penal-na-camara/
-Proposta: PEC 32/2015. Comissão especial aprovou por 22 a 7 em 08/12. Relator Mendonça Filho (PL-PE). Plenário precisa de 308 votos em dois turnos.
+- Diário de Goiás (15/12/2026): https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/
+- Transmissão Política (11/12/2026), 1º turno: https://transmissaopolitica.com.br/cidades/2026/12/11/camara-goiania-aprova-emprestimo-590-milhoes-mabel/
+- CBN Goiânia, 1ª votação do empréstimo e remanejamento de R$ 710 mi: https://www.cbngoiania.com.br/tarde-cbn/camara-aprova-em-1-votac-o-emprestimo-de-r-590-milh-es-e-remanejamento-de-r-710-milh-es-da-prefeitura-1.3490349
+Fatos usados: empréstimo de R$ 590 mi do BNDES com garantia da União aprovado em definitivo em 15/12, 9 votos contra; destino segundo a prefeitura: drenagem, mobilidade, Marginal Botafogo, pontes e parques. Financiamento anterior de R$ 710 mi (Banco do Brasil, gestão Rogério Cruz). Código Tributário aprovado em 1ª votação (11 contra): IPTU Social com isenção integral passa a exigir CadÚnico, sem cadastro = 50% de desconto; teto do valor venal sobe de R$ 181,6 mil para R$ 185 mil; taxa de publicação no Diário Oficial (R$ 43/cm, mínimo R$ 117); preocupação com o fim do desconto de 50% para imóvel em construção.
+Atenção: a reportagem não informa juros nem prazo do empréstimo. A mudança do IPTU ainda depende da 2ª votação.
 Vídeo para procurar:
-- Canal da Câmara (YouTube/TV Câmara): reunião da comissão especial de 08/12/2026, momento do resultado 22 a 7.
-- Entrevista de Hugo Motta em 15/12/2026 ("Não entrou na pauta...").
+- Canal da Câmara Municipal de Goiânia no YouTube: sessão de 15/12/2026, votação do empréstimo.
+- Redes do prefeito Sandro Mabel: vídeo defendendo as obras de drenagem.
 Fotos:
-- Hugo Motta, foto oficial (camara.leg.br ou Agência Câmara) -> hugo-motta.jpg
-- Mendonça Filho, foto oficial (camara.leg.br) -> mendonca-filho.jpg
+- Sandro Mabel, foto oficial (goiania.go.gov.br, Secom) -> sandro-mabel.jpg
+- Fachada/plenário da Câmara de Goiânia (goiania.go.leg.br) -> camara-goiania.jpg
 
 ==================================================
-MATÉRIA 5 (BOMBA DO DIA) - R$ 1 bi a menos na Farmácia Popular
+MATÉRIA 3 - Supersalário fica pra 2027
 ==================================================
 Links:
-- Estadão via Terra (14/12/2026), reportagem de Daniel Weterman: https://www.terra.com.br/economia/orcamento-2027-governo-propoe-reduzir-verbas-de-pe-de-meia-farmacia-popular-e-custeio-apos-pec,2a256012f0836918cdd10c9887fb1bdc0udrg12x.html
-- A Gazeta: https://www.agazeta.com.br/brasil/governo-propoe-retirar-r-1-bilhao-do-farmacia-popular-em-projeto-do-orcamento-de-1226
-- Mix Vale (16/12/2026), Farmácia Popular de R$ 8 bi para R$ 7 bi: https://www.mixvale.com.br/2026/12/16/farmacia-popular-cairia-de-r-8-bilhoes-para-r-7-bilhoes-em-2027/
-- Blog do BG (15/12/2026), contexto da campanha: https://www.blogdobgpb.com.br/2026/12/15/apos-atacar-o-tesouraco-de-flavio-bolsonaro-governo-lula-propoe-cortes-no-pe-de-meia-e-no-farmacia-popular/
-Números usados: total R$ 17,9 bi; Farmácia Popular -R$ 1 bi; Pé-de-Meia Universitário de R$ 3,75 bi para R$ 1,75 bi; Saúde -R$ 5,5 bi; fundo de investimentos +R$ 3 bi; emendas até R$ 57,5 bi. Ofício assinado por Bruno Moretti em 11/12.
-Resposta do governo (sempre citar): Ministério do Planejamento diz que não haverá corte na Farmácia Popular, que o piso da saúde será respeitado na LOA e que o Pé-de-Meia terá recursos quando a lei do programa for criada.
+- CNN Brasil (16/12/2026): https://www.cnnbrasil.com.br/politica/projeto-que-limita-supersalarios-deve-ficar-para-2027/
+- Exame (15/12/2026): https://exame.com/brasil/governo-lula-recua-e-adia-projeto-para-limitar-supersalarios-no-funcionalismo/
+- Diário do Grande ABC (15/12/2026), fala de Camilo Santana: https://www.dgabc.com.br/Noticia/4374521/lider-do-pt-diz-que-projeto-contra-supersalarios-deve-ficar-para-2027
+- Correio Braziliense, Câmara quer reajuste após recuo em supersalários: https://www.correiobraziliense.com.br/politica/2026/12/7555600-camara-quer-reajuste-a-servidores-apos-ajuste-fiscal.html
+Fatos usados: teto de R$ 46.366,19; Lula prometeu enviar na segunda (14) e viajou para o G20 nos EUA; Alckmin adiou após conversas com Fachin, Motta e Alcolumbre; Camilo Santana (líder do PT no Senado): "Vamos aguardar o presidente Lula voltar para encaminhar. Não tem mais tempo". Paulo Pimenta: "O presidente Alckmin está realizando uma série de conversas com todos os poderes". Tramitação só em fevereiro de 2027.
 Vídeo para procurar:
-- Vídeo de campanha de Lula de 08/10/2026 criticando a proposta de Flávio Bolsonaro sobre Pé-de-Meia e Farmácia Popular (horário eleitoral ou redes do PT): corte da fala sobre a Farmácia Popular.
-- Canal do Congresso: sessão de votação do Orçamento 2027 (prevista para quinta, 17/12).
+- Entrevista de Camilo Santana em 15/12/2026 (TV Senado / redes).
+- Discurso de Lula anunciando o pacote fiscal e a "moralização" dos supersalários (canal do Planalto).
 Fotos:
-- Lula, foto oficial (Agência Brasil ou Planalto, Ricardo Stuckert) -> lula.jpg
-- Bruno Moretti, ministro do Planejamento (Agência Brasil ou gov.br/planejamento) -> bruno-moretti.jpg
-- Farmácia Popular / balcão de farmácia (Agência Brasil, banco de imagens) -> farmacia-popular.jpg
+- Camilo Santana, foto oficial (senado.leg.br) -> camilo-santana.jpg
+- Geraldo Alckmin, foto oficial (Agência Brasil / gov.br) -> alckmin.jpg
+- Lula, foto oficial (Agência Brasil, Ricardo Stuckert) -> lula.jpg
+
+==================================================
+MATÉRIA 4 - Vetos podem liberar até 16,64% a mais
+==================================================
+Links:
+- InfoMoney / Agência O Globo (14/12/2026): https://www.infomoney.com.br/mercados/congresso-pode-restabelecer-reajustes-a-servidores-do-judiciario-e-legislativo/
+- TV Sim Brasil (16/12/2026): https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-vota-orcamento-2027-36-vetos-servidores-quinta
+- TV Sim Brasil (10/12/2026), contexto: https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/10/congresso-tenta-aumentar-servidores-apos-ajuste-fiscal
+Fatos usados: sessão conjunta 17/12 às 12h; 36 vetos (a InfoMoney fala em 34); Judiciário e MPU: 8% sancionado em 2026, parcelas de 8% em 2027 e 2028 vetadas, derrubada = 16,64% acumulado; Senado e TCU: licença de até 1 dia a cada 3 trabalhados, conversível em dinheiro, vetada; licenças poderiam ultrapassar o teto; derrubada exige 257 deputados e 41 senadores; Planalto diz que fere a LRF.
+Atenção: as matérias não trazem o custo total em bilhões. Não invente número.
+Vídeo para procurar:
+- Canal do Congresso / TV Câmara: sessão conjunta de 17/12/2026, momento da votação dos vetos (placar no painel).
+Fotos:
+- Davi Alcolumbre, presidente do Congresso (senado.leg.br / Agência Senado) -> davi-alcolumbre.jpg
+- Plenário da Câmara em sessão do Congresso (Agência Câmara) -> sessao-congresso.jpg
+
+==================================================
+MATÉRIA 5 (BOMBA DO DIA) - Senado aprova R$ 520 milhões em minutos
+==================================================
+Links:
+- O Tempo (17/12/2026), Karen Couto: https://www.otempo.com.br/politica/congresso/2026/12/17/senado-aprova-em-minutos-cinco-projetos-que-podem-custar-r-520-milhoes-aos-cofres-publicos-em-2027
+- Agência Senado (17/12/2026): https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-servidores-da-camara-texto-vai-a-sancao
+- Correio Braziliense (16/12/2026), detalhes do PL 6.339/2026: https://www.correiobraziliense.com.br/politica/2026/12/7555600-camara-quer-reajuste-a-servidores-apos-ajuste-fiscal.html
+- Agência Câmara (16/12/2026), urgência: https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe
+- O Tempo (11/12/2026), PEC do ajuste fiscal promulgada: https://www.otempo.com.br/politica/congresso/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal-com-corte-menor-nas-emendas-e-economia-abaixo-do-previsto
+Fatos usados: 5 projetos aprovados entre a noite de 16/12 e a madrugada de 17/12, votação simbólica; total de cerca de R$ 520 mi em 2027 é CÁLCULO DO O TEMPO (diga "segundo o jornal"). PL 6.339/2026: 4 parcelas de 5% (21,55% acumulado até 2030), votado por volta da meia-noite, menos de 8 minutos após anunciado, impacto estimado de R$ 448 mi; relator Izalci Lucas (PL-DF). TCU: até 40% a mais em 913 funções de confiança (R$ 27,7 mi/ano). DPU: 91 cargos em comissão. TRT-4 e TRT-7: novos cargos. Alcolumbre ao relator: "Por favor, Excelência, rapidamente". Votos contrários registrados: Eduardo Girão (Novo-CE) e Magno Malta (PL-ES). Tudo vai à sanção de Lula.
+Resposta da Câmara (sempre citar): o reajuste "recompõe perdas inflacionárias" e respeita os limites da LRF e da EC 143/2026.
+Vídeo para procurar:
+- TV Senado / canal do Senado no YouTube: sessão deliberativa de 16/12/2026, perto da meia-noite; cortar o trecho de Alcolumbre dizendo "Por favor, Excelência, rapidamente" e o anúncio do resultado simbólico.
+- Discurso de Eduardo Girão ou Magno Malta contra os projetos, se houver.
+Fotos:
+- Davi Alcolumbre, foto oficial (Agência Senado) -> davi-alcolumbre.jpg
+- Hugo Motta, foto oficial (camara.leg.br) -> hugo-motta.jpg
+- Izalci Lucas, foto oficial (senado.leg.br) -> izalci-lucas.jpg
+- Eduardo Girão, foto oficial (senado.leg.br) -> eduardo-girao.jpg
+- Plenário do Senado à noite (Agência Senado, Waldemir Barreto / Jefferson Rudy) -> senado-plenario.jpg
