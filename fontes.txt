@@ -1,89 +1,92 @@
-FONTES DA PAUTA - gerada em 17/12/2026 (manhã)
-Obs.: antes de gravar, confira o resultado da sessão do Congresso desta quinta (17), marcada para 12h: se os vetos aos reajustes foram derrubados ou não, e se o Orçamento 2027 foi aprovado. Ajuste o bloco 5 conforme o resultado. Na Bomba do Dia, deixe claro que os projetos ainda vão à sanção de Lula e que a Câmara diz respeitar os limites da Lei de Responsabilidade Fiscal.
-Sem notícia nova verificada de Inhumas nas últimas 48h; a pauta regional ficou com Goiânia (região metropolitana) e a Alego.
+FONTES DA PAUTA - gerada em 18/12/2026 (manhã)
+Obs.: antes de gravar, confira se houve novidade no caso Deltan Dallagnol (devolução do pedido de vista de André Mendonça ou nova decisão no STF) e se a Alego votou a LOA 2027 de Goiás. Na Bomba do Dia, deixe claro que o Orçamento ainda vai à sanção de Lula e que emenda parlamentar é prevista em lei.
+Matéria de Inhumas: a notícia é de 15/12 (Mais Goiás); não há fato novo verificado de Inhumas nas últimas 48h. A última sessão ordinária da Câmara de Inhumas foi em 17/12 (inhumas.go.leg.br), sem pauta publicada no site.
 
 ==================================================
-MATÉRIA 1 - Alego: 14 projetos "no afogadilho"
+MATÉRIA 1 - Inhumas: idoso de 68 anos ameaçado de despejo
 ==================================================
 Links:
-- Jornal Opção (15/12/2026), Cilas Gontijo: https://www.jornalopcao.com.br/goias/chegada-de-14-projetos-do-executivo-pode-estender-trabalhos-da-alego-ate-a-proxima-semana-veja-os-principais-905471/
-- O Hoje (15/12/2026), Daniel prepara pacote para a Alego: https://ohoje.com/2026/12/15/daniel-vilela-prepara-pacote-de-projetos-para-a-alego-e-manifesta-apoio-a-candidatura-de-issy-quinan-a-presidencia/
-- O Popular, pacote de ajuste de incentivos à reforma tributária: https://opopular.com.br/politica/daniel-vilela-envia-pacote-para-ajustar-incentivos-a-reforma-tributaria-1.3491799
-Fatos usados: 14 projetos chegaram na terça (15/12); entre eles Ipasgo Saúde, Código Tributário (Lei 11.651/91), contratos de obras, 11 convênios de ICMS com prazos até 2027/2028, resíduos sólidos. Fala literal de Wagner Neto (SD), presidente da CCJ: "Quatorze projetos são bastante para se voltar a apreciar no afogadilho das últimas horas". Delegado Eduardo Prado (PL): assessoria recebeu às 10h de terça, propostas com cerca de 100 páginas, alerta sobre "jabutis".
-Atenção: a matéria não detalha o que muda no Ipasgo. Não diga que vai haver aumento de mensalidade sem confirmar no texto do projeto (portal.al.go.leg.br).
+- Mais Goiás (15/12/2026), Inglid Martins: https://www.maisgoias.com.br/brasil/justica/prefeitura-manda-idoso-deixar-casa-onde-vive-ha-12-anos-com-familia-e-tres-netos-em-inhumas/
+Fatos usados: servidor público aposentado, 68 anos, mora há 12 anos com mais 7 pessoas (3 crianças) em casa construída em área pública municipal destinada a esporte, onde era vigilante; diz ter recebido autorização verbal em 2014. Notificação de 2/6/2026 para desocupar em 30 dias. Defensoria Pública tentou negociar. Em 3/12 a 1ª instância negou liminar; em 4/12 o TJ-GO concedeu a urgência até o julgamento definitivo do recurso. Terreno de 21.095,14 m², casa de 134,10 m² (menos de 1%). Procuradoria-Geral do Município: "não tem interesse" em ceder o espaço para moradia. Fala da esposa: "Como uma pessoa que ganha um salário mínimo sobrevive hoje em dia?"
+Atenção: a autorização verbal é a versão da família, relatada pela reportagem. A decisão do TJ é provisória e não reconhece direito definitivo ao terreno. Não cite o nome do morador.
 Vídeo para procurar:
-- Canal da Alego no YouTube (TV Alego): sessões de 16 e 17/12; fala de Delegado Eduardo Prado ou Wagner Neto sobre o prazo curto.
+- Não há vídeo oficial. Se possível, imagem da fachada da Prefeitura de Inhumas ou do Fórum de Inhumas (sem mostrar a família nem a casa).
 Fotos:
-- Wagner Neto, foto oficial (al.go.leg.br, página do deputado) -> wagner-neto.jpg
-- Delegado Eduardo Prado, foto oficial (al.go.leg.br) -> eduardo-prado.jpg
-- Daniel Vilela, foto oficial (goias.gov.br, Secom) -> daniel-vilela.jpg
-- Plenário da Alego (Agência Assembleia de Notícias) -> alego-plenario.jpg
+- Fachada da Prefeitura de Inhumas (inhumas.go.gov.br) -> prefeitura-inhumas.jpg
+- Fachada do Tribunal de Justiça de Goiás (tjgo.jus.br, Centro de Comunicação Social) -> tjgo-fachada.jpg
 
 ==================================================
-MATÉRIA 2 - Goiânia: R$ 590 milhões e IPTU mudando
+MATÉRIA 2 - Orçamento de Goiás: 1.145 emendas aprovadas
 ==================================================
 Links:
-- Diário de Goiás (15/12/2026): https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/
-- Transmissão Política (11/12/2026), 1º turno: https://transmissaopolitica.com.br/cidades/2026/12/11/camara-goiania-aprova-emprestimo-590-milhoes-mabel/
-- CBN Goiânia, 1ª votação do empréstimo e remanejamento de R$ 710 mi: https://www.cbngoiania.com.br/tarde-cbn/camara-aprova-em-1-votac-o-emprestimo-de-r-590-milh-es-e-remanejamento-de-r-710-milh-es-da-prefeitura-1.3490349
-Fatos usados: empréstimo de R$ 590 mi do BNDES com garantia da União aprovado em definitivo em 15/12, 9 votos contra; destino segundo a prefeitura: drenagem, mobilidade, Marginal Botafogo, pontes e parques. Financiamento anterior de R$ 710 mi (Banco do Brasil, gestão Rogério Cruz). Código Tributário aprovado em 1ª votação (11 contra): IPTU Social com isenção integral passa a exigir CadÚnico, sem cadastro = 50% de desconto; teto do valor venal sobe de R$ 181,6 mil para R$ 185 mil; taxa de publicação no Diário Oficial (R$ 43/cm, mínimo R$ 117); preocupação com o fim do desconto de 50% para imóvel em construção.
-Atenção: a reportagem não informa juros nem prazo do empréstimo. A mudança do IPTU ainda depende da 2ª votação.
+- Agência Assembleia (17/12/2026), relatório da LOA 2027: https://portal.al.go.leg.br/noticias/169429
+- Portal Democrata (17/12/2026), emendas da UEG rejeitadas: https://portaldemocrata.com.br/2026/12/17/relator-rejeita-duas-emendas-para-ampliar-recursos-da-ueg-no-orcamento-de-2027/
+- Goyaz (10/11/2026), números da proposta (R$ 54,31 bi; emendas impositivas R$ 573,9 mi): https://goyaz.com.br/loa-de-2027-abre-debate-sobre-cortes-na-saude-e-investimentos-em-goias/
+- O Popular, "Base insiste em sobrevivência de programa com emendas extras": https://opopular.com.br/politica/base-insiste-em-sobrevivencia-de-programa-com-emendas-extras-1.3492669
+- CBN Goiânia, "Líder do governo na Alego deve barrar tentativa de manter emendas extras": https://cbngoiania.com.br/tarde-cbn/na-trilha-da-politica/lider-do-governo-na-alego-deve-barrar-tentativa-de-manter-emendas-extras-no-orcamento-de-2027-1.3492943
+- O Popular, "Oposição critica verba para a UEG e adia votação da LOA 2027": https://opopular.com.br/politica/oposic-o-critica-verba-para-a-ueg-e-adia-votac-o-da-loa-2027-1.3493126
+Fatos usados: relator Wagner Camargo Neto (SD); 1.145 emendas impositivas, todas acolhidas; emenda de cerca de R$ 80 mi (Gomide, PT) para a UEG negada; emenda de R$ 8 mi (Bia de Lima, PT) reduzida a R$ 2 mi; Estado paga R$ 1,2 bi de amortização da dívida com a União e R$ 360 mi de juros e multas; pedido de vista; reunião com a secretária Renata Noleto na segunda (21). Emendas impositivas na proposta: R$ 573,9 mi, cerca de R$ 14 mi por deputado (41 deputados).
+Atenção: não consegui abrir as matérias do O Popular e da CBN (só manchetes). A frase sobre "programa de emendas extras" está atribuída ao jornal; não dê valores dele. O valor de R$ 573,9 mi é da proposta de novembro, pode ter mudado no relatório.
 Vídeo para procurar:
-- Canal da Câmara Municipal de Goiânia no YouTube: sessão de 15/12/2026, votação do empréstimo.
-- Redes do prefeito Sandro Mabel: vídeo defendendo as obras de drenagem.
+- TV Alego (YouTube): reunião da Comissão de Tributação, Finanças e Orçamento de 17/12/2026; fala de Wagner Neto sobre falta de folga ou de Antônio Gomide sobre a UEG.
 Fotos:
-- Sandro Mabel, foto oficial (goiania.go.gov.br, Secom) -> sandro-mabel.jpg
-- Fachada/plenário da Câmara de Goiânia (goiania.go.leg.br) -> camara-goiania.jpg
+- Wagner Neto, foto oficial (al.go.leg.br) -> wagner-neto.jpg
+- Antônio Gomide, foto oficial (al.go.leg.br) -> antonio-gomide.jpg
+- Talles Barreto, líder do governo, foto oficial (al.go.leg.br) -> talles-barreto.jpg
+- Fachada da UEG (ueg.br) -> ueg-fachada.jpg
 
 ==================================================
-MATÉRIA 3 - Supersalário fica pra 2027
+MATÉRIA 3 - Governo admite rombo de até R$ 60 bilhões
 ==================================================
 Links:
-- CNN Brasil (16/12/2026): https://www.cnnbrasil.com.br/politica/projeto-que-limita-supersalarios-deve-ficar-para-2027/
-- Exame (15/12/2026): https://exame.com/brasil/governo-lula-recua-e-adia-projeto-para-limitar-supersalarios-no-funcionalismo/
-- Diário do Grande ABC (15/12/2026), fala de Camilo Santana: https://www.dgabc.com.br/Noticia/4374521/lider-do-pt-diz-que-projeto-contra-supersalarios-deve-ficar-para-2027
-- Correio Braziliense, Câmara quer reajuste após recuo em supersalários: https://www.correiobraziliense.com.br/politica/2026/12/7555600-camara-quer-reajuste-a-servidores-apos-ajuste-fiscal.html
-Fatos usados: teto de R$ 46.366,19; Lula prometeu enviar na segunda (14) e viajou para o G20 nos EUA; Alckmin adiou após conversas com Fachin, Motta e Alcolumbre; Camilo Santana (líder do PT no Senado): "Vamos aguardar o presidente Lula voltar para encaminhar. Não tem mais tempo". Paulo Pimenta: "O presidente Alckmin está realizando uma série de conversas com todos os poderes". Tramitação só em fevereiro de 2027.
+- Informa Noroeste (18/12/2026): https://informanoroeste.com.br/contas-publicas-devem-fechar-2026-com-deficit-de-ate-r-60-bilhoes-devido-a-subsidios-aos-combustiveis-afirma-ministro/
+- Brasil 247 (17/12/2026), com a meta original de 2026: https://www.brasil247.com/brasilia/congresso-aprova-orcamento-e-blinda-emendas-apesar-do-ajuste-fiscal
+Fatos usados: Dario Durigan, em encontro com jornalistas em 17/12, previu déficit primário de R$ 50 bi a R$ 60 bi em 2026 (cerca de 0,4% do PIB); meta original era superávit de R$ 34,2 bi; subsídios aos combustíveis somaram cerca de R$ 60 bi até novembro (criados após o conflito EUA x Irã); ele defende encerrar os subsídios temporários; meta de superávit a partir de 2027.
+Atenção: é previsão do ministro, o número oficial sai no início de 2027. Vale buscar a mesma fala em Valor, Folha, g1 ou Agência Brasil antes de gravar.
 Vídeo para procurar:
-- Entrevista de Camilo Santana em 15/12/2026 (TV Senado / redes).
-- Discurso de Lula anunciando o pacote fiscal e a "moralização" dos supersalários (canal do Planalto).
+- Fala de Dario Durigan no encontro de fim de ano com jornalistas (17/12), canal do Ministério da Fazenda ou trechos em telejornais.
 Fotos:
-- Camilo Santana, foto oficial (senado.leg.br) -> camilo-santana.jpg
-- Geraldo Alckmin, foto oficial (Agência Brasil / gov.br) -> alckmin.jpg
-- Lula, foto oficial (Agência Brasil, Ricardo Stuckert) -> lula.jpg
+- Dario Durigan, foto oficial (Agência Brasil / gov.br/fazenda) -> dario-durigan.jpg
+- Bomba de combustível em posto (Agência Brasil, banco de imagens) -> posto-combustivel.jpg
 
 ==================================================
-MATÉRIA 4 - Vetos podem liberar até 16,64% a mais
+MATÉRIA 4 - Deltan: 2,9 milhões de votos em jogo
 ==================================================
 Links:
-- InfoMoney / Agência O Globo (14/12/2026): https://www.infomoney.com.br/mercados/congresso-pode-restabelecer-reajustes-a-servidores-do-judiciario-e-legislativo/
-- TV Sim Brasil (16/12/2026): https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/16/congresso-vota-orcamento-2027-36-vetos-servidores-quinta
-- TV Sim Brasil (10/12/2026), contexto: https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/10/congresso-tenta-aumentar-servidores-apos-ajuste-fiscal
-Fatos usados: sessão conjunta 17/12 às 12h; 36 vetos (a InfoMoney fala em 34); Judiciário e MPU: 8% sancionado em 2026, parcelas de 8% em 2027 e 2028 vetadas, derrubada = 16,64% acumulado; Senado e TCU: licença de até 1 dia a cada 3 trabalhados, conversível em dinheiro, vetada; licenças poderiam ultrapassar o teto; derrubada exige 257 deputados e 41 senadores; Planalto diz que fere a LRF.
-Atenção: as matérias não trazem o custo total em bilhões. Não invente número.
+- CNN Brasil (17/12/2026), início do julgamento: https://www.cnnbrasil.com.br/politica/tse-julgamento-sobre-candidatura-de-dallagnol-ao-senado/
+- CartaCapital (17/12/2026), placar 4 a 0 e pedido de vista: https://www.cartacapital.com.br/justica/tse-forma-maioria-contra-dallagnol-mas-nao-conclui-a-votacao-saiba-os-proximos-passos/
+- Agência Brasil (12/2026): https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/tse-maioria-vota-contra-candidatura-de-dallagnol-mendonca-pede-vista
+- Jovem Pan, Fux restabelece diplomação após decisão de ministro do TSE: https://jovempan.com.br/politica/fux-derruba-decisao-de-ministro-do-tse-e-restabelece-diplomacao-dallagnol/
+- CartaCapital, íntegra da decisão de Fux: https://www.cartacapital.com.br/justica/leia-a-decisao-de-fux-que-restabeleceu-diplomacao-de-deltan-dallagnol/
+- TV Sim Brasil (18/12/2026), cronologia completa: https://tvsimbrasil.com.br/pr/parana/eleicoes-2026/noticia/2026/12/18/tse-suspende-stf-repoe-diploma-dallagnol-senado
+Fatos usados: Deltan (Novo-PR) teve cerca de 2,9 milhões de votos; em 2023 o TSE cassou o registro de deputado por fraude à Lei da Ficha Limpa (exoneração antecipada do MPF). 16/12: Flávio Dino (STF) suspendeu a diplomação; horas depois Luiz Fux derrubou a decisão. 17/12: TSE com 4 a 0 contra o registro (relator Floriano de Azevedo Marques, Estela Aranha, Sebastião Reis Júnior e Ricardo Villas Bôas Cueva); André Mendonça pediu vista; diplomação em Curitiba à tarde; à noite Floriano suspendeu os efeitos do diploma e Fux restabeleceu. Se indeferido, votos anulados e possível nova eleição no Paraná. Caso estava há mais de dois meses sem julgamento no plenário (CNN).
+Atenção: o julgamento não acabou. Não diga que Deltan foi cassado nem que está garantido no cargo.
 Vídeo para procurar:
-- Canal do Congresso / TV Câmara: sessão conjunta de 17/12/2026, momento da votação dos vetos (placar no painel).
+- Canal do TSE no YouTube: sessão plenária de 17/12/2026; trecho do pedido de vista de André Mendonça.
+- Cerimônia de diplomação do TRE-PR em Curitiba (17/12), canal do TRE-PR.
 Fotos:
-- Davi Alcolumbre, presidente do Congresso (senado.leg.br / Agência Senado) -> davi-alcolumbre.jpg
-- Plenário da Câmara em sessão do Congresso (Agência Câmara) -> sessao-congresso.jpg
+- Deltan Dallagnol (foto oficial da Câmara, legislatura 2023, camara.leg.br, ou Agência Brasil) -> deltan-dallagnol.jpg
+- Luiz Fux, foto oficial (STF, Rosinei Coutinho / Carlos Moura) -> luiz-fux.jpg
+- Flávio Dino, foto oficial (STF) -> flavio-dino.jpg
+- André Mendonça, foto oficial (STF/TSE) -> andre-mendonca.jpg
+- Plenário do TSE (Antonio Augusto / Secom TSE) -> tse-plenario.jpg
 
 ==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Senado aprova R$ 520 milhões em minutos
+MATÉRIA 5 (BOMBA DO DIA) - Recorde: R$ 68,7 bilhões em emendas
 ==================================================
 Links:
-- O Tempo (17/12/2026), Karen Couto: https://www.otempo.com.br/politica/congresso/2026/12/17/senado-aprova-em-minutos-cinco-projetos-que-podem-custar-r-520-milhoes-aos-cofres-publicos-em-2027
-- Agência Senado (17/12/2026): https://www12.senado.leg.br/noticias/materias/2026/12/17/senado-aprova-reajuste-para-servidores-da-camara-texto-vai-a-sancao
-- Correio Braziliense (16/12/2026), detalhes do PL 6.339/2026: https://www.correiobraziliense.com.br/politica/2026/12/7555600-camara-quer-reajuste-a-servidores-apos-ajuste-fiscal.html
-- Agência Câmara (16/12/2026), urgência: https://www.camara.leg.br/noticias/1330391-plenario-aprova-urgencia-para-cinco-projetos-de-lei-acompanhe
-- O Tempo (11/12/2026), PEC do ajuste fiscal promulgada: https://www.otempo.com.br/politica/congresso/2026/12/11/congresso-promulga-pec-do-ajuste-fiscal-com-corte-menor-nas-emendas-e-economia-abaixo-do-previsto
-Fatos usados: 5 projetos aprovados entre a noite de 16/12 e a madrugada de 17/12, votação simbólica; total de cerca de R$ 520 mi em 2027 é CÁLCULO DO O TEMPO (diga "segundo o jornal"). PL 6.339/2026: 4 parcelas de 5% (21,55% acumulado até 2030), votado por volta da meia-noite, menos de 8 minutos após anunciado, impacto estimado de R$ 448 mi; relator Izalci Lucas (PL-DF). TCU: até 40% a mais em 913 funções de confiança (R$ 27,7 mi/ano). DPU: 91 cargos em comissão. TRT-4 e TRT-7: novos cargos. Alcolumbre ao relator: "Por favor, Excelência, rapidamente". Votos contrários registrados: Eduardo Girão (Novo-CE) e Magno Malta (PL-ES). Tudo vai à sanção de Lula.
-Resposta da Câmara (sempre citar): o reajuste "recompõe perdas inflacionárias" e respeita os limites da LRF e da EC 143/2026.
+- O Tempo (17/12/2026): https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014
+- Agência Câmara, Congresso aprova LDO e Orçamento 2027: https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027
+- Brasil 247 (17/12/2026), detalhes do corte de 30% para 10%: https://www.brasil247.com/brasilia/congresso-aprova-orcamento-e-blinda-emendas-apesar-do-ajuste-fiscal
+- Agência Senado (17/12/2026), vetos aos reajustes derrubados: https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu
+- Metrópoles: https://www.metropoles.com/brasil/congresso-derruba-vetos-e-libera-reajustes-no-judiciario-mpu-senado-e-tcu
+Fatos usados: Orçamento 2027 aprovado em 17/12 em votação simbólica, com votos contrários do Novo; R$ 68,7 bi em emendas, maior valor desde 2014 (O Tempo); R$ 61 bi em 2026 (+12,6%); R$ 57,4 bi em emendas propriamente ditas (R$ 28,5 bi individuais, R$ 16,3 bi bancadas, R$ 12,7 bi comissões) e R$ 11,3 bi na programação dos ministérios; corte proposto de 30% caiu para 10%; fundo partidário de R$ 1,5 bi virou despesa obrigatória; salário mínimo previsto R$ 1.743; relator Eduardo Braga (MDB-AM): "Isso tem a ver com a vontade de quem me elegeu" (sobre R$ 1,49 bi de emendas de bancada do Amazonas). Vetos: Judiciário e MPU com 8% em julho de 2027 e 8% em julho de 2028; Senado e TCU com reajustes escalonados 2027-2029. Vai à sanção de Lula.
+Atenção: emenda parlamentar é legal; a crítica é de prioridade. Fontes divergem no número total de vetos derrubados (17 ou 19), por isso o roteiro não cita.
 Vídeo para procurar:
-- TV Senado / canal do Senado no YouTube: sessão deliberativa de 16/12/2026, perto da meia-noite; cortar o trecho de Alcolumbre dizendo "Por favor, Excelência, rapidamente" e o anúncio do resultado simbólico.
-- Discurso de Eduardo Girão ou Magno Malta contra os projetos, se houver.
+- TV Câmara / canal do Congresso: sessão conjunta de 17/12/2026; fala de Eduardo Braga sobre o Amazonas e o anúncio da aprovação simbólica.
+- Falas de Adriana Ventura (Novo-SP) ou Kim Kataguiri contra o texto.
 Fotos:
-- Davi Alcolumbre, foto oficial (Agência Senado) -> davi-alcolumbre.jpg
-- Hugo Motta, foto oficial (camara.leg.br) -> hugo-motta.jpg
-- Izalci Lucas, foto oficial (senado.leg.br) -> izalci-lucas.jpg
-- Eduardo Girão, foto oficial (senado.leg.br) -> eduardo-girao.jpg
-- Plenário do Senado à noite (Agência Senado, Waldemir Barreto / Jefferson Rudy) -> senado-plenario.jpg
+- Eduardo Braga, foto oficial (senado.leg.br / Agência Senado) -> eduardo-braga.jpg
+- Davi Alcolumbre, presidente do Congresso (Agência Senado) -> davi-alcolumbre.jpg
+- Lula, foto oficial (Agência Brasil / Planalto, Ricardo Stuckert) -> lula.jpg
+- Sessão do Congresso (Agência Câmara / Agência Senado) -> sessao-congresso.jpg

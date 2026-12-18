@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 17/12/2026 (manhã)
-Matéria principal: uma semana depois de promulgar a PEC do ajuste fiscal, o Senado aprovou entre a noite de quarta (16) e a madrugada de quinta (17), em votação simbólica e em poucos minutos, cinco projetos que criam cerca de R$ 520 milhões em despesas em 2027 (cálculo do jornal O Tempo), incluindo 21,55% de reajuste até 2030 para os servidores da Câmara. Vai à sanção de Lula.
+YOUTUBE - pauta gerada em 18/12/2026 (manhã)
+Matéria principal: uma semana depois de promulgar a PEC do ajuste fiscal, o Congresso aprovou na quinta (17) o Orçamento de 2027 com R$ 68,7 bilhões em emendas parlamentares, o maior valor desde 2014 (O Tempo), e na mesma sessão derrubou os vetos de Lula a reajustes do Judiciário e do MPU. Vai à sanção de Lula.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Meia-noite, 8 minutos: Senado aprova R$ 520 milhões em gastos
-2. Depois do ajuste fiscal, Senado aprova aumento na calada da noite
-3. "Rapidamente": o aumento de 21,55% que passou à meia-noite
+1. R$ 68,7 bilhões em emendas: o maior valor desde 2014
+2. Ajuste fiscal pra quem? Congresso aprova recorde de emendas
+3. "Vontade de quem me elegeu": o Orçamento de R$ 68,7 bi em emendas
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (azul escuro, amarelo e vermelho), alto contraste. Use a foto anexada de Davi Alcolumbre como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, um relógio grande marcando meia-noite, com uma pilha de notas de dinheiro saindo dele. Fundo noturno com a cúpula do Congresso Nacional em silhueta. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "AUMENTO À MEIA-NOITE".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (azul escuro, amarelo e vermelho), alto contraste. Use a foto anexada de Eduardo Braga como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, uma montanha de notas de dinheiro com uma faixa vermelha escrita "RECORDE", e a cúpula do Congresso Nacional em silhueta ao fundo. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "R$ 68,7 BILHÕES".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Davi Alcolumbre no lado esquerdo e Hugo Motta no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, um cronômetro digital vermelho marcando 8 minutos e um saco de dinheiro. Texto grande em branco com contorno preto, escrito exatamente assim: "R$ 520 MILHÕES".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Davi Alcolumbre no lado esquerdo e Eduardo Braga no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, um cinto de couro apertado com a fivela estourando e notas de dinheiro voando para cima. Texto grande em branco com contorno preto, escrito exatamente assim: "AJUSTE PRA QUEM?".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de Davi Alcolumbre como rosto recortado no lado direito, com contorno vermelho, claramente como montagem ilustrativa. No lado esquerdo, um cinto de couro bem apertado com a fivela estourando e moedas voando, simbolizando o ajuste fiscal. Seta vermelha grande subindo com "21,55%" desenhado nela. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "CINTO SÓ PRA VOCÊ".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de Eduardo Braga como rosto recortado no lado direito, com contorno vermelho, claramente como montagem ilustrativa. No lado esquerdo, uma balança desequilibrada: no prato que pesa mais, uma pilha enorme de dinheiro; no prato leve, uma carteira vazia com uma moeda. Seta vermelha grande apontando para a pilha de dinheiro. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "RECORDE PRA ELES".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-Uma semana depois de promulgar a PEC do ajuste fiscal, o Senado aprovou à meia-noite, em votação simbólica e em menos de oito minutos, um reajuste de 21,55% até 2030 para os servidores da Câmara. Junto com outros quatro projetos, a conta chega a cerca de R$ 520 milhões em 2027, segundo o jornal O Tempo. Tudo vai à sanção de Lula.
+Uma semana depois de promulgar a PEC do ajuste fiscal, o Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões em emendas parlamentares, o maior valor desde 2014. Na mesma sessão, derrubou os vetos de Lula e liberou mais 8% em 2027 e 8% em 2028 para o Judiciário e o MPU. O Orçamento vai à sanção.
 
-Também no vídeo: a Assembleia de Goiás recebe 14 projetos do governo Daniel Vilela para votar às pressas antes do recesso, Goiânia aprova empréstimo de R$ 590 milhões e muda a regra do IPTU Social, o projeto contra os supersalários é adiado para 2027 e o Congresso vota vetos que podem liberar reajuste acumulado de 16,64% para o Judiciário.
+Também no vídeo: um aposentado de 68 anos de Inhumas que a prefeitura quer tirar da casa onde vive há 12 anos, o Orçamento de Goiás com 1.145 emendas de deputados acolhidas e a UEG de fora, o governo federal prevendo rombo de até R$ 60 bilhões em 2026 e a novela do diploma de Deltan Dallagnol, com 2,9 milhões de votos em jogo no TSE.
 
-Fontes: O Tempo, Agência Senado, Agência Câmara, Correio Braziliense, CNN Brasil, Exame, InfoMoney/O Globo, Jornal Opção e Diário de Goiás. Os links estão no material de apoio do canal.
+Fontes: O Tempo, Agência Senado, Agência Câmara, Agência Brasil, CNN Brasil, CartaCapital, Jovem Pan, Mais Goiás, Agência Assembleia (Alego) e O Popular. Os links estão no material de apoio do canal.
 
-#FalaBrunoBraz #Senado #DaviAlcolumbre #HugoMotta #AjusteFiscal #Supersalarios #Penduricalhos #GastoPublico #Congresso #Vetos #Goiania #SandroMabel #IPTU #Alego #DanielVilela
+#FalaBrunoBraz #Orcamento2027 #EmendasParlamentares #AjusteFiscal #Congresso #EduardoBraga #GastoPublico #Judiciario #DeltanDallagnol #TSE #Deficit #Alego #Goias #Inhumas #UEG
