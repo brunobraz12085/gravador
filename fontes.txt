@@ -1,96 +1,97 @@
-FONTES DA PAUTA - gerada em 19/12/2026 (manhã)
-Obs.: não encontrei fato político novo e verificado de Inhumas nas últimas 48h (a última sessão ordinária da Câmara de Inhumas foi em 17/12, sem pauta publicada no site; a nota de esclarecimento da Câmara sobre as finanças é de 05/12). Por isso a matéria regional é de Goiânia, citando o impacto pra quem mora na região.
-Antes de gravar, confira: (1) se a Câmara de Goiânia já fez a 2ª votação do Código Tributário; (2) o resultado final da súmula das pautas-bomba no STF (o plenário virtual fechava às 23h59 de 18/12); (3) se há novidade no caso BRB/Master.
+FONTES DA PAUTA - gerada em 20/12/2026 (manhã, domingo)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão ordinária da Câmara foi em 17/12, sem pauta detalhada no site). O gancho local é a UEG, que tem unidade em Inhumas (ueg.br/inhumas), dentro da votação do orçamento de Goiás.
+Antes de gravar, confira: (1) se a Alego votou a LOA 2027 na segunda (21/12) e se a UEG ganhou reforço; (2) se Lula já sancionou ou vetou algo do Orçamento 2027; (3) se a Câmara dos Deputados votou os projetos da CBS (agro e filantrópicas).
 
 ==================================================
-MATÉRIA 1 - Goiânia: imposto pode encarecer imóvel em 10%
+MATÉRIA 1 - STF pede 90 dias pra código de ética
 ==================================================
 Links:
-- Transmissão Política (16/12/2026), voto de Lucas Kitão: https://transmissaopolitica.com.br/cidades/2026/12/16/kitao-codigo-tributario-goiania-custo-imoveis/
-- Brasil em Folhas (12/2026), empréstimos e mudanças tributárias de Mabel: https://brasilemfolhas.com.br/2026/12/camara-de-goiania-aprova-emprestimos-e-mudancas-tributarias-de-mabel/
-- Jornal Goiás, coluna Antenado (16/12/2026), empréstimo de R$ 590 mi: https://www1.jornalgoias.com.br/daniel-define-secretariado-goiania-aprova-emprestimo-milionario/
-- O Popular, "Câmara de Goiânia cria 120 cargos comissionados e concede reajuste": https://opopular.com.br/politica/camara-de-goiania-cria-120-cargos-comissionados-e-concede-reajuste-1.3493121
-- O Popular, "Ampliação do número de comissionados fortalece independência do Legislativo, diz Policarpo": https://opopular.com.br/politica/ampliac-o-do-numero-de-comissionados-fortalece-independencia-do-legislativo-diz-policarpo-1.3493372
-- Portal Democrata (06/11/2026), concurso da Câmara homologado: https://portaldemocrata.com.br/2026/11/06/romario-policarpo-homologa-concurso-da-camara-de-goiania-e-convocacoes-podem-comecar-em-2027/
-Fatos usados: Código Tributário de Goiânia (autoria do Paço) aprovado em 1ª votação por 17 a 11, com 1 abstenção; amplia a base do ISS da construção civil incluindo materiais; cria taxa para aprovação de projetos; reduz o desconto de 50% no IPTU de imóveis em obra; Kitão cita estimativa de entidades do setor de cerca de 10% de alta no valor das unidades; fala: "Eles vão pagar o imposto, mas vão repassar esse custo para o consumidor final". Empréstimo de R$ 590 mi com o BNDES (garantia da União) aprovado em 15/12, para drenagem, mobilidade e recuperação ambiental. Concurso da Câmara homologado em novembro: 377 vagas (62 imediatas e 315 de cadastro reserva).
-Atenção: os 10% são estimativa do setor citada por um vereador de oposição, não cálculo oficial. Não consegui abrir as matérias do O Popular (só manchetes): os 120 cargos estão atribuídos ao jornal; não dê valores de salário nem detalhe do reajuste. O projeto ainda depende da 2ª votação e da sanção.
+- InfoMoney / Agência O Globo (19/12/2026): https://www.infomoney.com.br/politica/master-deltan-e-nossa-senhora-decisoes-divergentes-levam-fachin-a-cobrar-ministros/
+- Agência Brasil (12/2026): https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf
+- Brasil em Folhas (18/12/2026): https://brasilemfolhas.com.br/2026/12/fachin-envia-proposta-de-codigo-de-etica-aos-ministros-do-stf/
+- Tribuna da Internet (18/12/2026): https://tribunadainternet.com.br/2026/12/18/fachin-propoe-prazo-de-90-dias-para-ministros-analisarem-codigo-de-etica-do-stf/
+Fatos usados: em 18/12 Fachin enviou aos ministros proposta de Código de Ética elaborada por Cármen Lúcia (integridade, transparência, prevenção de conflito de interesses) e pediu 90 dias de análise; contexto de liminares divergentes entre ministros (casos Master, Deltan, Nossa Senhora); STF decide só em 2027 se abre inquérito sobre ministros citados na investigação do Master; frase de Fachin: "Ninguém está acima da lei, e ninguém está abaixo das garantias."; Gilmar Mendes e Alexandre de Moraes dizem que Constituição e Loman já bastam.
+Atenção: o texto do código não foi divulgado em detalhe. Não diga o que ele proíbe. Ministros citados no caso Master NÃO são investigados formalmente; o roteiro só diz que o STF decidirá em 2027 se abre investigação. Não nomeie quais ministros foram citados.
 Vídeo para procurar:
-- Canal da Câmara Municipal de Goiânia no YouTube: sessão de 15 ou 16/12/2026; fala de Lucas Kitão contra o Código Tributário.
+- Canal do STF no YouTube / TV Justiça: sessão de encerramento do ano judiciário (18 ou 19/12/2026), fala de Fachin com a frase "Ninguém está acima da lei".
 Fotos:
-- Sandro Mabel, foto oficial (goiania.go.gov.br) -> sandro-mabel.jpg
-- Lucas Kitão, foto oficial (goiania.go.leg.br) -> lucas-kitao.jpg
-- Romário Policarpo, presidente da Câmara, foto oficial (goiania.go.leg.br) -> romario-policarpo.jpg
-- Fachada da Câmara Municipal de Goiânia (goiania.go.leg.br) -> camara-goiania.jpg
-- Obra de construção civil (Agência Brasil, banco de imagens) -> obra-construcao.jpg
-
-==================================================
-MATÉRIA 2 - Conta de luz subiu 9,3% em 2026
-==================================================
-Links:
-- Jornal de Brasília / Folhapress (18/12/2026): https://jornaldebrasilia.com.br/noticias/economia/conta-de-luz-sobe-quase-o-dobro-da-inflacao-em-2026-apesar-de-alivios-temporarios/
-- Reuters via Antena 1 (16/12/2026), CDE 2027: https://www.antena1.com.br/noticias/principal-encargo-na-conta-de-luz-alcancara-r564-bi-em-2027-mas-com-teto-de-despesas
-- Melhor Investimento (17/12/2026), impacto por região: https://melhorinvestimento.net/noticias/cde-2027-conta-de-luz
-Fatos usados: alta média de 9,3% nas tarifas em 2026 (todas as classes), contra IPCA projetado de 5,2%; tarifa residencial média de R$ 788 para R$ 849 por MWh (+7,7%); alívios de R$ 5,5 bi (uso de rios) e R$ 5,4 bi (créditos tributários) seguraram a alta; subsídios do setor elétrico de R$ 57,1 bi nos 12 meses até novembro. Aneel aprovou em 16/12, por unanimidade, a CDE 2027 de R$ 56,4 bi (2026: R$ 52,66 bi); R$ 47,8 bi pagos por todos na tarifa; R$ 7,6 bi pagos pelos beneficiários (novo encargo ECR); no Sul, Sudeste e Centro-Oeste o peso da CDE cai 0,71% (cerca de R$ 1,42 a menos numa conta de R$ 200).
-Atenção: o efeito real na conta depende do reajuste anual de cada distribuidora (em Goiás, a Equatorial). Itaipu terá corte provisório de 27,7% na tarifa para Sul, Sudeste e Centro-Oeste, o que também pode aliviar. Não prometa redução nem aumento para Goiás.
-Vídeo para procurar:
-- Canal da Aneel no YouTube: reunião pública da diretoria de 16/12/2026, votação do orçamento da CDE 2027.
-Fotos:
-- Sede da Aneel (gov.br/aneel ou Agência Brasil) -> aneel-sede.jpg
-- Medidor de energia / torre de transmissão (Agência Brasil, banco de imagens) -> conta-de-luz.jpg
-
-==================================================
-MATÉRIA 3 - Anvisa trava caneta até 60% mais barata
-==================================================
-Links:
-- Agência Senado (18/12/2026): https://www12.senado.leg.br/noticias/materias/2026/12/18/senadores-criticam-suspensao-de-insumos-importados-para-canetas-emagrecedoras
-Fatos usados: Anvisa anunciou em 16/12 a suspensão por 270 dias da importação de insumos (IFAs) usados por farmácias de manipulação nas canetas injetáveis; Bruno Leandro de Souza (CFM) disse que a Anvisa apontou problemas em manipulados e fragilidades no controle sanitário, e que a PF achou irregularidades em produtos apreendidos; medicamentos registrados seguem disponíveis e a manipulação com IFA já liberado não foi bloqueada. Jorge Seif (PL-SC): tirzepatida manipulada pode custar até 60% menos; "Então só as big pharma [...] podem vender?"; vai apresentar PDL. Magno Malta (PL-ES) quer CPI da Anvisa na próxima legislatura. Patrícia Giordani (CFF): risco de empurrar pacientes ao contrabando. Audiência na CDH do Senado em 18/12; Anvisa convidada, não mandou representante.
-Atenção: o "até 60%" é afirmação do senador. Não incentive ninguém a usar caneta sem receita e acompanhamento médico.
-Vídeo para procurar:
-- TV Senado / canal do Senado no YouTube: audiência pública da CDH de 18/12/2026 sobre canetas emagrecedoras; fala de Jorge Seif com a frase das "big pharma".
-Fotos:
-- Jorge Seif, foto oficial (senado.leg.br) -> jorge-seif.jpg
-- Magno Malta, foto oficial (senado.leg.br) -> magno-malta.jpg
-- Fachada da Anvisa (gov.br/anvisa ou Agência Brasil) -> anvisa-sede.jpg
-
-==================================================
-MATÉRIA 4 - STF freia gastança, mas Judiciário fica de fora?
-==================================================
-Links:
-- Migalhas (18/12/2026), maioria formada e proposta de Dino: https://www.migalhas.com.br/quentes/470917/stf-forma-maioria-para-aprovar-sumula-contra-pautas-bomba
-- Migalhas, voto de Dino: https://www.migalhas.com.br/quentes/470426/dino-vota-por-estender-sumula-contra-pautas-bomba-a-atos-do-judiciario
-- SBT News (18/12/2026): https://sbtnews.sbt.com.br/noticia/politica/stf-tem-9x0-para-desarmar-pautas-bomba-que-pressionam-o-orcamento
-- Revista Fórum (18/12/2026): https://revistaforum.com.br/politica/stf-pautas-bomba-congresso/
-- Agência Senado (17/12/2026), vetos de reajuste derrubados: https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu
-Fatos usados: PSV 150, proposta por Gilmar Mendes, relator Edson Fachin; 9 votos favoráveis (Fachin, Gilmar, Cármen Lúcia, Zanin, Toffoli, Moraes, Fux, Mendonça e Dino com ressalvas); súmula declara inconstitucional lei ou ato normativo que crie ou altere despesa obrigatória ou renúncia de receita sem estimativa de impacto, e exige as condições da LRF; vale para União, estados, DF e municípios. Senado pediu que não atingisse atos anteriores; pedido rejeitado (Revista Fórum). Dino propôs estender a atos normativos do Legislativo, Judiciário, MP, Tribunais de Contas, Defensorias, CNJ e CNMP, inclusive remuneração; segundo o Migalhas, nenhum outro ministro acompanhou essa complementação. Congresso derrubou em 17/12 os vetos e restabeleceu parcelas de 8% em 2027 e 8% em 2028 para o Judiciário da União.
-Atenção: o Migalhas diz que a proposta de Dino não foi adotada, não que foi formalmente rejeitada; o roteiro usa "nenhum outro ministro acompanhou". Confira o resultado final do plenário virtual.
-Vídeo para procurar:
-- Não há sessão em vídeo (plenário virtual). Alternativa: trecho de Gilmar Mendes ou Flávio Dino falando de responsabilidade fiscal/pautas-bomba em sessão recente (canal do STF no YouTube).
-Fotos:
-- Flávio Dino, foto oficial (STF) -> flavio-dino.jpg
+- Edson Fachin, foto oficial (STF / Agência Brasil) -> edson-fachin.jpg
+- Cármen Lúcia, foto oficial (STF) -> carmen-lucia.jpg
 - Gilmar Mendes, foto oficial (STF) -> gilmar-mendes.jpg
-- Edson Fachin, foto oficial (STF) -> edson-fachin.jpg
-- Fachada do STF (Agência Brasil / STF, Rosinei Coutinho) -> stf-fachada.jpg
+- Alexandre de Moraes, foto oficial (STF) -> alexandre-de-moraes.jpg
+- Fachada do STF (Agência Brasil) -> stf-fachada.jpg
 
 ==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Caixa empresta R$ 3 bilhões pro BRB
+MATÉRIA 2 - UEG perde 47% do investimento em 2027
 ==================================================
 Links:
-- Gazeta do Povo (18/12/2026): https://www.gazetadopovo.com.br/republica/fux-homologa-acordo-para-socorrer-brb-que-preve-linha-de-credito-de-r-3-bilhoes/
-- Metrópoles (18/12/2026), desembolsos atrelados ao Fundo Constitucional: https://www.metropoles.com/colunas/dinheiro-e-negocios/acordo-do-brb-impoe-ao-gdf-desembolsos-atrelados-ao-fundo-constitucional
-- Metrópoles, o que muda para BRB, Caixa e GDF: https://www.metropoles.com/colunas/dinheiro-e-negocios/entenda-o-que-muda-para-brb-caixa-e-gdf-com-o-acordo-de-socorro-ao-banco
-- Money Times: https://www.moneytimes.com.br/caixa-emprestara-r3-bi-para-socorrer-brb-sob-acordo-homologado-pelo-stf-mazv/
-- O Tempo (18/12/2026), bloqueio de bens: https://www.otempo.com.br/politica/judiciario/2026/12/18/andre-mendonca-determina-bloqueio-de-bens-de-ex-governador-do-df-e-presidente-do-uniao-brasil
-- Agência Brasil, bloqueio de bens: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/caso-master-mendonca-determina-o-bloqueio-de-bens-de-ibaneis-e-rueda
-Fatos usados: Fux homologou em 18/12 acordo entre União e GDF; Caixa empresta R$ 3 bi ao BRB, 10 anos, juros até 100% do CDI; nova estatal do GDF assume cerca de R$ 24 bi em depósitos judiciais e os ativos ligados ao Master (Durigan); GDF destina todo ano recursos próprios em valor igual ao aumento do FCDF (2027: cerca de R$ 1,9 bi, de R$ 28,4 bi para R$ 30,3 bi), compromisso "irrevogável e irretratável"; FPE/FPM como garantia de eventual novo empréstimo; União não assume dívidas (Durigan: "O ônus do problema não pode ser nacionalizado pelo governo federal"). Fux: "Os ganhos daí resultantes parecem superar os riscos e os ônus da via litigiosa." Celina Leão: "100% dos depósitos judiciais estão garantidos." Master liquidado pelo BC em 2025. Mendonça determinou (decisão de 15/12, divulgada em 18/12) bloqueio de bens, contas e aplicações de Ibaneis Rocha (MDB) e Antonio Rueda (União Brasil); suspeitas de corrupção, lavagem e fraude envolvendo Master e BRB, segundo a PF. Defesa de Ibaneis nega irregularidades.
-Atenção: o acordo NÃO tira dinheiro direto do Fundo Constitucional; o valor só é atrelado ao aumento do fundo. Não diga que o dinheiro do fundo paga o rombo. Ibaneis e Rueda são investigados, não réus nem condenados. Não cite a alegação de delação de Vorcaro (R$ 80 mi), que está sob investigação.
+- Agência Assembleia / Alego (17/12/2026), relatório da LOA na Comissão de Finanças: https://portal.al.go.leg.br/noticias/169429
+- Diário de Goiás (17/12/2026), votação adiada para 21/12: https://diariodegoias.com.br/alego-adia-votacao-definitiva-da-loa-para-segunda-feira-21/557933/
+- Goyaz (03/11/2026), corte de 47% nos investimentos da UEG: https://goyaz.com.br/ueg-pode-perder-mais-de-47-dos-investimentos-previstos-para-2027/
+- Jornal Opção (16/12/2026): https://www.jornalopcao.com.br/ultimas-noticias/alego-deve-concluir-votacao-do-orcamento-de-2027-na-proxima-semana-905793/
+- O Popular (manchete, não abriu): "Oposição critica verba para a UEG e adia votação da LOA 2027" https://opopular.com.br/politica/oposic-o-critica-verba-para-a-ueg-e-adia-votac-o-da-loa-2027-1.3493126
+- UEG Inhumas: https://ueg.br/inhumas/conteudo/24423_apresentacao
+Fatos usados: LOA 2027 de Goiás de R$ 54,31 bi; votação definitiva adiada para segunda, 21/12, 15h; investimentos da UEG de R$ 25,63 mi (2026) para R$ 13,41 mi (2027), queda de mais de 47%; bolsas e auxílios de R$ 21,5 mi para R$ 17 mi (dados da proposta, Goyaz, 03/11); emenda de cerca de R$ 80 mi para a UEG (Antônio Gomide, PT) rejeitada pelo relator Wagner Camargo Neto (SD): "precisamos de um estudo mais aprofundado"; 1.145 emendas impositivas acolhidas; emendas parlamentares somam R$ 573,9 mi (cerca de R$ 14 mi por deputado, 41 deputados); líder do governo Talles Barreto (UB) diz ter compromisso de Daniel Vilela e da secretária da Economia de suplementar a UEG depois.
+Atenção: os números de investimento e bolsas são da proposta original do governo (novembro). O relator aceitou só um ajuste pequeno (R$ 2 mi numa ação da UEG). A UEG recebe ao todo cerca de R$ 540-555 mi; o corte é em investimento e bolsas, não no orçamento total. A secretária da Economia diz que o orçamento é mais restritivo por capacidade financeira do Estado.
 Vídeo para procurar:
-- Entrevista de Dario Durigan sobre o acordo do BRB (canal do Ministério da Fazenda ou telejornais, 18/12).
-- Fala de Celina Leão sobre o acordo (Agência Brasília / canal do GDF).
+- TV Alego / canal da Assembleia Legislativa de Goiás no YouTube: reunião da Comissão de Tributação, Finanças e Orçamento de 17/12/2026 (fala do relator sobre a UEG) e sessão de votação da LOA em 21/12.
 Fotos:
-- Luiz Fux, foto oficial (STF) -> luiz-fux.jpg
-- Ibaneis Rocha, foto oficial (Agência Brasília / Agência Brasil) -> ibaneis-rocha.jpg
-- André Mendonça, foto oficial (STF) -> andre-mendonca.jpg
+- Daniel Vilela, foto oficial (goias.gov.br / Agência Goiás) -> daniel-vilela.jpg
+- Wagner Camargo Neto, foto oficial (al.go.leg.br) -> wagner-camargo-neto.jpg
+- Antônio Gomide, foto oficial (al.go.leg.br) -> antonio-gomide.jpg
+- Fachada da Assembleia Legislativa de Goiás (al.go.leg.br) -> alego-fachada.jpg
+- Unidade da UEG em Inhumas (ueg.br) -> ueg-inhumas.jpg
+
+==================================================
+MATÉRIA 3 - Imposto do consumo pode ir a 11%
+==================================================
+Links:
+- Gazeta Brasil (17/12/2026): https://gazetabrasil.com.br/economia/2026/12/17/cbs-pode-ter-aumento-de-05-ponto-percentual-apos-aprovacao-de-beneficios-pelo-senado/
+- Melhor Investimento (17/12/2026), conta para o consumidor: https://melhorinvestimento.net/noticias/cbs-de-11-senado-durigan
+- Brasil em Folhas: https://brasilemfolhas.com.br/2026/12/projeto-do-senado-pode-elevar-aliquota-da-cbs-em-0-5-ponto/
+- ICL Notícias / Folhapress (19/12/2026), pacote de benesses: https://iclnoticias.com.br/congresso-piora-expectativas-contas-publicas/
+Fatos usados: Senado aprovou em 16/12 o PLP 342/2026 (diferimento de CBS/IBS para produtor rural; Jayme Campos autor, Wellington Fagundes relator; 48 a 8) e o PLP 45/2026 (créditos para filantrópicas; Izalci autor, Damares relatora); ambos vão à Câmara; Durigan: alíquota de referência da CBS de 10,5% pode subir 0,5 ponto (11%) em 2027 ou 2028; sem regimes diferenciados seria 8,5%; frase: "Quanto mais o Congresso aprovar benefício na CBS/IBS, maior vai ser a alíquota para quem não tem benefício"; CBS substitui PIS/Cofins em janeiro de 2027; estimativa do Melhor Investimento: +R$ 10/mês para quem gasta R$ 2.000/mês.
+Atenção: a conta de R$ 10/mês é estimativa simplificada do site (supõe repasse integral; cesta básica e remédios têm regras próprias). O aumento é previsão do ministro, não está decidido.
+Vídeo para procurar:
+- Entrevista coletiva de Dario Durigan em 17/12/2026 (canal do Ministério da Fazenda no YouTube ou telejornais), trecho "quanto mais o Congresso aprovar benefício".
+Fotos:
 - Dario Durigan, foto oficial (gov.br/fazenda / Agência Brasil) -> dario-durigan.jpg
-- Celina Leão, foto oficial (Agência Brasília) -> celina-leao.jpg
-- Fachada do BRB (Agência Brasília) -> brb-fachada.jpg
-- Fachada da Caixa (Agência Brasil) -> caixa-fachada.jpg
+- Plenário do Senado (Agência Senado) -> senado-plenario.jpg
+- Carrinho de supermercado / caixa de mercado (Agência Brasil, banco de imagens) -> supermercado.jpg
+
+==================================================
+MATÉRIA 4 - Verba de deputado sobe R$ 32 mil/mês
+==================================================
+Links:
+- Folha de Pernambuco / Estadão Conteúdo (17/12/2026): https://folhape.com.br/politica/camara-aumenta-verba-de-gabinete-e-amplia-uso-da-cota-para-pagar/530404
+- O Liberal (17/12/2026): https://www.oliberal.com/politica/camara-aumenta-verba-de-gabinete-e-amplia-uso-da-cota-para-pagar-airbnb-e-assento-vip-em-aviao-1.1205378
+- Band: https://www.band.com.br/politica/camara-aumenta-verba-de-gabinete-libera-airbnb-e-assento-vip-em-aviao
+- NC News (18/12/2026): https://ncnews.com.br/2026/12/18/camara-aumenta-verba-gabinete-deputados
+Fatos usados: Ato da Mesa da Câmara (presidida por Hugo Motta) eleva verba de gabinete de R$ 165.806,07 para R$ 197.894,37 por mês (+19,35%, cerca de R$ 32 mil) a partir de fevereiro de 2027; de 5 a 25 secretários por gabinete; cota parlamentar passa a cobrir Airbnb (só imóvel de deputado, cônjuge, parente até 3º grau ou servidor), assentos especiais em voo, recarga de carro elétrico e transporte executivo; auxílio-moradia de R$ 4.253 passa a ser corrigido e pode pagar condomínio e IPTU; justificativa da Mesa: "aperfeiçoa as regras de utilização" e "recompõe seus limites pela inflação acumulada"; eleição da presidência da Câmara em fevereiro de 2027.
+Atenção: verba de gabinete paga funcionários, não é salário do deputado (o roteiro deixa isso claro). Uma fonte diz correção do auxílio-moradia pelo IGP-M; o roteiro diz só "corrigido pela inflação".
+Vídeo para procurar:
+- Não há sessão (foi ato da Mesa). Alternativa: trecho recente de Hugo Motta em entrevista ou sessão (canal da Câmara dos Deputados no YouTube).
+Fotos:
+- Hugo Motta, foto oficial (camara.leg.br / Agência Câmara) -> hugo-motta.jpg
+- Fachada do Congresso Nacional (Agência Brasil) -> congresso-fachada.jpg
+
+==================================================
+MATÉRIA 5 (BOMBA DO DIA) - "Quase um assalto": R$ 68,7 bi em emendas
+==================================================
+Links:
+- O Tempo (17/12/2026): https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014
+- Seu Dinheiro (19/12/2026), fala de Lula: https://www.seudinheiro.com/2026/politica/quase-um-assalto-lula-critica-orcamento-de-r-68-bilhoes-para-emendas-e-promete-comprar-briga-com-o-congresso-miql/
+- WSCOM (19/12/2026): https://wscom.com.br/destaque/destaque-em-alta/2026/12/19/lula-critica-orcamento-2027-emendas-parlamentares
+- Metrópoles: https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula
+- ICL Notícias / Folhapress (19/12/2026): https://iclnoticias.com.br/congresso-piora-expectativas-contas-publicas/
+Fatos usados: Congresso aprovou Orçamento 2027 e LDO em 17/12 (votação simbólica, Novo contra); R$ 68,7 bi para parlamentares, maior desde 2014: R$ 57,4 bi em emendas (R$ 28,5 bi individuais, R$ 16,3 bi bancadas, R$ 12,7 bi comissões) + R$ 11,3 bi incorporados aos ministérios; relator Eduardo Braga (MDB-AM); emenda de hospitais no Amazonas de R$ 10 mi para R$ 891,8 mi; Braga: "Isso tem a ver com a vontade de quem me elegeu"; fundo partidário de R$ 1,5 bi virou despesa obrigatória; reduções de R$ 16 bi em benefícios previdenciários e assistenciais (O Tempo); salário mínimo previsto de R$ 1.743. Lula em 18/12, no Sindicato dos Metalúrgicos de São Bernardo: "É quase que um assalto. E a gente não pode aceitar isso."; "Eu agora sou contra fundo partidário, eu agora sou contra fundo eleitoral".
+Atenção: os R$ 16 bi são redução na PREVISÃO de gastos com benefícios feita pelo relator, não corte anunciado de benefício de ninguém; por isso o roteiro diz "isso precisa ser explicado". Não diga que aposentado vai perder benefício. O Ministério do Planejamento diz que o aumento das emendas não tem impacto fiscal por ser despesa discricionária.
+Vídeo para procurar:
+- Discurso de Lula em São Bernardo do Campo, 18/12/2026 (canal do PT ou de Lula no YouTube), trechos "É quase que um assalto" e "Eu agora sou contra fundo partidário".
+- Sessão do Congresso de 17/12/2026 (TV Câmara / TV Senado), fala de Eduardo Braga.
+Fotos:
+- Lula, foto oficial (Agência Brasil / Planalto, Ricardo Stuckert) -> lula.jpg
+- Eduardo Braga, foto oficial (senado.leg.br) -> eduardo-braga.jpg
+- Davi Alcolumbre, foto oficial (senado.leg.br) -> davi-alcolumbre.jpg
+- Hugo Motta, foto oficial (camara.leg.br) -> hugo-motta.jpg
+- Sessão do Congresso de 17/12 (Agência Senado / Agência Câmara) -> sessao-congresso-orcamento.jpg

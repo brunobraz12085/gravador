@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 19/12/2026 (manhã)
-Matéria principal: o ministro Luiz Fux, do STF, homologou na sexta (18) o acordo de socorro ao BRB, o banco do governo do DF que entrou em crise após negócios com o Banco Master: a Caixa empresta R$ 3 bilhões, uma estatal do DF assume cerca de R$ 24 bilhões em depósitos judiciais e ativos ligados ao Master, e o DF amarra ao acordo o aumento anual do Fundo Constitucional. No mesmo dia, foi divulgado que André Mendonça mandou bloquear bens de Ibaneis Rocha e Antonio Rueda, investigados no caso.
+YOUTUBE - pauta gerada em 20/12/2026 (manhã)
+Matéria principal: o Congresso aprovou na quinta (17) o Orçamento de 2027 com R$ 68,7 bilhões nas mãos dos parlamentares, o maior valor desde 2014, sendo R$ 57,4 bilhões em emendas, um recorde. Na sexta (18), Lula chamou o orçamento de "quase que um assalto" e disse: "Eu agora sou contra fundo partidário, eu agora sou contra fundo eleitoral".
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. R$ 3 bilhões da Caixa pra salvar o banco do escândalo Master
-2. Socorro bilionário ao BRB: quem vai pagar essa conta?
-3. Bens de Ibaneis bloqueados e R$ 3 bi da Caixa pro BRB
+1. "Quase um assalto": Lula ataca os R$ 68 bi em emendas do Congresso
+2. R$ 68,7 bilhões em emendas: o recorde que o Lula chamou de assalto
+3. Lula "agora" é contra fundo eleitoral? Veja o que está por trás
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (azul escuro, amarelo e vermelho), alto contraste. Use a foto anexada de Luiz Fux como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, um cofre de banco aberto e vazio com notas de dinheiro voando para fora e uma boia salva-vidas laranja presa nele. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "R$ 3 BILHÕES".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, um cofre aberto transbordando de notas de dinheiro sendo puxadas para fora por várias mãos de terno. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "QUASE UM ASSALTO".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Ibaneis Rocha no lado esquerdo e André Mendonça no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, um cadeado grande fechado sobre uma pilha de dinheiro. Texto grande em branco com contorno preto, escrito exatamente assim: "BENS BLOQUEADOS".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Eduardo Braga no lado esquerdo e Lula no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, uma pilha gigante de dinheiro com a cúpula do Congresso Nacional desenhada atrás. Texto grande em branco com contorno preto, escrito exatamente assim: "R$ 68,7 BILHÕES".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de Dario Durigan como rosto recortado no lado direito, com contorno vermelho, claramente como montagem ilustrativa. No lado esquerdo, uma conta gigante de papel com um carimbo vermelho e uma carteira vazia aberta ao lado, com seta vermelha grande apontando para a conta. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "QUEM PAGA?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno vermelho, claramente como montagem ilustrativa. No lado direito, uma urna eletrônica estilizada com notas de dinheiro saindo dela e um ponto de interrogação vermelho enorme. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "AGORA É CONTRA?".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-O STF homologou o acordo de socorro ao BRB, o banco do governo do Distrito Federal que entrou em crise depois de negócios com o Banco Master. A Caixa vai emprestar R$ 3 bilhões, uma nova estatal assume cerca de R$ 24 bilhões em depósitos judiciais e o DF amarra ao acordo o aumento anual do Fundo Constitucional. No mesmo dia, o ministro André Mendonça mandou bloquear bens de Ibaneis Rocha e Antonio Rueda, que são investigados no caso; a defesa de Ibaneis nega irregularidades.
+O Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões nas mãos dos parlamentares, o maior valor desde 2014, e R$ 57,4 bilhões só em emendas, um recorde. Uma emenda para o Amazonas, estado do relator, saltou de R$ 10 milhões para R$ 891 milhões. E o presidente Lula chamou tudo de "quase que um assalto", dizendo que "agora" é contra o fundo partidário e o fundo eleitoral.
 
-Também no vídeo: o Código Tributário de Goiânia que pode encarecer imóveis em cerca de 10%, segundo estimativa do setor; a conta de luz que subiu 9,3% em 2026, quase o dobro da inflação, e os R$ 56,4 bilhões em encargos para 2027; a Anvisa travando os insumos das canetas emagrecedoras manipuladas; e a súmula do STF contra pautas-bomba que deixou de fora os atos do próprio Judiciário.
+Também no vídeo: o código de ética que Fachin propôs aos ministros do STF, com 90 dias de prazo; o corte de 47% nos investimentos da UEG, que tem unidade em Inhumas, no orçamento de Goiás; o imposto sobre o consumo que pode subir para 11%, segundo o ministro da Fazenda; e o aumento de R$ 32 mil por mês na verba de gabinete dos deputados, com cota liberada até para Airbnb.
 
-Fontes: Gazeta do Povo, Metrópoles, O Tempo, Agência Brasil, Agência Senado, Folha de S.Paulo (via Jornal de Brasília), Reuters, Migalhas, SBT News, O Popular e Transmissão Política.
+Fontes: O Tempo, Seu Dinheiro, Metrópoles, Folha de S.Paulo (via ICL Notícias), O Globo (via InfoMoney), Agência Brasil, Agência Assembleia (Alego), Diário de Goiás, Goyaz, Gazeta Brasil, Melhor Investimento e Estadão Conteúdo (via Folha de Pernambuco).
 
-#FalaBrunoBraz #BRB #BancoMaster #Caixa #Ibaneis #STF #GastoPublico #ContaDeLuz #Aneel #Anvisa #CanetasEmagrecedoras #Goiania #Goias #Inhumas #PautasBomba
+#FalaBrunoBraz #Orcamento2027 #EmendasParlamentares #Lula #Congresso #FundoEleitoral #STF #CodigoDeEtica #UEG #Goias #Inhumas #ReformaTributaria #CBS #CamaraDosDeputados #GastoPublico
