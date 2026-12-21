@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 20/12/2026 (manhã)
-Matéria principal: o Congresso aprovou na quinta (17) o Orçamento de 2027 com R$ 68,7 bilhões nas mãos dos parlamentares, o maior valor desde 2014, sendo R$ 57,4 bilhões em emendas, um recorde. Na sexta (18), Lula chamou o orçamento de "quase que um assalto" e disse: "Eu agora sou contra fundo partidário, eu agora sou contra fundo eleitoral".
+YOUTUBE - pauta gerada em 21/12/2026 (manhã)
+Matéria principal: levantamento do Metrópoles publicado hoje mostra que o ministro André Mendonça, do STF, relaxou em 2026 as medidas contra pelo menos 23 investigados da fraude do INSS: 14 em liberdade com restrições, 6 em prisão domiciliar e 3 sem tornozeleira. Em ao menos 9 casos, a Procuradoria era contra.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. "Quase um assalto": Lula ataca os R$ 68 bi em emendas do Congresso
-2. R$ 68,7 bi em emendas: o recorde que Lula chamou de "quase assalto"
-3. Lula "agora" é contra fundo eleitoral? Veja o que está por trás
+1. Fraude do INSS: 23 investigados ganham alívio. E o aposentado?
+2. 16 Porsches e um grupo que nunca foi preso: o caso do INSS
+3. INSS: em 9 casos a Procuradoria foi contra o alívio. Entenda
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, um cofre aberto transbordando de notas de dinheiro sendo puxadas para fora por várias mãos de terno. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "QUASE UM ASSALTO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de André Mendonça como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, uma carteira velha e vazia aberta sobre um extrato de aposentadoria sem nomes nem números legíveis. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "23 COM ALÍVIO".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Eduardo Braga no lado esquerdo e Lula no lado direito, separados e sem interagir, claramente como ilustração. No centro, entre os dois, uma pilha gigante de dinheiro com a cúpula do Congresso Nacional desenhada atrás. Texto grande em branco com contorno preto, escrito exatamente assim: "R$ 68,7 BILHÕES".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: José Carlos Oliveira no lado esquerdo e André Mendonça no lado direito, bem separados e sem interagir, claramente como ilustração e não como uma cena real. No centro, entre os dois, uma balança da Justiça dourada com um prato cheio de moedas e o outro vazio. Texto grande em branco com contorno preto, escrito exatamente assim: "E O APOSENTADO?".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno vermelho, claramente como montagem ilustrativa. No lado direito, uma urna eletrônica estilizada com notas de dinheiro saindo dela e um ponto de interrogação vermelho enorme. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "AGORA É CONTRA?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de André Mendonça como rosto recortado pequeno no canto esquerdo, com contorno vermelho, claramente como montagem ilustrativa. No lado direito, uma fila de carros esportivos de luxo genéricos, sem marca nem logotipo, e na frente deles um cofrinho de porquinho quebrado e vazio. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "QUEM PAGOU?".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-O Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões nas mãos dos parlamentares, o maior valor desde 2014, e R$ 57,4 bilhões só em emendas, um recorde. Uma emenda para o Amazonas, estado do relator, saltou de R$ 10 milhões para R$ 891 milhões. E o presidente Lula chamou tudo de "quase que um assalto", dizendo que "agora" é contra o fundo partidário e o fundo eleitoral.
+Pelo menos 23 investigados na fraude do INSS tiveram as medidas aliviadas em 2026 pelo ministro André Mendonça, do STF, segundo levantamento do Metrópoles. Em ao menos nove casos, a Procuradoria era contra. Enquanto isso, o ressarcimento dos aposentados saiu dos cofres públicos. Soltura não é absolvição, e investigado não é condenado, mas o aposentado merece resposta.
 
-Também no vídeo: o código de ética que Fachin propôs aos ministros do STF, com 90 dias de prazo; o corte de 47% nos investimentos da UEG, que tem unidade em Inhumas, no orçamento de Goiás; o imposto sobre o consumo que pode subir para 11%, segundo o ministro da Fazenda; e o aumento de R$ 32 mil por mês na verba de gabinete dos deputados, com cota liberada até para Airbnb.
+Também no vídeo: o projeto que cria 120 cargos comissionados na Câmara de Goiânia; o empréstimo de até R$ 590 milhões autorizado para a prefeitura da capital; o aposentado do Senado que recebeu R$ 425 mil líquidos em um único mês; e os R$ 60 bilhões gastos para segurar o preço dos combustíveis, com desconto de imposto que vence em 31 de dezembro.
 
-Fontes: O Tempo, Seu Dinheiro, Metrópoles, Folha de S.Paulo (via ICL Notícias), O Globo (via InfoMoney), Agência Brasil, Agência Assembleia (Alego), Diário de Goiás, Goyaz, Gazeta Brasil, Melhor Investimento e Estadão Conteúdo (via Folha de Pernambuco).
+Fontes: Metrópoles, O Tempo, CNN Brasil, O Liberal, BnT Online, Jornal O Goiás, Jornal Opção, Diário de Goiás, Transmissão Política, Gazeta do Povo, Times Brasil, Revista Oeste, Click Guarulhos e Exame.
 
-#FalaBrunoBraz #Orcamento2027 #EmendasParlamentares #Lula #Congresso #FundoEleitoral #STF #CodigoDeEtica #UEG #Goias #Inhumas #ReformaTributaria #CBS #CamaraDosDeputados #GastoPublico
+#FalaBrunoBraz #INSS #FraudeNoINSS #Aposentados #STF #AndreMendonca #OperacaoSemDesconto #Goiania #SandroMabel #Goias #Inhumas #Senado #Supersalarios #Gasolina #GastoPublico

@@ -1,97 +1,94 @@
-FONTES DA PAUTA - gerada em 20/12/2026 (manhã, domingo)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão ordinária da Câmara foi em 17/12, sem pauta detalhada no site). O gancho local é a UEG, que tem unidade em Inhumas (ueg.br/inhumas), dentro da votação do orçamento de Goiás.
-Antes de gravar, confira: (1) se a Alego votou a LOA 2027 na segunda (21/12) e se a UEG ganhou reforço; (2) se Lula já sancionou ou vetou algo do Orçamento 2027; (3) se a Câmara dos Deputados votou os projetos da CBS (agro e filantrópicas).
+FONTES DA PAUTA - gerada em 21/12/2026 (manhã, segunda-feira)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h. O gancho regional é Goiânia. As matérias 3 (11/12) e 4 (17/12) têm mais de 48h, mas seguem atuais.
+Antes de gravar, confira: (1) se a Câmara de Goiânia já votou os 120 cargos (ver Atenção da matéria 1); (2) se o governo renovou o subsídio dos combustíveis para janeiro; (3) se houve resposta do gabinete de André Mendonça à reportagem do Metrópoles; (4) se a Alego votou o orçamento de Goiás hoje (assunto da pauta de ontem).
 
 ==================================================
-MATÉRIA 1 - STF pede 90 dias pra código de ética
+MATÉRIA 1 - Câmara de Goiânia: 120 cargos, R$ 9 milhões
 ==================================================
 Links:
-- InfoMoney / Agência O Globo (19/12/2026): https://www.infomoney.com.br/politica/master-deltan-e-nossa-senhora-decisoes-divergentes-levam-fachin-a-cobrar-ministros/
-- Agência Brasil (12/2026): https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fachin-envia-proposta-de-novo-codigo-de-conduta-ministros-do-stf
-- Brasil em Folhas (18/12/2026): https://brasilemfolhas.com.br/2026/12/fachin-envia-proposta-de-codigo-de-etica-aos-ministros-do-stf/
-- Tribuna da Internet (18/12/2026): https://tribunadainternet.com.br/2026/12/18/fachin-propoe-prazo-de-90-dias-para-ministros-analisarem-codigo-de-etica-do-stf/
-Fatos usados: em 18/12 Fachin enviou aos ministros proposta de Código de Ética elaborada por Cármen Lúcia (integridade, transparência, prevenção de conflito de interesses) e pediu 90 dias de análise; contexto de liminares divergentes entre ministros (casos Master, Deltan, Nossa Senhora); STF decide só em 2027 se abre inquérito sobre ministros citados na investigação do Master; frase de Fachin: "Ninguém está acima da lei, e ninguém está abaixo das garantias."; Gilmar Mendes e Alexandre de Moraes dizem que Constituição e Loman já bastam.
-Atenção: o texto do código não foi divulgado em detalhe. Não diga o que ele proíbe. Ministros citados no caso Master NÃO são investigados formalmente; o roteiro só diz que o STF decidirá em 2027 se abre investigação. Não nomeie quais ministros foram citados.
+- Jornal O Goiás (20/12/2026): https://jornalogoias.com.br/politica/camaras-municipais/camara-de-goiania-pode-criar-120-cargos-comissionados-e-ampliar-gastos-em-r-9-milhoes-por-ano/
+- Gigantum (reprodução de reportagem, com críticas de especialistas): https://gigantum.net/article/news/world/804d5a81329a80
+- O Popular (manchete, não abriu): "Câmara de Goiânia cria 120 cargos comissionados e concede reajuste" https://opopular.com.br/politica/camara-de-goiania-cria-120-cargos-comissionados-e-concede-reajuste-1.3493121
+- O Popular (manchete, não abriu): "Ampliação do número de comissionados fortalece independência do Legislativo, diz Policarpo" https://opopular.com.br/politica/ampliac-o-do-numero-de-comissionados-fortalece-independencia-do-legislativo-diz-policarpo-1.3493372
+Fatos usados: PLC 48/2026, da Mesa Diretora; assessores especiais de 613 para 733; salários de R$ 3.181,15 a R$ 12.212,64; cerca de R$ 692,3 mil por mês e R$ 9 milhões por ano com todos os cargos preenchidos; concurso com 62 vagas imediatas e 315 de cadastro reserva; a Câmara diz que o orçamento de 2027 cobre tudo e que os cargos não serão todos ocupados de imediato; 37 vereadores.
+Atenção: as fontes DIVERGEM sobre a votação. O Jornal O Goiás diz que o projeto começaria a ser analisado na CCJ na segunda (21); a manchete do O Popular dá a criação como feita. Por isso o roteiro fala só em "projeto" e "quer abrir". Se confirmar a aprovação, troque por "aprovou". O presidente Romário Policarpo defende que a medida fortalece a independência do Legislativo.
 Vídeo para procurar:
-- Canal do STF no YouTube / TV Justiça: sessão de encerramento do ano judiciário (18 ou 19/12/2026), fala de Fachin com a frase "Ninguém está acima da lei".
+- TV Câmara Goiânia (YouTube): sessão ou reunião da CCJ sobre o PLC 48/2026; cortar o trecho em que a criação dos cargos é lida ou defendida.
 Fotos:
-- Edson Fachin, foto oficial (STF / Agência Brasil) -> edson-fachin.jpg
-- Cármen Lúcia, foto oficial (STF) -> carmen-lucia.jpg
-- Gilmar Mendes, foto oficial (STF) -> gilmar-mendes.jpg
-- Alexandre de Moraes, foto oficial (STF) -> alexandre-de-moraes.jpg
-- Fachada do STF (Agência Brasil) -> stf-fachada.jpg
+- Romário Policarpo, foto oficial (goiania.go.leg.br) -> romario-policarpo.jpg
+- Thialu Guiotti, próximo presidente da Casa, foto oficial (goiania.go.leg.br) -> thialu-guiotti.jpg
+- Plenário da Câmara Municipal de Goiânia (goiania.go.leg.br) -> camara-goiania.jpg
 
 ==================================================
-MATÉRIA 2 - UEG perde 47% do investimento em 2027
+MATÉRIA 2 - Goiânia pode dever mais R$ 590 milhões
 ==================================================
 Links:
-- Agência Assembleia / Alego (17/12/2026), relatório da LOA na Comissão de Finanças: https://portal.al.go.leg.br/noticias/169429
-- Diário de Goiás (17/12/2026), votação adiada para 21/12: https://diariodegoias.com.br/alego-adia-votacao-definitiva-da-loa-para-segunda-feira-21/557933/
-- Goyaz (03/11/2026), corte de 47% nos investimentos da UEG: https://goyaz.com.br/ueg-pode-perder-mais-de-47-dos-investimentos-previstos-para-2027/
-- Jornal Opção (16/12/2026): https://www.jornalopcao.com.br/ultimas-noticias/alego-deve-concluir-votacao-do-orcamento-de-2027-na-proxima-semana-905793/
-- O Popular (manchete, não abriu): "Oposição critica verba para a UEG e adia votação da LOA 2027" https://opopular.com.br/politica/oposic-o-critica-verba-para-a-ueg-e-adia-votac-o-da-loa-2027-1.3493126
-- UEG Inhumas: https://ueg.br/inhumas/conteudo/24423_apresentacao
-Fatos usados: LOA 2027 de Goiás de R$ 54,31 bi; votação definitiva adiada para segunda, 21/12, 15h; investimentos da UEG de R$ 25,63 mi (2026) para R$ 13,41 mi (2027), queda de mais de 47%; bolsas e auxílios de R$ 21,5 mi para R$ 17 mi (dados da proposta, Goyaz, 03/11); emenda de cerca de R$ 80 mi para a UEG (Antônio Gomide, PT) rejeitada pelo relator Wagner Camargo Neto (SD): "precisamos de um estudo mais aprofundado"; 1.145 emendas impositivas acolhidas; emendas parlamentares somam R$ 573,9 mi (cerca de R$ 14 mi por deputado, 41 deputados); líder do governo Talles Barreto (UB) diz ter compromisso de Daniel Vilela e da secretária da Economia de suplementar a UEG depois.
-Atenção: os números de investimento e bolsas são da proposta original do governo (novembro). O relator aceitou só um ajuste pequeno (R$ 2 mi numa ação da UEG). A UEG recebe ao todo cerca de R$ 540-555 mi; o corte é em investimento e bolsas, não no orçamento total. A secretária da Economia diz que o orçamento é mais restritivo por capacidade financeira do Estado.
+- Jornal Opção (16/12/2026), sanção da lei: https://www.jornalopcao.com.br/ultimas-noticias/mabel-sanciona-lei-que-autoriza-emprestimo-de-r-590-milhoes-para-obras-de-drenagem-em-goiania-905827/
+- Diário de Goiás (15/12/2026): https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/
+- Transmissão Política (11/12/2026), lista de obras: https://transmissaopolitica.com.br/cidades/2026/12/11/camara-goiania-aprova-emprestimo-590-milhoes-mabel/
+- Câmara Municipal de Goiânia: https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/camara-autoriza-prefeitura-a-contratar-emprestimo-de-ate-r-590-milhoes-junto-ao-bndes-3
+Fatos usados: Lei 11.769/2026, sancionada em 16/12 por Sandro Mabel (União Brasil); até R$ 590 milhões junto ao BNDES, com garantia da União; aprovação definitiva em 15/12 com 9 votos contrários; drenagem, controle de enchentes, parques e pontes; R$ 100 milhões previstos para a Marginal Botafogo; o líder do prefeito, Wellington Bessa, diz que os juros serão definidos na contratação; Kátia Maria (PT) acionou o Ministério Público e questiona juros, prazo e a falta da lista obrigatória de obras.
+Atenção: a lei AUTORIZA o empréstimo; o contrato com o BNDES ainda não foi assinado. A prefeitura divulgou lista de obras preliminar; a crítica é que ela não é obrigatória no texto da lei. O vereador Welton Lemos (Novo) diz que o dinheiro só sai após a medição de cada obra. A garantia da União só é usada se a prefeitura não pagar.
 Vídeo para procurar:
-- TV Alego / canal da Assembleia Legislativa de Goiás no YouTube: reunião da Comissão de Tributação, Finanças e Orçamento de 17/12/2026 (fala do relator sobre a UEG) e sessão de votação da LOA em 21/12.
+- TV Câmara Goiânia (YouTube): sessão de 15/12/2026; cortar a fala de Wellington Bessa sobre os juros e o placar da votação.
+- Imagens de enchente na Marginal Botafogo (telejornais locais, com crédito).
 Fotos:
-- Daniel Vilela, foto oficial (goias.gov.br / Agência Goiás) -> daniel-vilela.jpg
-- Wagner Camargo Neto, foto oficial (al.go.leg.br) -> wagner-camargo-neto.jpg
-- Antônio Gomide, foto oficial (al.go.leg.br) -> antonio-gomide.jpg
-- Fachada da Assembleia Legislativa de Goiás (al.go.leg.br) -> alego-fachada.jpg
-- Unidade da UEG em Inhumas (ueg.br) -> ueg-inhumas.jpg
+- Sandro Mabel, foto oficial (goiania.go.gov.br) -> sandro-mabel.jpg
+- Wellington Bessa, foto oficial (goiania.go.leg.br) -> wellington-bessa.jpg
+- Kátia Maria, foto oficial (goiania.go.leg.br) -> katia-maria.jpg
+- Marginal Botafogo (goiania.go.gov.br) -> marginal-botafogo.jpg
 
 ==================================================
-MATÉRIA 3 - Imposto do consumo pode ir a 11%
+MATÉRIA 3 - R$ 425 mil num mês, no Senado
 ==================================================
 Links:
-- Gazeta Brasil (17/12/2026): https://gazetabrasil.com.br/economia/2026/12/17/cbs-pode-ter-aumento-de-05-ponto-percentual-apos-aprovacao-de-beneficios-pelo-senado/
-- Melhor Investimento (17/12/2026), conta para o consumidor: https://melhorinvestimento.net/noticias/cbs-de-11-senado-durigan
-- Brasil em Folhas: https://brasilemfolhas.com.br/2026/12/projeto-do-senado-pode-elevar-aliquota-da-cbs-em-0-5-ponto/
-- ICL Notícias / Folhapress (19/12/2026), pacote de benesses: https://iclnoticias.com.br/congresso-piora-expectativas-contas-publicas/
-Fatos usados: Senado aprovou em 16/12 o PLP 342/2026 (diferimento de CBS/IBS para produtor rural; Jayme Campos autor, Wellington Fagundes relator; 48 a 8) e o PLP 45/2026 (créditos para filantrópicas; Izalci autor, Damares relatora); ambos vão à Câmara; Durigan: alíquota de referência da CBS de 10,5% pode subir 0,5 ponto (11%) em 2027 ou 2028; sem regimes diferenciados seria 8,5%; frase: "Quanto mais o Congresso aprovar benefício na CBS/IBS, maior vai ser a alíquota para quem não tem benefício"; CBS substitui PIS/Cofins em janeiro de 2027; estimativa do Melhor Investimento: +R$ 10/mês para quem gasta R$ 2.000/mês.
-Atenção: a conta de R$ 10/mês é estimativa simplificada do site (supõe repasse integral; cesta básica e remédios têm regras próprias). O aumento é previsão do ministro, não está decidido.
+- Metrópoles / Andreza Matais (11/12/2026), recorde: https://www.metropoles.com/colunas/andreza-matais/o-maior-supersalario-da-historia-do-senado-r-425-mil-liquidos-em-um-mes
+- Metrópoles / Andreza Matais (11/12/2026), alta de 25%: https://www.metropoles.com/colunas/andreza-matais/gasto-do-senado-com-supersalarios-de-servidores-cresceu-25-em-2026
+- BossaNews (12/12/2026), veto e derrubada: https://br.bossanews.com/planalto-considerou-ilegal-penduricalho-que-levou-a-supersalario-de-r-425-mil/
+Fatos usados: cerca de R$ 425 mil líquidos a um analista aposentado em dezembro de 2025, maior valor desde janeiro de 2013 (dados abertos do Senado); teto de R$ 46.366,19; o pagamento incluiu retroativos e VPNI, vantagem liberada por lei de 2024 cujo veto de Lula foi derrubado em novembro de 2025; R$ 299,8 milhões líquidos acima do teto de janeiro a novembro de 2026, contra R$ 239,3 milhões no mesmo período de 2025 (+25%); Senado procurado, sem resposta.
+Conta do salário mínimo: R$ 425 mil dividido por R$ 1.621 (mínimo de 2026) = cerca de 262 meses, quase 22 anos (mais de 20 mesmo contando o 13º).
+Atenção: o pagamento foi feito com base em lei; não diga que é crime ou ilegal. O roteiro não cita o nome do aposentado de propósito: ele é pessoa privada e não foi localizado pela reportagem. Não coloque nome nem foto dele. Os R$ 299,8 milhões somam ativos, aposentados e pensionistas.
 Vídeo para procurar:
-- Entrevista coletiva de Dario Durigan em 17/12/2026 (canal do Ministério da Fazenda no YouTube ou telejornais), trecho "quanto mais o Congresso aprovar benefício".
+- TV Senado (YouTube): sessão do Congresso de novembro de 2025 que derrubou os vetos; cortar o anúncio do resultado.
+Fotos:
+- Plenário do Senado (Agência Senado) -> senado-plenario.jpg
+- Fachada do Congresso Nacional (Agência Brasil) -> congresso-fachada.jpg
+- Davi Alcolumbre, presidente do Senado, foto oficial (senado.leg.br) -> davi-alcolumbre.jpg
+
+==================================================
+MATÉRIA 4 - Combustível: R$ 60 bi que você paga
+==================================================
+Links:
+- Gazeta do Povo (17/12/2026): https://www.gazetadopovo.com.br/republica/durigan-culpa-subsidios-aos-combustiveis-por-deficit-nas-contas-publicas-em-2026/
+- Times Brasil (12/2026): https://timesbrasil.com.br/empresas-e-negocios/combustiveis/subsidios-a-combustiveis-devem-custar-r-60-bilhoes-em-2026/
+- Revista Oeste (17/12/2026): https://revistaoeste.com/economia/contas-do-governo-federal-devem-fechar-2026-com-deficit-de-ate-r-55-bilhoes-diz-durigan/
+- Click Guarulhos (11/12/2026), decreto e valores por litro: https://www.clickguarulhos.com.br/2026/12/11/governo-prorroga-desoneracao-de-impostos-sobre-gasolina-e-etanol-ate-o-fim-de-2026/
+- Exame, ICMS de fevereiro: https://exame.com/economia/gasolina-diesel-e-gas-de-cozinha-mais-caro-em-2027-veja-qual-sera-a-alta-e-impacto-no-ipca/
+Fatos usados: subvenção de cerca de R$ 60 bilhões em 2026 e déficit de cerca de R$ 55 bilhões (faixa de R$ 50 a 60 bi), segundo Dario Durigan em 17/12; desoneração federal da gasolina de R$ 0,89 por litro na refinaria até 31/12/2026; Durigan recomendou ao sucessor, Luiz Carlos Trabuco, redução gradual; ICMS a partir de 1º/2/2027: gasolina de R$ 1,57 para R$ 1,64, diesel de R$ 1,17 para R$ 1,30, gás de R$ 1,47 para R$ 1,54 por quilo (cerca de R$ 0,91 no botijão de 13 kg).
+Atenção: não diga que a gasolina "vai subir 89 centavos". O governo pode renovar, e o repasse até a bomba varia (a gasolina vendida tem etanol misturado). O total muda conforme a fonte: outro ministro, Bruno Moretti, fala em até R$ 85 bilhões incluindo impostos não cobrados. O roteiro usa o número de Durigan. O ICMS é decisão dos estados (Confaz), não do governo federal.
+Vídeo para procurar:
+- Dario Durigan, café com jornalistas de 17/12/2026 (Ministério da Fazenda ou telejornais); cortar "Se não fossem as subvenções de diesel e gasolina, a gente fecharia o ano com superávit".
 Fotos:
 - Dario Durigan, foto oficial (gov.br/fazenda / Agência Brasil) -> dario-durigan.jpg
-- Plenário do Senado (Agência Senado) -> senado-plenario.jpg
-- Carrinho de supermercado / caixa de mercado (Agência Brasil, banco de imagens) -> supermercado.jpg
+- Luiz Carlos Trabuco (Agência Brasil) -> luiz-carlos-trabuco.jpg
+- Bomba de combustível (Agência Brasil) -> bomba-combustivel.jpg
 
 ==================================================
-MATÉRIA 4 - Verba de deputado sobe R$ 32 mil/mês
+MATÉRIA 5 (BOMBA DO DIA) - INSS: 23 alvos ganham alívio no STF
 ==================================================
 Links:
-- Folha de Pernambuco / Estadão Conteúdo (17/12/2026): https://folhape.com.br/politica/camara-aumenta-verba-de-gabinete-e-amplia-uso-da-cota-para-pagar/530404
-- O Liberal (17/12/2026): https://www.oliberal.com/politica/camara-aumenta-verba-de-gabinete-e-amplia-uso-da-cota-para-pagar-airbnb-e-assento-vip-em-aviao-1.1205378
-- Band: https://www.band.com.br/politica/camara-aumenta-verba-de-gabinete-libera-airbnb-e-assento-vip-em-aviao
-- NC News (18/12/2026): https://ncnews.com.br/2026/12/18/camara-aumenta-verba-gabinete-deputados
-Fatos usados: Ato da Mesa da Câmara (presidida por Hugo Motta) eleva verba de gabinete de R$ 165.806,07 para R$ 197.894,37 por mês (+19,35%, cerca de R$ 32 mil) a partir de fevereiro de 2027; de 5 a 25 secretários por gabinete; cota parlamentar passa a cobrir Airbnb (só imóvel de deputado, cônjuge, parente até 3º grau ou servidor), assentos especiais em voo, recarga de carro elétrico e transporte executivo; auxílio-moradia de R$ 4.253 passa a ser corrigido e pode pagar condomínio e IPTU; justificativa da Mesa: "aperfeiçoa as regras de utilização" e "recompõe seus limites pela inflação acumulada"; eleição da presidência da Câmara em fevereiro de 2027.
-Atenção: verba de gabinete paga funcionários, não é salário do deputado (o roteiro deixa isso claro). Uma fonte diz correção do auxílio-moradia pelo IGP-M; o roteiro diz só "corrigido pela inflação".
+- Metrópoles / Ramiro Brites (21/12/2026): https://www.metropoles.com/colunas/ramiro-brites/mendonca-relaxou-medidas-contra-23-alvos-da-pf-por-fraudes-no-inss-em-2026
+- BnT Online (21/12/2026): https://bntonline.com.br/mendonca-relaxa-medidas-contra-23-alvos-da-pf-no-inss/
+- O Tempo (25/11/2026), justificativa do ministro e tamanho da fraude: https://www.otempo.com.br/politica/judiciario/2026/11/25/mendonca-solta-em-uma-semana-oito-investigados-por-esquema-de-desvio-de-aposentadorias-do-inss
+- O Liberal, prisões mantidas: https://www.oliberal.com/politica/mendonca-mantem-prisao-preventiva-de-dois-alvos-das-investigacoes-por-descontos-no-inss-1.1200315
+- CNN Brasil (01/08/2026), quem pagou o ressarcimento: https://www.cnnbrasil.com.br/economia/money/macroeconomia/fraude-do-inss-apos-1-ano-acoes-contra-entidades-seguem-em-fase-inicial/
+Fatos usados: ao menos 23 alvos da Operação Sem Desconto com medidas relaxadas em 2026 (14 em liberdade com restrições, 6 em prisão domiciliar, 3 sem tornozeleira); em ao menos 9 casos a decisão contrariou a PGR; fraude estimada em R$ 6,3 bilhões entre 2019 e 2024; os chamados "Golden Boys", ligados a quatro entidades que receberam cerca de R$ 700 milhões do INSS, nunca foram presos, e a PF rastreou 29 carros de luxo ligados a eles, sendo 16 Porsches; ex-ministro da Previdência de Bolsonaro, José Carlos Oliveira, entre os beneficiados; R$ 3,3 bilhões dos cofres públicos gastos no ressarcimento até agosto, sem nada revertido dos réus até então.
+Atenção: soltura NÃO é absolvição e investigado NÃO é condenado. Não chame ninguém de ladrão nem de culpado. A PGR foi a favor das três retiradas de tornozeleira. Não diga que o ministro "protegeu" alguém: não há prova disso. O balanço de ressarcimento é de agosto; em outubro o INSS falava em R$ 3,6 bilhões devolvidos a 5,1 milhões de pessoas. A Justiça bloqueou bens dos réus, mas os processos seguem.
 Vídeo para procurar:
-- Não há sessão (foi ato da Mesa). Alternativa: trecho recente de Hugo Motta em entrevista ou sessão (canal da Câmara dos Deputados no YouTube).
+- TV Senado (YouTube): depoimentos da CPMI do INSS; cortar trecho curto de aposentado ou de parlamentar explicando o desconto.
+- TV Justiça (YouTube): fala pública de André Mendonça em sessão do STF.
 Fotos:
-- Hugo Motta, foto oficial (camara.leg.br / Agência Câmara) -> hugo-motta.jpg
-- Fachada do Congresso Nacional (Agência Brasil) -> congresso-fachada.jpg
-
-==================================================
-MATÉRIA 5 (BOMBA DO DIA) - "Quase um assalto": R$ 68,7 bi em emendas
-==================================================
-Links:
-- O Tempo (17/12/2026): https://www.otempo.com.br/politica/congresso/2026/12/17/congresso-aprova-orcamento-de-2027-com-r-68-7-bilhoes-em-emendas-maior-valor-desde-2014
-- Seu Dinheiro (19/12/2026), fala de Lula: https://www.seudinheiro.com/2026/politica/quase-um-assalto-lula-critica-orcamento-de-r-68-bilhoes-para-emendas-e-promete-comprar-briga-com-o-congresso-miql/
-- WSCOM (19/12/2026): https://wscom.com.br/destaque/destaque-em-alta/2026/12/19/lula-critica-orcamento-2027-emendas-parlamentares
-- Metrópoles: https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula
-- ICL Notícias / Folhapress (19/12/2026): https://iclnoticias.com.br/congresso-piora-expectativas-contas-publicas/
-Fatos usados: Congresso aprovou Orçamento 2027 e LDO em 17/12 (votação simbólica, Novo contra); R$ 68,7 bi para parlamentares, maior desde 2014: R$ 57,4 bi em emendas (R$ 28,5 bi individuais, R$ 16,3 bi bancadas, R$ 12,7 bi comissões) + R$ 11,3 bi incorporados aos ministérios; relator Eduardo Braga (MDB-AM); emenda de hospitais no Amazonas de R$ 10 mi para R$ 891,8 mi; Braga: "Isso tem a ver com a vontade de quem me elegeu"; fundo partidário de R$ 1,5 bi virou despesa obrigatória; reduções de R$ 16 bi em benefícios previdenciários e assistenciais (O Tempo); salário mínimo previsto de R$ 1.743. Lula em 18/12, no Sindicato dos Metalúrgicos de São Bernardo: "É quase que um assalto. E a gente não pode aceitar isso."; "Eu agora sou contra fundo partidário, eu agora sou contra fundo eleitoral".
-Atenção: os R$ 16 bi são redução na PREVISÃO de gastos com benefícios feita pelo relator, não corte anunciado de benefício de ninguém; por isso o roteiro diz "isso precisa ser explicado". Não diga que aposentado vai perder benefício. O Ministério do Planejamento diz que o aumento das emendas não tem impacto fiscal por ser despesa discricionária.
-Vídeo para procurar:
-- Discurso de Lula em São Bernardo do Campo, 18/12/2026 (canal do PT ou de Lula no YouTube), trechos "É quase que um assalto" e "Eu agora sou contra fundo partidário".
-- Sessão do Congresso de 17/12/2026 (TV Câmara / TV Senado), fala de Eduardo Braga.
-Fotos:
-- Lula, foto oficial (Agência Brasil / Planalto, Ricardo Stuckert) -> lula.jpg
-- Eduardo Braga, foto oficial (senado.leg.br) -> eduardo-braga.jpg
-- Davi Alcolumbre, foto oficial (senado.leg.br) -> davi-alcolumbre.jpg
-- Hugo Motta, foto oficial (camara.leg.br) -> hugo-motta.jpg
-- Sessão do Congresso de 17/12 (Agência Senado / Agência Câmara) -> sessao-congresso-orcamento.jpg
+- André Mendonça, foto oficial (STF) -> andre-mendonca.jpg
+- Fachada do STF (Agência Brasil) -> stf-fachada.jpg
+- Agência do INSS (Agência Brasil) -> agencia-inss.jpg
+- José Carlos Oliveira, foto oficial de quando era ministro (Agência Brasil) -> jose-carlos-oliveira.jpg
