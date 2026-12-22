@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 21/12/2026 (manhã)
-Matéria principal: levantamento do Metrópoles publicado hoje mostra que o ministro André Mendonça, do STF, relaxou em 2026 as medidas contra pelo menos 23 investigados da fraude do INSS: 14 em liberdade com restrições, 6 em prisão domiciliar e 3 sem tornozeleira. Em ao menos 9 casos, a Procuradoria era contra.
+YOUTUBE - pauta gerada em 22/12/2026 (manhã)
+Matéria principal: o festival da posse de Lula, em 5 de janeiro, terá 77 artistas na Esplanada, organizado por Janja. A Embratur vende até R$ 45 milhões em cotas de patrocínio (J&F já pagou R$ 10 milhões e Amil, R$ 5 milhões), governo federal e GDF dividem a estrutura sem divulgar valores, e o Ministério da Cultura recebeu R$ 15 milhões remanejados de obras do PAC. Lula disse que vai "cair na farra".
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Fraude do INSS: 23 investigados ganham alívio. E o aposentado?
-2. 16 Porsches e um grupo que nunca foi preso: o caso do INSS
-3. INSS: em 9 casos a Procuradoria foi contra o alívio. Entenda
+1. "Cair na farra": quem paga a festa da posse de Lula?
+2. Posse de Lula: 77 artistas, R$ 45 milhões e uma conta escondida
+3. Festa da posse: J&F paga R$ 10 milhões. E o dinheiro público?
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de André Mendonça como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, uma carteira velha e vazia aberta sobre um extrato de aposentadoria sem nomes nem números legíveis. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "23 COM ALÍVIO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, um palco de show com luzes coloridas e confetes, sem pessoas reconhecíveis, e uma nota fiscal em branco com um grande ponto de interrogação vermelho. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "QUEM PAGA A FARRA?".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: José Carlos Oliveira no lado esquerdo e André Mendonça no lado direito, bem separados e sem interagir, claramente como ilustração e não como uma cena real. No centro, entre os dois, uma balança da Justiça dourada com um prato cheio de moedas e o outro vazio. Texto grande em branco com contorno preto, escrito exatamente assim: "E O APOSENTADO?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Janja no lado esquerdo e Lula no lado direito, bem separados e sem interagir, claramente como ilustração e não como uma cena real. No centro, entre os dois, uma pilha de cédulas de real com um microfone de palco em cima. Texto grande em branco com contorno preto, escrito exatamente assim: "FESTA SEM PREÇO".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de André Mendonça como rosto recortado pequeno no canto esquerdo, com contorno vermelho, claramente como montagem ilustrativa. No lado direito, uma fila de carros esportivos de luxo genéricos, sem marca nem logotipo, e na frente deles um cofrinho de porquinho quebrado e vazio. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "QUEM PAGOU?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de Lula como rosto recortado pequeno no canto esquerdo, com contorno vermelho, claramente como montagem ilustrativa. No lado direito, um cofrinho de porquinho quebrado e vazio sobre um mapa do Brasil, com uma faixa de festa e balões ao fundo. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "R$ 45 MILHÕES".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-Pelo menos 23 investigados na fraude do INSS tiveram as medidas aliviadas em 2026 pelo ministro André Mendonça, do STF, segundo levantamento do Metrópoles. Em ao menos nove casos, a Procuradoria era contra. Enquanto isso, o ressarcimento dos aposentados saiu dos cofres públicos. Soltura não é absolvição, e investigado não é condenado, mas o aposentado merece resposta.
+O festival da posse de Lula, marcado para 5 de janeiro na Esplanada dos Ministérios, terá 77 artistas e organização da primeira-dama Janja. A Embratur busca até R$ 45 milhões em patrocínios, J&F e Amil já entraram com R$ 15 milhões, e governo federal e GDF vão dividir a estrutura sem divulgar quanto. Quem quer festa, paga a festa e mostra a nota.
 
-Também no vídeo: o projeto que cria 120 cargos comissionados na Câmara de Goiânia; o empréstimo de até R$ 590 milhões autorizado para a prefeitura da capital; o aposentado do Senado que recebeu R$ 425 mil líquidos em um único mês; e os R$ 60 bilhões gastos para segurar o preço dos combustíveis, com desconto de imposto que vence em 31 de dezembro.
+Também no vídeo: o bônus de até R$ 12 mil da Educação em Goiânia e a diferença entre gabinete e sala de aula; o imposto de 5% que chega à LCI e à LCA em 1º de janeiro; os R$ 9,3 bilhões gastos pelo governo federal com viagens desde 2023; e o reajuste de 26% no auxílio-alimentação da Alego depois que a Justiça barrou o pagamento em dobro.
 
-Fontes: Metrópoles, O Tempo, CNN Brasil, O Liberal, BnT Online, Jornal O Goiás, Jornal Opção, Diário de Goiás, Transmissão Política, Gazeta do Povo, Times Brasil, Revista Oeste, Click Guarulhos e Exame.
+Fontes: Estadão, Folha de S.Paulo, Revista Oeste, Times Brasil, Brasil em Folhas, Jornal Razão, ND+, Jornal Opção, Gazeta do Povo, Seu Dinheiro, A Crítica de Campo Grande, Portal da Transparência, Portal 6, Folha Z, O Hoje e Diário de Goiás.
 
-#FalaBrunoBraz #INSS #FraudeNoINSS #Aposentados #STF #AndreMendonca #OperacaoSemDesconto #Goiania #SandroMabel #Goias #Inhumas #Senado #Supersalarios #Gasolina #GastoPublico
+#FalaBrunoBraz #PosseDeLula #Lula #Janja #FestivalDoBrasil #GastoPublico #DinheiroPublico #Goiania #SandroMabel #Alego #Goias #Inhumas #LCI #LCA #Impostos

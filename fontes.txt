@@ -1,94 +1,85 @@
-FONTES DA PAUTA - gerada em 21/12/2026 (manhã, segunda-feira)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h. O gancho regional é Goiânia. As matérias 3 (11/12) e 4 (17/12) têm mais de 48h, mas seguem atuais.
-Antes de gravar, confira: (1) se a Câmara de Goiânia já votou os 120 cargos (ver Atenção da matéria 1); (2) se o governo renovou o subsídio dos combustíveis para janeiro; (3) se houve resposta do gabinete de André Mendonça à reportagem do Metrópoles; (4) se a Alego votou o orçamento de Goiás hoje (assunto da pauta de ontem).
+FONTES DA PAUTA - gerada em 22/12/2026 (manhã, terça-feira)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h. Os ganchos regionais são Goiânia e a Alego.
+A matéria 2 (lei sancionada em 15/12) passa de 48h, mas tem prazo correndo até 31/12.
+Antes de gravar, confira: (1) se o plenário da Câmara de Goiânia já votou o PL 776/2026; (2) se a Alego divulgou o custo total do reajuste do auxílio-alimentação; (3) se a Receita já regulamentou a renovação automática de LCI/LCA; (4) se o governo ou o GDF divulgaram o custo da estrutura do festival da posse.
 
 ==================================================
-MATÉRIA 1 - Câmara de Goiânia: 120 cargos, R$ 9 milhões
+MATÉRIA 1 - Goiânia: bônus de até R$ 12 mil
 ==================================================
 Links:
-- Jornal O Goiás (20/12/2026): https://jornalogoias.com.br/politica/camaras-municipais/camara-de-goiania-pode-criar-120-cargos-comissionados-e-ampliar-gastos-em-r-9-milhoes-por-ano/
-- Gigantum (reprodução de reportagem, com críticas de especialistas): https://gigantum.net/article/news/world/804d5a81329a80
-- O Popular (manchete, não abriu): "Câmara de Goiânia cria 120 cargos comissionados e concede reajuste" https://opopular.com.br/politica/camara-de-goiania-cria-120-cargos-comissionados-e-concede-reajuste-1.3493121
-- O Popular (manchete, não abriu): "Ampliação do número de comissionados fortalece independência do Legislativo, diz Policarpo" https://opopular.com.br/politica/ampliac-o-do-numero-de-comissionados-fortalece-independencia-do-legislativo-diz-policarpo-1.3493372
-Fatos usados: PLC 48/2026, da Mesa Diretora; assessores especiais de 613 para 733; salários de R$ 3.181,15 a R$ 12.212,64; cerca de R$ 692,3 mil por mês e R$ 9 milhões por ano com todos os cargos preenchidos; concurso com 62 vagas imediatas e 315 de cadastro reserva; a Câmara diz que o orçamento de 2027 cobre tudo e que os cargos não serão todos ocupados de imediato; 37 vereadores.
-Atenção: as fontes DIVERGEM sobre a votação. O Jornal O Goiás diz que o projeto começaria a ser analisado na CCJ na segunda (21); a manchete do O Popular dá a criação como feita. Por isso o roteiro fala só em "projeto" e "quer abrir". Se confirmar a aprovação, troque por "aprovou". O presidente Romário Policarpo defende que a medida fortalece a independência do Legislativo.
+- Jornal Opção (21/12/2026): https://www.jornalopcao.com.br/politica/ccj-da-camara-de-goiania-aprova-bonificacao-de-ate-r-12-mil-para-profissionais-da-educacao-906955/
+Fatos usados: PL 776/2026, do prefeito Sandro Mabel; parecer favorável da CCJR da Câmara de Goiânia em 21/12; bonificação indenizatória excepcional para servidores da Secretaria Municipal de Educação, referente a 2026; 50% na folha de dezembro e o restante em janeiro; critérios: assiduidade e resultados coletivos de aprendizagem e frequência; tetos: administrativos, motoristas e operacionais até R$ 2.500; magistério 30h até R$ 5.000, 40h até R$ 6.666,66, 60h até R$ 10.000; diretores 30h até R$ 7.000, 60h até R$ 12.000; coordenadores regionais até R$ 12.000; comissionados com chefia na sede da secretaria até R$ 10.000; custo total não informado; depende de disponibilidade orçamentária.
+Atenção: a CCJ aprovou o PARECER, o projeto ainda vai a plenário. A tabela fala em "administrativos, motoristas e operacionais".
 Vídeo para procurar:
-- TV Câmara Goiânia (YouTube): sessão ou reunião da CCJ sobre o PLC 48/2026; cortar o trecho em que a criação dos cargos é lida ou defendida.
-Fotos:
-- Romário Policarpo, foto oficial (goiania.go.leg.br) -> romario-policarpo.jpg
-- Thialu Guiotti, próximo presidente da Casa, foto oficial (goiania.go.leg.br) -> thialu-guiotti.jpg
-- Plenário da Câmara Municipal de Goiânia (goiania.go.leg.br) -> camara-goiania.jpg
-
-==================================================
-MATÉRIA 2 - Goiânia pode dever mais R$ 590 milhões
-==================================================
-Links:
-- Jornal Opção (16/12/2026), sanção da lei: https://www.jornalopcao.com.br/ultimas-noticias/mabel-sanciona-lei-que-autoriza-emprestimo-de-r-590-milhoes-para-obras-de-drenagem-em-goiania-905827/
-- Diário de Goiás (15/12/2026): https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/
-- Transmissão Política (11/12/2026), lista de obras: https://transmissaopolitica.com.br/cidades/2026/12/11/camara-goiania-aprova-emprestimo-590-milhoes-mabel/
-- Câmara Municipal de Goiânia: https://www.goiania.go.leg.br/sala-de-imprensa/agencia-camara-goiania/Agencia-Camara-Goiania_noticias/camara-autoriza-prefeitura-a-contratar-emprestimo-de-ate-r-590-milhoes-junto-ao-bndes-3
-Fatos usados: Lei 11.769/2026, sancionada em 16/12 por Sandro Mabel (União Brasil); até R$ 590 milhões junto ao BNDES, com garantia da União; aprovação definitiva em 15/12 com 9 votos contrários; drenagem, controle de enchentes, parques e pontes; R$ 100 milhões previstos para a Marginal Botafogo; o líder do prefeito, Wellington Bessa, diz que os juros serão definidos na contratação; Kátia Maria (PT) acionou o Ministério Público e questiona juros, prazo e a falta da lista obrigatória de obras.
-Atenção: a lei AUTORIZA o empréstimo; o contrato com o BNDES ainda não foi assinado. A prefeitura divulgou lista de obras preliminar; a crítica é que ela não é obrigatória no texto da lei. O vereador Welton Lemos (Novo) diz que o dinheiro só sai após a medição de cada obra. A garantia da União só é usada se a prefeitura não pagar.
-Vídeo para procurar:
-- TV Câmara Goiânia (YouTube): sessão de 15/12/2026; cortar a fala de Wellington Bessa sobre os juros e o placar da votação.
-- Imagens de enchente na Marginal Botafogo (telejornais locais, com crédito).
+- TV Câmara Goiânia (YouTube): reunião da CCJR de 21/12/2026; cortar a leitura do parecer do PL 776/2026.
 Fotos:
 - Sandro Mabel, foto oficial (goiania.go.gov.br) -> sandro-mabel.jpg
-- Wellington Bessa, foto oficial (goiania.go.leg.br) -> wellington-bessa.jpg
-- Kátia Maria, foto oficial (goiania.go.leg.br) -> katia-maria.jpg
-- Marginal Botafogo (goiania.go.gov.br) -> marginal-botafogo.jpg
+- Escola municipal de Goiânia (goiania.go.gov.br, Secretaria de Educação) -> escola-goiania.jpg
 
 ==================================================
-MATÉRIA 3 - R$ 425 mil num mês, no Senado
+MATÉRIA 2 - Seu investimento vai pagar 5% de imposto
 ==================================================
 Links:
-- Metrópoles / Andreza Matais (11/12/2026), recorde: https://www.metropoles.com/colunas/andreza-matais/o-maior-supersalario-da-historia-do-senado-r-425-mil-liquidos-em-um-mes
-- Metrópoles / Andreza Matais (11/12/2026), alta de 25%: https://www.metropoles.com/colunas/andreza-matais/gasto-do-senado-com-supersalarios-de-servidores-cresceu-25-em-2026
-- BossaNews (12/12/2026), veto e derrubada: https://br.bossanews.com/planalto-considerou-ilegal-penduricalho-que-levou-a-supersalario-de-r-425-mil/
-Fatos usados: cerca de R$ 425 mil líquidos a um analista aposentado em dezembro de 2025, maior valor desde janeiro de 2013 (dados abertos do Senado); teto de R$ 46.366,19; o pagamento incluiu retroativos e VPNI, vantagem liberada por lei de 2024 cujo veto de Lula foi derrubado em novembro de 2025; R$ 299,8 milhões líquidos acima do teto de janeiro a novembro de 2026, contra R$ 239,3 milhões no mesmo período de 2025 (+25%); Senado procurado, sem resposta.
-Conta do salário mínimo: R$ 425 mil dividido por R$ 1.621 (mínimo de 2026) = cerca de 262 meses, quase 22 anos (mais de 20 mesmo contando o 13º).
-Atenção: o pagamento foi feito com base em lei; não diga que é crime ou ilegal. O roteiro não cita o nome do aposentado de propósito: ele é pessoa privada e não foi localizado pela reportagem. Não coloque nome nem foto dele. Os R$ 299,8 milhões somam ativos, aposentados e pensionistas.
+- Gazeta do Povo (16/12/2026): https://www.gazetadopovo.com.br/economia/governo-sanciona-ajuste-fiscal-aumenta-impostos-preve-22-bi-2027/
+- Seu Dinheiro (16/12/2026), renovação automática: https://seudinheiro.com/2026/renda-fixa/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-automatica-no-banco-pode-cair-na-regra-sem-perceber-rmjk
+- InfoMoney, simulação com R$ 10 mil: https://www.infomoney.com.br/onde-investir/quanto-r-10-mil-renderiam-em-lci-e-lca-com-nova-taxacao-de-5/
+- Investalk (BB): https://investalk.bb.com.br/noticias/economia/lcis-lcas-cris-cras-e-ligs-pagam-ir-a-partir-de-2027-veja-os-detalhes
+Fatos usados: Lei 15.588, sancionada sem vetos por Geraldo Alckmin, presidente em exercício, em 15/12 e publicada no DOU em 16/12; IR de 5% sobre rendimentos de LCI, LCA, CRI, CRA e LIG emitidos a partir de 1º/1/2027; títulos emitidos e integralizados até 31/12/2026 seguem isentos até o vencimento; a lei não trata da renovação automática, que depende da Receita; CSLL dos bancos de 20% para 25%; Cide-Digital de até 5% sobre grandes plataformas; arrecadação extra estimada de R$ 22 bilhões em 2027.
+Atenção: "encarece o crédito do produtor" e "imposto de banco vira tarifa e juro" são OPINIÃO do Bruno, não fato medido. A CSLL dos bancos e a Cide só começam em abril de 2027.
 Vídeo para procurar:
-- TV Senado (YouTube): sessão do Congresso de novembro de 2025 que derrubou os vetos; cortar o anúncio do resultado.
+- TV Senado ou TV Câmara (YouTube): votação do projeto do ajuste fiscal (dezembro de 2026); cortar o placar.
 Fotos:
-- Plenário do Senado (Agência Senado) -> senado-plenario.jpg
-- Fachada do Congresso Nacional (Agência Brasil) -> congresso-fachada.jpg
-- Davi Alcolumbre, presidente do Senado, foto oficial (senado.leg.br) -> davi-alcolumbre.jpg
+- Geraldo Alckmin, foto oficial (Agência Brasil / gov.br) -> geraldo-alckmin.jpg
+- Agência bancária ou cédulas de real (Agência Brasil) -> dinheiro-banco.jpg
+- Lavoura em Goiás (Agência Brasil / goias.gov.br) -> lavoura-goias.jpg
 
 ==================================================
-MATÉRIA 4 - Combustível: R$ 60 bi que você paga
+MATÉRIA 3 - R$ 9,3 bilhões em viagens do governo
 ==================================================
 Links:
-- Gazeta do Povo (17/12/2026): https://www.gazetadopovo.com.br/republica/durigan-culpa-subsidios-aos-combustiveis-por-deficit-nas-contas-publicas-em-2026/
-- Times Brasil (12/2026): https://timesbrasil.com.br/empresas-e-negocios/combustiveis/subsidios-a-combustiveis-devem-custar-r-60-bilhoes-em-2026/
-- Revista Oeste (17/12/2026): https://revistaoeste.com/economia/contas-do-governo-federal-devem-fechar-2026-com-deficit-de-ate-r-55-bilhoes-diz-durigan/
-- Click Guarulhos (11/12/2026), decreto e valores por litro: https://www.clickguarulhos.com.br/2026/12/11/governo-prorroga-desoneracao-de-impostos-sobre-gasolina-e-etanol-ate-o-fim-de-2026/
-- Exame, ICMS de fevereiro: https://exame.com/economia/gasolina-diesel-e-gas-de-cozinha-mais-caro-em-2027-veja-qual-sera-a-alta-e-impacto-no-ipca/
-Fatos usados: subvenção de cerca de R$ 60 bilhões em 2026 e déficit de cerca de R$ 55 bilhões (faixa de R$ 50 a 60 bi), segundo Dario Durigan em 17/12; desoneração federal da gasolina de R$ 0,89 por litro na refinaria até 31/12/2026; Durigan recomendou ao sucessor, Luiz Carlos Trabuco, redução gradual; ICMS a partir de 1º/2/2027: gasolina de R$ 1,57 para R$ 1,64, diesel de R$ 1,17 para R$ 1,30, gás de R$ 1,47 para R$ 1,54 por quilo (cerca de R$ 0,91 no botijão de 13 kg).
-Atenção: não diga que a gasolina "vai subir 89 centavos". O governo pode renovar, e o repasse até a bomba varia (a gasolina vendida tem etanol misturado). O total muda conforme a fonte: outro ministro, Bruno Moretti, fala em até R$ 85 bilhões incluindo impostos não cobrados. O roteiro usa o número de Durigan. O ICMS é decisão dos estados (Confaz), não do governo federal.
+- A Crítica de Campo Grande (21/12/2026): https://acritica.net/politica/governo-lula-gastos-viagens-oficiais/
+- Portal da Transparência (CGU), painel de viagens: https://portaldatransparencia.gov.br/viagens
+Fatos usados: cerca de R$ 9,31 bilhões desde janeiro de 2023 (diárias, passagens e outros custos); 2023: R$ 2,28 bi; 2024: R$ 2,38 bi; 2025: R$ 2,5 bi; 2026 parcial: mais de R$ 2,15 bi, média de R$ 6,07 milhões por dia; 3.170.271 processos de viagem; em 2026, Justiça e Segurança Pública lidera (R$ 599,8 mi), depois Educação (R$ 292 mi) e Defesa (R$ 279,1 mi); 88% nacionais, 12% internacionais.
+Atenção: valores nominais, sem correção da inflação; 2026 é parcial. Não diga que são viagens "do Lula": é o governo federal inteiro, incluindo PF, fiscais e militares. Vale conferir os números no próprio Portal da Transparência antes de gravar.
 Vídeo para procurar:
-- Dario Durigan, café com jornalistas de 17/12/2026 (Ministério da Fazenda ou telejornais); cortar "Se não fossem as subvenções de diesel e gasolina, a gente fecharia o ano com superávit".
+- Não há pronunciamento específico. Use gravação de tela do Portal da Transparência (painel de viagens) como imagem de apoio.
 Fotos:
-- Dario Durigan, foto oficial (gov.br/fazenda / Agência Brasil) -> dario-durigan.jpg
-- Luiz Carlos Trabuco (Agência Brasil) -> luiz-carlos-trabuco.jpg
-- Bomba de combustível (Agência Brasil) -> bomba-combustivel.jpg
+- Lula, foto oficial (Agência Brasil / Planalto) -> lula.jpg
+- Avião da FAB ou aeroporto de Brasília (Agência Brasil) -> aviao-brasilia.jpg
 
 ==================================================
-MATÉRIA 5 (BOMBA DO DIA) - INSS: 23 alvos ganham alívio no STF
+MATÉRIA 4 - Alego: Justiça barra, auxílio sobe 26%
 ==================================================
 Links:
-- Metrópoles / Ramiro Brites (21/12/2026): https://www.metropoles.com/colunas/ramiro-brites/mendonca-relaxou-medidas-contra-23-alvos-da-pf-por-fraudes-no-inss-em-2026
-- BnT Online (21/12/2026): https://bntonline.com.br/mendonca-relaxa-medidas-contra-23-alvos-da-pf-no-inss/
-- O Tempo (25/11/2026), justificativa do ministro e tamanho da fraude: https://www.otempo.com.br/politica/judiciario/2026/11/25/mendonca-solta-em-uma-semana-oito-investigados-por-esquema-de-desvio-de-aposentadorias-do-inss
-- O Liberal, prisões mantidas: https://www.oliberal.com/politica/mendonca-mantem-prisao-preventiva-de-dois-alvos-das-investigacoes-por-descontos-no-inss-1.1200315
-- CNN Brasil (01/08/2026), quem pagou o ressarcimento: https://www.cnnbrasil.com.br/economia/money/macroeconomia/fraude-do-inss-apos-1-ano-acoes-contra-entidades-seguem-em-fase-inicial/
-Fatos usados: ao menos 23 alvos da Operação Sem Desconto com medidas relaxadas em 2026 (14 em liberdade com restrições, 6 em prisão domiciliar, 3 sem tornozeleira); em ao menos 9 casos a decisão contrariou a PGR; fraude estimada em R$ 6,3 bilhões entre 2019 e 2024; os chamados "Golden Boys", ligados a quatro entidades que receberam cerca de R$ 700 milhões do INSS, nunca foram presos, e a PF rastreou 29 carros de luxo ligados a eles, sendo 16 Porsches; ex-ministro da Previdência de Bolsonaro, José Carlos Oliveira, entre os beneficiados; R$ 3,3 bilhões dos cofres públicos gastos no ressarcimento até agosto, sem nada revertido dos réus até então.
-Atenção: soltura NÃO é absolvição e investigado NÃO é condenado. Não chame ninguém de ladrão nem de culpado. A PGR foi a favor das três retiradas de tornozeleira. Não diga que o ministro "protegeu" alguém: não há prova disso. O balanço de ressarcimento é de agosto; em outubro o INSS falava em R$ 3,6 bilhões devolvidos a 5,1 milhões de pessoas. A Justiça bloqueou bens dos réus, mas os processos seguem.
+- Portal 6 (21/12/2026): https://portal6.com.br/2026/12/21/bruno-peixoto-anuncia-pagamento-de-bonus-de-r-2-mil-para-os-servidores-da-alego/
+- Folha Z (21/12/2026), a conta dos R$ 2.079: https://folhaz.com.br/politica/bruno-peixoto-pagamento-2079-servidores-alego/
+- O Hoje (09/12/2026), a disputa na Justiça: https://ohoje.com/2026/12/09/assembleia-legislativa-de-goias-tenta-liberar-pagamento-extra-a-servidores/
+- O Hoje (21/12/2026), sessão final e reajuste aprovado: https://ohoje.com/2026/12/21/alego-aprova-loa-bonus-da-educacao-reajuste-para-servidores-e-finaliza-ano-legislativo/
+- Alego, notícia oficial: https://portal.al.go.leg.br/noticias/169534
+- Diário de Goiás (21/12/2026): https://diariodegoias.com.br/bruno-peixoto-presta-contas-de-quatro-anos-na-alego-e-anuncia-pagamento-de-r-2-mil-a-servidores/558341/
+Fatos usados: Resolução 1.910/2025 pagou o auxílio-alimentação em dobro em dezembro de 2025; ação popular de João Victor Ribeiro Noleto; em 1ª instância a Justiça anulou o artigo e proibiu novos pagamentos com base nele; a Alego recorreu ao TJ-GO e pediu para antecipar o julgamento (previsto para 21/1/2027); em 21/12, Bruno Peixoto anunciou reajuste de 25,99% (IPCA de set/2021 a dez/2025) no auxílio-alimentação, de R$ 1.000 para R$ 1.259,90, com retroativo de maio a dezembro de 2026 (até R$ 2.079,20, proporcional ao tempo de serviço); Portal 6 fala em cerca de R$ 3 mil no contracheque de dezembro, com depósito previsto para 23/12; número de servidores e custo total não informados; Bruno diz que o gasto com pessoal está abaixo do limite de alerta.
+Atenção: as reportagens não dizem que o reajuste é para driblar a decisão judicial. O roteiro só mostra a sequência dos fatos e deixa a conclusão como opinião ("o momento e o jeito chamam atenção"). Não acuse ninguém de ilegalidade.
 Vídeo para procurar:
-- TV Senado (YouTube): depoimentos da CPMI do INSS; cortar trecho curto de aposentado ou de parlamentar explicando o desconto.
-- TV Justiça (YouTube): fala pública de André Mendonça em sessão do STF.
+- TV Alego (YouTube): sessão de 21/12/2026; cortar o pronunciamento de balanço de Bruno Peixoto em que anuncia o pagamento.
 Fotos:
-- André Mendonça, foto oficial (STF) -> andre-mendonca.jpg
-- Fachada do STF (Agência Brasil) -> stf-fachada.jpg
-- Agência do INSS (Agência Brasil) -> agencia-inss.jpg
-- José Carlos Oliveira, foto oficial de quando era ministro (Agência Brasil) -> jose-carlos-oliveira.jpg
+- Bruno Peixoto, foto oficial (portal.al.go.leg.br) -> bruno-peixoto.jpg
+- Plenário da Alego (portal.al.go.leg.br) -> plenario-alego.jpg
+
+==================================================
+MATÉRIA 5 (BOMBA DO DIA) - "Cair na farra": a festa sem preço
+==================================================
+Links:
+- Times Brasil / Estadão Conteúdo (19/12/2026), patrocínios J&F e Amil: https://timesbrasil.com.br/brasil/politica/festival-da-posse-de-lula-tera-r-15-milhoes-de-jf-e-amil/
+- Revista Oeste (21/12/2026), financiamento e R$ 15 mi do MinC: https://revistaoeste.com/politica/como-sera-financiada-a-festa-de-posse-de-lula/
+- Brasil em Folhas (21/12/2026), divisão com o GDF: https://brasilemfolhas.com.br/2026/12/governo-e-gdf-dividem-custos-de-festa-de-posse-de-lula/
+- Jornal Razão (20/12/2026), lista de artistas e custo não divulgado: https://jornalrazao.com/politica/janjapalooza-posse-lula-tera-mais-70-artistas-mas-governo-nao-divulga
+- ND+ (27/11/2026), fala de Lula e custo de 2023: https://ndmais.com.br/politica/posse-lula-2027-pt-orcamento-preco/
+Fatos usados: posse em 5/1/2027, com o "Festival do Brasil" na Esplanada depois da cerimônia; 77 artistas sem cachê, segundo o governo (Roger Waters, Pabllo Vittar, Ney Matogrosso, Zeca Pagodinho, Daniela Mercury, entre outros); coordenação de Janja; Embratur vende 13 cotas que podem somar até R$ 45 milhões (prazo de propostas: 23/12); J&F pagou R$ 10 mi e Amil R$ 5 mi (Folha, confirmado pelo Estadão); governo federal e GDF dividem a infraestrutura, valor não divulgado; GDF dará metrô e ônibus grátis em 5 e 6/1; em 2/12 o MinC recebeu R$ 15 milhões remanejados de verbas do PAC, incluindo o Canal do Sertão Alagoano, e diz que pretende fazer o festival sem esse dinheiro; fala de Lula em live: vai "cair na farra, porque vai ser a minha última posse"; cerimônia oficial de 2023 custou R$ 627,9 mil.
+Atenção: a fala "cair na farra" é de uma live de novembro (citada pelo ND+), não desta semana. O remanejamento de R$ 15 mi vem da Revista Oeste/Brasil em Folhas, sem documento primário linkado: mantenha o "segundo a Revista Oeste" e a resposta do ministério. Não diga que o festival é "pago com dinheiro do Canal do Sertão". Patrocínio de empresa não é crime; não insinue troca de favores.
+Vídeo para procurar:
+- Canal de Lula ou Planalto (YouTube): live com André Janones em que Janja anuncia os artistas; cortar o anúncio da lista.
+- Live de novembro de 2026 em que Lula diz que vai "cair na farra" (buscar no canal oficial de Lula).
+Fotos:
+- Lula, foto oficial (Agência Brasil / Planalto) -> lula.jpg
+- Janja Lula da Silva, foto oficial (Agência Brasil) -> janja.jpg
+- Esplanada dos Ministérios (Agência Brasil) -> esplanada.jpg
