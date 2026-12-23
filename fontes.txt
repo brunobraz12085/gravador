@@ -1,85 +1,86 @@
-FONTES DA PAUTA - gerada em 22/12/2026 (manhã, terça-feira)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h. Os ganchos regionais são Goiânia e a Alego.
-A matéria 2 (lei sancionada em 15/12) passa de 48h, mas tem prazo correndo até 31/12.
-Antes de gravar, confira: (1) se o plenário da Câmara de Goiânia já votou o PL 776/2026; (2) se a Alego divulgou o custo total do reajuste do auxílio-alimentação; (3) se a Receita já regulamentou a renovação automática de LCI/LCA; (4) se o governo ou o GDF divulgaram o custo da estrutura do festival da posse.
+FONTES DA PAUTA - gerada em 23/12/2026 (manhã, quarta-feira)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última nota da Câmara de Inhumas é de 05/12). O gancho regional é a Alego.
+As matérias 3 e 5 são de 16 a 19/12 (passam de 48h), mas não tinham entrado em nenhuma pauta e seguem em andamento (sanção do orçamento; aumento vale em fevereiro).
+Antes de gravar, confira: (1) se Lula já sancionou ou vetou parte do Orçamento de 2027; (2) se o decreto do salário mínimo de R$ 1.743 já saiu no Diário Oficial; (3) se o PL 5017/2019 voltou à pauta do Senado (até 15/12 estava "pronto para o Plenário", retirado de pauta); (4) o número oficial do Ato da Mesa da Câmara sobre a verba de gabinete (citado como Ato da Mesa nº 281/2026 por um site, não confirmado no site da Câmara).
 
 ==================================================
-MATÉRIA 1 - Goiânia: bônus de até R$ 12 mil
+MATÉRIA 1 - Goiás: R$ 574 milhões em emendas
 ==================================================
 Links:
-- Jornal Opção (21/12/2026): https://www.jornalopcao.com.br/politica/ccj-da-camara-de-goiania-aprova-bonificacao-de-ate-r-12-mil-para-profissionais-da-educacao-906955/
-Fatos usados: PL 776/2026, do prefeito Sandro Mabel; parecer favorável da CCJR da Câmara de Goiânia em 21/12; bonificação indenizatória excepcional para servidores da Secretaria Municipal de Educação, referente a 2026; 50% na folha de dezembro e o restante em janeiro; critérios: assiduidade e resultados coletivos de aprendizagem e frequência; tetos: administrativos, motoristas e operacionais até R$ 2.500; magistério 30h até R$ 5.000, 40h até R$ 6.666,66, 60h até R$ 10.000; diretores 30h até R$ 7.000, 60h até R$ 12.000; coordenadores regionais até R$ 12.000; comissionados com chefia na sede da secretaria até R$ 10.000; custo total não informado; depende de disponibilidade orçamentária.
-Atenção: a CCJ aprovou o PARECER, o projeto ainda vai a plenário. A tabela fala em "administrativos, motoristas e operacionais".
+- Portal GO 020 (22/12/2026): https://portalgo020.com.br/2026/12/deputados-aprovam-orcamento-de-r-543-bilhoes-para-goias-em-2027.html
+- Diário Goianiense: https://www.diariogoianiense.com.br/noticia/assembleia-legislativa-de-goias-aprova-orcamento-de-r-54-3-bilhoes
+- Goyaz (10/11/2026), debate sobre a saúde: https://goyaz.com.br/loa-de-2027-abre-debate-sobre-cortes-na-saude-e-investimentos-em-goias/
+- Jornal Opção, proposta da LOA: https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/
+- O Popular: https://opopular.com.br/politica/alego-aprova-orcamento-de-2027-sem-emendas-1.3494254
+Fatos usados: LOA 2027 (PL 19810/2026) aprovada em 2ª votação na noite de 21/12/2026; R$ 54,3 bilhões; 29 votos a favor e 1 contra (Antônio Gomide, PT); R$ 573,9 milhões em emendas impositivas individuais, cerca de R$ 14 milhões para cada um dos 41 deputados; a Comissão de Finanças rejeitou as emendas de execução facultativa, com o governo alegando incerteza econômica; em 04/11, Gomide disse que a proposta cortava R$ 497 milhões em itens da saúde; o secretário da Saúde, Rasível dos Reis, respondeu que o orçamento costuma ser suplementado. Vai à sanção de Daniel Vilela.
+Atenção: o "corte de quase R$ 500 milhões na saúde" é afirmação de um deputado de oposição, rebatida pelo governo. No roteiro está atribuído a ele.
 Vídeo para procurar:
-- TV Câmara Goiânia (YouTube): reunião da CCJR de 21/12/2026; cortar a leitura do parecer do PL 776/2026.
+- TV Alego (YouTube): sessão de 21/12/2026; cortar o anúncio do placar 29 a 1 da LOA.
 Fotos:
-- Sandro Mabel, foto oficial (goiania.go.gov.br) -> sandro-mabel.jpg
-- Escola municipal de Goiânia (goiania.go.gov.br, Secretaria de Educação) -> escola-goiania.jpg
+- Fachada / plenário da Assembleia Legislativa de Goiás (portal.al.go.leg.br) -> alego-plenario.jpg
+- Daniel Vilela, foto oficial (goias.gov.br) -> daniel-vilela.jpg
 
 ==================================================
-MATÉRIA 2 - Seu investimento vai pagar 5% de imposto
+MATÉRIA 2 - Conta de luz subiu 9,3% em 2026
 ==================================================
 Links:
-- Gazeta do Povo (16/12/2026): https://www.gazetadopovo.com.br/economia/governo-sanciona-ajuste-fiscal-aumenta-impostos-preve-22-bi-2027/
-- Seu Dinheiro (16/12/2026), renovação automática: https://seudinheiro.com/2026/renda-fixa/ir-em-lci-e-lca-vira-lei-e-quem-tem-renovacao-automatica-no-banco-pode-cair-na-regra-sem-perceber-rmjk
-- InfoMoney, simulação com R$ 10 mil: https://www.infomoney.com.br/onde-investir/quanto-r-10-mil-renderiam-em-lci-e-lca-com-nova-taxacao-de-5/
-- Investalk (BB): https://investalk.bb.com.br/noticias/economia/lcis-lcas-cris-cras-e-ligs-pagam-ir-a-partir-de-2027-veja-os-detalhes
-Fatos usados: Lei 15.588, sancionada sem vetos por Geraldo Alckmin, presidente em exercício, em 15/12 e publicada no DOU em 16/12; IR de 5% sobre rendimentos de LCI, LCA, CRI, CRA e LIG emitidos a partir de 1º/1/2027; títulos emitidos e integralizados até 31/12/2026 seguem isentos até o vencimento; a lei não trata da renovação automática, que depende da Receita; CSLL dos bancos de 20% para 25%; Cide-Digital de até 5% sobre grandes plataformas; arrecadação extra estimada de R$ 22 bilhões em 2027.
-Atenção: "encarece o crédito do produtor" e "imposto de banco vira tarifa e juro" são OPINIÃO do Bruno, não fato medido. A CSLL dos bancos e a Cide só começam em abril de 2027.
+- Jornal de Brasília / Folhapress (18/12/2026): https://jornaldebrasilia.com.br/noticias/economia/conta-de-luz-sobe-quase-o-dobro-da-inflacao-em-2026-apesar-de-alivios-temporarios/
+- Senado, tramitação do PL 5017/2019: https://www25.senado.leg.br/web/atividade/materias/-/materia/138714
+- Na Hora Online, custo estimado do projeto: https://www.nahoraonline.com/destaques-na-hora/2026/12/senado-vota-projeto-que-pode-encarecer-a-conta-de-luz-em-rondonia/
+- Eixos, mudanças no relatório: https://eixos.com.br/politica/congresso/relator-tira-termicas-a-gas-do-pl-5017-mas-garante-8-5-gw-de-outras-fontes/
+Fatos usados: alta média de 9,3% nas tarifas em 2026 (todas as classes), contra IPCA projetado de 5,2%; residencial: de R$ 788 para R$ 849 por MWh (+7,7%); subsídios do setor elétrico de R$ 57,1 bilhões em 12 meses até novembro; Aneel aprovou orçamento da CDE de R$ 56,4 bilhões para 2027, cerca de R$ 3,8 bilhões acima de 2026. PL 5017/2019, relator Marcos Rogério (PL-RO), nasceu tratando de desconto para irrigação; a Abrace estima R$ 10,7 bilhões por ano só no trecho das PCHs; governo não apresentou cálculo oficial; retirado da pauta em 15/12/2026, segue "pronto para deliberação do Plenário".
+Atenção: os R$ 10,7 bilhões são estimativa da Abrace (associação de grandes consumidores), não número oficial. O roteiro diz isso.
 Vídeo para procurar:
-- TV Senado ou TV Câmara (YouTube): votação do projeto do ajuste fiscal (dezembro de 2026); cortar o placar.
+- TV Senado (YouTube): sessão de 15/12/2026, momento em que o PL 5017/2019 é retirado de pauta.
 Fotos:
-- Geraldo Alckmin, foto oficial (Agência Brasil / gov.br) -> geraldo-alckmin.jpg
-- Agência bancária ou cédulas de real (Agência Brasil) -> dinheiro-banco.jpg
-- Lavoura em Goiás (Agência Brasil / goias.gov.br) -> lavoura-goias.jpg
+- Marcos Rogério, foto oficial (senado.leg.br) -> marcos-rogerio.jpg
+- Medidor de energia / torre de transmissão (Agência Brasil) -> conta-de-luz.jpg
 
 ==================================================
-MATÉRIA 3 - R$ 9,3 bilhões em viagens do governo
+MATÉRIA 3 - R$ 68,7 bi: "quase um assalto"
 ==================================================
 Links:
-- A Crítica de Campo Grande (21/12/2026): https://acritica.net/politica/governo-lula-gastos-viagens-oficiais/
-- Portal da Transparência (CGU), painel de viagens: https://portaldatransparencia.gov.br/viagens
-Fatos usados: cerca de R$ 9,31 bilhões desde janeiro de 2023 (diárias, passagens e outros custos); 2023: R$ 2,28 bi; 2024: R$ 2,38 bi; 2025: R$ 2,5 bi; 2026 parcial: mais de R$ 2,15 bi, média de R$ 6,07 milhões por dia; 3.170.271 processos de viagem; em 2026, Justiça e Segurança Pública lidera (R$ 599,8 mi), depois Educação (R$ 292 mi) e Defesa (R$ 279,1 mi); 88% nacionais, 12% internacionais.
-Atenção: valores nominais, sem correção da inflação; 2026 é parcial. Não diga que são viagens "do Lula": é o governo federal inteiro, incluindo PF, fiscais e militares. Vale conferir os números no próprio Portal da Transparência antes de gravar.
+- Seu Dinheiro (19/12/2026): https://seudinheiro.com/2026/politica/quase-um-assalto-lula-critica-orcamento-de-r-68-bilhoes-para-emendas-e-promete-comprar-briga-com-o-congresso-miql
+- IstoÉ: https://istoe.com.br/lula-critica-emendas-parlamentares-orcamento-2027
+- CNN Brasil, análise: https://cnnbrasil.com.br/politica/analise-emendas-podem-criar-tensao-lula-congresso
+- Terra Brasil Notícias (cortes de 30%, 20% e 10%): https://terrabrasilnoticias.com/2026/12/governo-lula-recua-no-corte-de-emendas-e-congresso-aprova-r-574-bilhoes-para-2027/
+Fatos usados: Orçamento de 2027 aprovado pelo Congresso em 17/12/2026; R$ 57,4 bilhões em emendas mais R$ 11,3 bilhões de despesas do Executivo com indicação de parlamentares = R$ 68,7 bilhões; corte proposto caiu de 30% para 20% e depois 10%; Lula, em 18/12, no Sindicato dos Metalúrgicos de São Bernardo: "É quase que um assalto. E a gente não pode aceitar isso."; disse que agora é contra o fundo partidário e o fundo eleitoral; texto vai à sanção.
+Atenção: "o governo liberou emenda pra aprovar o que quis" e "o PT recebeu fundo eleitoral em toda eleição" são falas de opinião/contexto geral; o PT de fato recebe fundo eleitoral desde que ele foi criado (2018).
 Vídeo para procurar:
-- Não há pronunciamento específico. Use gravação de tela do Portal da Transparência (painel de viagens) como imagem de apoio.
-Fotos:
-- Lula, foto oficial (Agência Brasil / Planalto) -> lula.jpg
-- Avião da FAB ou aeroporto de Brasília (Agência Brasil) -> aviao-brasilia.jpg
-
-==================================================
-MATÉRIA 4 - Alego: Justiça barra, auxílio sobe 26%
-==================================================
-Links:
-- Portal 6 (21/12/2026): https://portal6.com.br/2026/12/21/bruno-peixoto-anuncia-pagamento-de-bonus-de-r-2-mil-para-os-servidores-da-alego/
-- Folha Z (21/12/2026), a conta dos R$ 2.079: https://folhaz.com.br/politica/bruno-peixoto-pagamento-2079-servidores-alego/
-- O Hoje (09/12/2026), a disputa na Justiça: https://ohoje.com/2026/12/09/assembleia-legislativa-de-goias-tenta-liberar-pagamento-extra-a-servidores/
-- O Hoje (21/12/2026), sessão final e reajuste aprovado: https://ohoje.com/2026/12/21/alego-aprova-loa-bonus-da-educacao-reajuste-para-servidores-e-finaliza-ano-legislativo/
-- Alego, notícia oficial: https://portal.al.go.leg.br/noticias/169534
-- Diário de Goiás (21/12/2026): https://diariodegoias.com.br/bruno-peixoto-presta-contas-de-quatro-anos-na-alego-e-anuncia-pagamento-de-r-2-mil-a-servidores/558341/
-Fatos usados: Resolução 1.910/2025 pagou o auxílio-alimentação em dobro em dezembro de 2025; ação popular de João Victor Ribeiro Noleto; em 1ª instância a Justiça anulou o artigo e proibiu novos pagamentos com base nele; a Alego recorreu ao TJ-GO e pediu para antecipar o julgamento (previsto para 21/1/2027); em 21/12, Bruno Peixoto anunciou reajuste de 25,99% (IPCA de set/2021 a dez/2025) no auxílio-alimentação, de R$ 1.000 para R$ 1.259,90, com retroativo de maio a dezembro de 2026 (até R$ 2.079,20, proporcional ao tempo de serviço); Portal 6 fala em cerca de R$ 3 mil no contracheque de dezembro, com depósito previsto para 23/12; número de servidores e custo total não informados; Bruno diz que o gasto com pessoal está abaixo do limite de alerta.
-Atenção: as reportagens não dizem que o reajuste é para driblar a decisão judicial. O roteiro só mostra a sequência dos fatos e deixa a conclusão como opinião ("o momento e o jeito chamam atenção"). Não acuse ninguém de ilegalidade.
-Vídeo para procurar:
-- TV Alego (YouTube): sessão de 21/12/2026; cortar o pronunciamento de balanço de Bruno Peixoto em que anuncia o pagamento.
-Fotos:
-- Bruno Peixoto, foto oficial (portal.al.go.leg.br) -> bruno-peixoto.jpg
-- Plenário da Alego (portal.al.go.leg.br) -> plenario-alego.jpg
-
-==================================================
-MATÉRIA 5 (BOMBA DO DIA) - "Cair na farra": a festa sem preço
-==================================================
-Links:
-- Times Brasil / Estadão Conteúdo (19/12/2026), patrocínios J&F e Amil: https://timesbrasil.com.br/brasil/politica/festival-da-posse-de-lula-tera-r-15-milhoes-de-jf-e-amil/
-- Revista Oeste (21/12/2026), financiamento e R$ 15 mi do MinC: https://revistaoeste.com/politica/como-sera-financiada-a-festa-de-posse-de-lula/
-- Brasil em Folhas (21/12/2026), divisão com o GDF: https://brasilemfolhas.com.br/2026/12/governo-e-gdf-dividem-custos-de-festa-de-posse-de-lula/
-- Jornal Razão (20/12/2026), lista de artistas e custo não divulgado: https://jornalrazao.com/politica/janjapalooza-posse-lula-tera-mais-70-artistas-mas-governo-nao-divulga
-- ND+ (27/11/2026), fala de Lula e custo de 2023: https://ndmais.com.br/politica/posse-lula-2027-pt-orcamento-preco/
-Fatos usados: posse em 5/1/2027, com o "Festival do Brasil" na Esplanada depois da cerimônia; 77 artistas sem cachê, segundo o governo (Roger Waters, Pabllo Vittar, Ney Matogrosso, Zeca Pagodinho, Daniela Mercury, entre outros); coordenação de Janja; Embratur vende 13 cotas que podem somar até R$ 45 milhões (prazo de propostas: 23/12); J&F pagou R$ 10 mi e Amil R$ 5 mi (Folha, confirmado pelo Estadão); governo federal e GDF dividem a infraestrutura, valor não divulgado; GDF dará metrô e ônibus grátis em 5 e 6/1; em 2/12 o MinC recebeu R$ 15 milhões remanejados de verbas do PAC, incluindo o Canal do Sertão Alagoano, e diz que pretende fazer o festival sem esse dinheiro; fala de Lula em live: vai "cair na farra, porque vai ser a minha última posse"; cerimônia oficial de 2023 custou R$ 627,9 mil.
-Atenção: a fala "cair na farra" é de uma live de novembro (citada pelo ND+), não desta semana. O remanejamento de R$ 15 mi vem da Revista Oeste/Brasil em Folhas, sem documento primário linkado: mantenha o "segundo a Revista Oeste" e a resposta do ministério. Não diga que o festival é "pago com dinheiro do Canal do Sertão". Patrocínio de empresa não é crime; não insinue troca de favores.
-Vídeo para procurar:
-- Canal de Lula ou Planalto (YouTube): live com André Janones em que Janja anuncia os artistas; cortar o anúncio da lista.
-- Live de novembro de 2026 em que Lula diz que vai "cair na farra" (buscar no canal oficial de Lula).
+- Canal Gov / TV PT / Agência Brasil: discurso de Lula em São Bernardo do Campo, 18/12/2026; cortar o trecho "é quase que um assalto".
 Fotos:
 - Lula, foto oficial (Agência Brasil / Planalto) -> lula.jpg
-- Janja Lula da Silva, foto oficial (Agência Brasil) -> janja.jpg
-- Esplanada dos Ministérios (Agência Brasil) -> esplanada.jpg
+- Plenário do Congresso na votação do Orçamento (Agência Senado / Câmara) -> congresso-orcamento.jpg
+
+==================================================
+MATÉRIA 4 - R$ 170 mil em viagens pra militantes
+==================================================
+Links:
+- Gazeta do Povo (22/12/2026), com dados do Poder360: https://www.gazetadopovo.com.br/republica/governo-lula-gastou-r-170-mil-em-viagens-de-grupo-que-invadiu-mercados-por-kit-ceia/
+- ND+ : https://ndmais.com.br/politica/governo-lula-gastou-170-mil-viagens-do-mlb-integrantes/
+- Revista Oeste (21/12/2026): https://revistaoeste.com/no-ponto/militantes-kit-ceia-fundo-eleitoral/
+Fatos usados: quase R$ 170 mil em passagens e diárias de 7 integrantes do MLB entre jan/2023 e dez/2026, em 37 viagens, todas para Brasília (Portal da Transparência, dados até 16/12); 2026: R$ 103.562,95 em 23 viagens, mais que 2023, 2024 e 2025 somados; viagens a pedido da Presidência e dos ministérios das Cidades e da Gestão; integrantes nomeados para o Conselho das Cidades; protestos "Natal Sem Fome" em 40 supermercados de 30 cidades em 19/12; duas militantes presas no Rio por suspeita de extorsão e liberadas em 20/12 após audiência de custódia; MLB diz que as despesas são legais; Presidência defende o diálogo com movimentos sociais.
+Atenção: NÃO dizer que as militantes cometeram extorsão; foram presas por SUSPEITA e soltas. Não citar o nome delas no vídeo.
+Vídeo para procurar:
+- Telejornais (Band, Record, SBT) de 19/12/2026: imagens dos protestos do MLB em supermercados; usar só imagens gerais, sem destacar rosto de pessoa comum.
+Fotos:
+- Fachada do Palácio do Planalto (Agência Brasil) -> planalto.jpg
+- Print do Portal da Transparência (portaldatransparencia.gov.br, busca de viagens) -> transparencia-viagens.png
+
+==================================================
+MATÉRIA 5 (BOMBA DO DIA) - Deputados: mais R$ 32 mil por mês
+==================================================
+Links:
+- Bahia Notícias (16/12/2026): https://www.bahianoticias.com.br/noticia/324770-motta-aumenta-verba-para-gabinetes-de-deputados-e-libera-gastos-com-recarga-de-carros-eletricos-e-assentos-especiais
+- BPMoney (17/12/2026): https://bpmoney.com.br/politica/camara-aumenta-verba-gabinete-cota-airbnb-assento-aviao/
+- Folha de Pernambuco: https://folhape.com.br/politica/camara-aumenta-verba-de-gabinete-e-amplia-uso-da-cota-para-pagar/530404
+- Serra News (21/12/2026): https://www.serranewsrj.com.br/2026/12/camara-aumenta-verba-dos-deputados.html
+- Salário mínimo, CNN Brasil: https://cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027
+Fatos usados: verba de gabinete por deputado: R$ 133.170,54 (até fev/2026) -> R$ 165.806,07 -> R$ 197.894,37 a partir de 1º/2/2027; +R$ 32.088,30 por mês (19,35%); acumulado de 48,6%; decisão de Hugo Motta e da Mesa Diretora; cota parlamentar e auxílio-moradia corrigidos pela inflação; cota passa a pagar hospedagem tipo Airbnb, assento especial em voo, transporte executivo, recarga de carro elétrico/híbrido, e condomínio/IPTU de imóvel alugado para morar em Brasília (para quem não tem apartamento funcional). Conta de R$ 180 milhões: R$ 32.088,30 x 513 deputados x 11 meses = R$ 181 milhões (teto, se todos usarem o limite). Salário mínimo de 2027 confirmado em R$ 1.743 (+R$ 122, cerca de 7,5% sobre R$ 1.621).
+Atenção: a verba é um TETO; nem todo deputado gasta tudo. O roteiro diz "se usarem o limite".
+Vídeo para procurar:
+- TV Câmara (YouTube): fala de Hugo Motta no encerramento dos trabalhos de 2026; ou imagens do plenário vazio no recesso.
+Fotos:
+- Hugo Motta, foto oficial (camara.leg.br / Agência Câmara) -> hugo-motta.jpg
+- Plenário da Câmara dos Deputados (Agência Câmara) -> plenario-camara.jpg
+- Carteira de trabalho / cédulas de real (Agência Brasil) -> salario-minimo.jpg

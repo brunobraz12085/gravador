@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 22/12/2026 (manhã)
-Matéria principal: o festival da posse de Lula, em 5 de janeiro, terá 77 artistas na Esplanada, organizado por Janja. A Embratur vende até R$ 45 milhões em cotas de patrocínio (J&F já pagou R$ 10 milhões e Amil, R$ 5 milhões), governo federal e GDF dividem a estrutura sem divulgar valores, e o Ministério da Cultura recebeu R$ 15 milhões remanejados de obras do PAC. Lula disse que vai "cair na farra".
+YOUTUBE - pauta gerada em 23/12/2026 (manhã)
+Matéria principal: Hugo Motta e a Mesa da Câmara aumentaram a verba de gabinete dos deputados de R$ 165,8 mil para R$ 197,9 mil por mês (+R$ 32 mil), segundo reajuste do ano, alta acumulada de 48,6%; a cota parlamentar passa a pagar Airbnb, assento especial no avião, recarga de carro elétrico e IPTU em Brasília. Enquanto isso, o salário mínimo de 2027 sobe R$ 122 (7,5%), para R$ 1.743.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. "Cair na farra": quem paga a festa da posse de Lula?
-2. Posse de Lula: 77 artistas, R$ 45 milhões e uma conta escondida
-3. Festa da posse: J&F paga R$ 10 milhões. E o dinheiro público?
+1. Deputados ganham +R$ 32 mil por mês. Você ganha +R$ 122
+2. Câmara aumenta verba em 48,6% e libera até Airbnb na cota
+3. Pra eles 48%, pra você 7,5%: o presente de Natal da Câmara
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, um palco de show com luzes coloridas e confetes, sem pessoas reconhecíveis, e uma nota fiscal em branco com um grande ponto de interrogação vermelho. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "QUEM PAGA A FARRA?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Hugo Motta como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, uma pilha alta de cédulas de real ao lado de uma moedinha solitária, com uma seta vermelha enorme apontando para cima sobre a pilha. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "MAIS R$ 32 MIL".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. Use as duas fotos anexadas como rostos recortados com contorno branco: Janja no lado esquerdo e Lula no lado direito, bem separados e sem interagir, claramente como ilustração e não como uma cena real. No centro, entre os dois, uma pilha de cédulas de real com um microfone de palco em cima. Texto grande em branco com contorno preto, escrito exatamente assim: "FESTA SEM PREÇO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo verde escuro e metade direita em fundo vermelho vivo, cores saturadas. No lado direito, use a foto anexada de Hugo Motta como rosto recortado com contorno branco, claramente como ilustração. No lado esquerdo, sem nenhuma pessoa, uma carteira de trabalho azul com uma etiqueta "+7,5%" pequena; no lado direito, abaixo do rosto, uma etiqueta grande "+48,6%". Os elementos ficam bem separados, sem interação, claramente como montagem. Texto grande em branco com contorno preto no topo, escrito exatamente assim: "PRA ELES SOBRA".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e preto). Use a foto anexada de Lula como rosto recortado pequeno no canto esquerdo, com contorno vermelho, claramente como montagem ilustrativa. No lado direito, um cofrinho de porquinho quebrado e vazio sobre um mapa do Brasil, com uma faixa de festa e balões ao fundo. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "R$ 45 MILHÕES".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul, amarelo e preto). Use a foto anexada de Hugo Motta como rosto recortado pequeno no canto esquerdo, com contorno vermelho, claramente como montagem ilustrativa. No lado direito, a cúpula do Congresso Nacional estilizada com ícones flutuando ao redor: um avião com poltrona de luxo, uma casinha com o símbolo de aluguel por temporada genérico (sem marca), um carregador de carro elétrico e um saco de dinheiro. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "FARRA NA CÂMARA".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-O festival da posse de Lula, marcado para 5 de janeiro na Esplanada dos Ministérios, terá 77 artistas e organização da primeira-dama Janja. A Embratur busca até R$ 45 milhões em patrocínios, J&F e Amil já entraram com R$ 15 milhões, e governo federal e GDF vão dividir a estrutura sem divulgar quanto. Quem quer festa, paga a festa e mostra a nota.
+A Câmara dos Deputados aumentou de novo a verba de gabinete: a partir de fevereiro, cada deputado poderá gastar até R$ 197,9 mil por mês com assessores, R$ 32 mil a mais. No ano, a alta chega a 48,6%, e a cota parlamentar passa a pagar Airbnb, assento especial no avião, recarga de carro elétrico e IPTU em Brasília. Enquanto isso, o salário mínimo sobe 7,5%.
 
-Também no vídeo: o bônus de até R$ 12 mil da Educação em Goiânia e a diferença entre gabinete e sala de aula; o imposto de 5% que chega à LCI e à LCA em 1º de janeiro; os R$ 9,3 bilhões gastos pelo governo federal com viagens desde 2023; e o reajuste de 26% no auxílio-alimentação da Alego depois que a Justiça barrou o pagamento em dobro.
+Também no vídeo: o orçamento de Goiás para 2027, com R$ 574 milhões em emendas dos deputados estaduais; a conta de luz que subiu 9,3% em 2026, quase o dobro da inflação, e o projeto no Senado que pode encarecer mais; os R$ 68,7 bilhões em emendas que Lula chamou de "quase um assalto"; e os quase R$ 170 mil em viagens pagas pelo governo a militantes do MLB.
 
-Fontes: Estadão, Folha de S.Paulo, Revista Oeste, Times Brasil, Brasil em Folhas, Jornal Razão, ND+, Jornal Opção, Gazeta do Povo, Seu Dinheiro, A Crítica de Campo Grande, Portal da Transparência, Portal 6, Folha Z, O Hoje e Diário de Goiás.
+Fontes: Bahia Notícias, BPMoney, Folha de Pernambuco, CNN Brasil, Folhapress/Jornal de Brasília, Senado Federal, Seu Dinheiro, IstoÉ, Gazeta do Povo, Poder360, Revista Oeste, Portal GO 020, Diário Goianiense e Goyaz.
 
-#FalaBrunoBraz #PosseDeLula #Lula #Janja #FestivalDoBrasil #GastoPublico #DinheiroPublico #Goiania #SandroMabel #Alego #Goias #Inhumas #LCI #LCA #Impostos
+#FalaBrunoBraz #Camara #HugoMotta #VerbaDeGabinete #Deputados #SalarioMinimo #DinheiroPublico #GastoPublico #Emendas #Lula #ContaDeLuz #Alego #Goias #Inhumas
