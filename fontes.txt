@@ -1,86 +1,86 @@
-FONTES DA PAUTA - gerada em 23/12/2026 (manhã, quarta-feira)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última nota da Câmara de Inhumas é de 05/12). O gancho regional é a Alego.
-As matérias 3 e 5 são de 16 a 19/12 (passam de 48h), mas não tinham entrado em nenhuma pauta e seguem em andamento (sanção do orçamento; aumento vale em fevereiro).
-Antes de gravar, confira: (1) se Lula já sancionou ou vetou parte do Orçamento de 2027; (2) se o decreto do salário mínimo de R$ 1.743 já saiu no Diário Oficial; (3) se o PL 5017/2019 voltou à pauta do Senado (até 15/12 estava "pronto para o Plenário", retirado de pauta); (4) o número oficial do Ato da Mesa da Câmara sobre a verba de gabinete (citado como Ato da Mesa nº 281/2026 por um site, não confirmado no site da Câmara).
+FONTES DA PAUTA - gerada em 24/12/2026 (manhã, quinta-feira, véspera de Natal)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão da Câmara de Inhumas foi a 49ª, em 17/12, e a última nota é de 05/12). O gancho regional é Goiânia.
+As matérias 3 e 4 são de 17 e 18/12 (passam de 48h), mas não tinham entrado em nenhuma pauta e seguem em aberto (aporte de 2027 nos Correios; prazo dos supersalários em março).
+Antes de gravar, confira: (1) se Sandro Mabel já sancionou o Código Tributário; (2) se a Petrobras anunciou reajuste ou se o governo renovou o subsídio do diesel; (3) se Lula anunciou novos ministros depois de 23/12 e se o total de 41 pastas se confirmou (é projeção do Metrópoles, não número oficial); (4) a data exata da live de Lula com Janones (a reportagem não informa; antes, Paulo Pimenta disse que o projeto iria na segunda, 14/12).
 
 ==================================================
-MATÉRIA 1 - Goiás: R$ 574 milhões em emendas
+MATÉRIA 1 - Goiânia: taxa nova e IPTU por satélite
 ==================================================
 Links:
-- Portal GO 020 (22/12/2026): https://portalgo020.com.br/2026/12/deputados-aprovam-orcamento-de-r-543-bilhoes-para-goias-em-2027.html
-- Diário Goianiense: https://www.diariogoianiense.com.br/noticia/assembleia-legislativa-de-goias-aprova-orcamento-de-r-54-3-bilhoes
-- Goyaz (10/11/2026), debate sobre a saúde: https://goyaz.com.br/loa-de-2027-abre-debate-sobre-cortes-na-saude-e-investimentos-em-goias/
-- Jornal Opção, proposta da LOA: https://www.jornalopcao.com.br/politica/loa-2027-estima-orcamento-de-r-5431-bi-em-goias-proposta-preve-r-5739-mi-para-emendas-parlamentares-883566/
-- O Popular: https://opopular.com.br/politica/alego-aprova-orcamento-de-2027-sem-emendas-1.3494254
-Fatos usados: LOA 2027 (PL 19810/2026) aprovada em 2ª votação na noite de 21/12/2026; R$ 54,3 bilhões; 29 votos a favor e 1 contra (Antônio Gomide, PT); R$ 573,9 milhões em emendas impositivas individuais, cerca de R$ 14 milhões para cada um dos 41 deputados; a Comissão de Finanças rejeitou as emendas de execução facultativa, com o governo alegando incerteza econômica; em 04/11, Gomide disse que a proposta cortava R$ 497 milhões em itens da saúde; o secretário da Saúde, Rasível dos Reis, respondeu que o orçamento costuma ser suplementado. Vai à sanção de Daniel Vilela.
-Atenção: o "corte de quase R$ 500 milhões na saúde" é afirmação de um deputado de oposição, rebatida pelo governo. No roteiro está atribuído a ele.
+- O Hoje (23/12/2026), Código Tributário aprovado em definitivo: https://ohoje.com/2026/12/23/camara-de-goiania-aprova-em-definitivo-novo-codigo-tributario/
+- Diário de Goiás (15/12/2026), 1ª votação e críticas: https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/
+- Jornal Opção (23/12/2026), LOA 2027 de Goiânia: https://www.jornalopcao.com.br/camara-municipal/camara-de-goiania-aprova-loa-2027-com-orcamento-de-r-117-bilhoes-907408/
+Fatos usados: PLC 40/2026 aprovado em 2ª e última votação em 23/12/2026, segue para sanção, vale a partir de 01/01/2027; IPTU Social: teto do valor venal sobe para R$ 185 mil, isenção total exige CadÚnico, sem CadÚnico desconto de 50%; novas taxas: Projetos Urbanísticos (R$ 5,4 mil a R$ 61 mil) e publicação no Diário Oficial; uso de georreferenciamento, satélite e IA para identificar ampliações; multa limitada a 75% (exceto fraude); correção pelo IPCA no lugar da Selic. LOA 2027: R$ 11,739 bilhões; cerca de R$ 198,7 milhões em emendas impositivas, cerca de R$ 5,4 milhões por vereador.
 Vídeo para procurar:
-- TV Alego (YouTube): sessão de 21/12/2026; cortar o anúncio do placar 29 a 1 da LOA.
+- Canal da Câmara Municipal de Goiânia no YouTube: sessão de 23/12/2026; cortar o anúncio da aprovação do Código Tributário (PLC 40/2026).
+- Prefeitura de Goiânia / Sefaz: alguma fala do prefeito ou do secretário de Finanças sobre o novo código.
 Fotos:
-- Fachada / plenário da Assembleia Legislativa de Goiás (portal.al.go.leg.br) -> alego-plenario.jpg
-- Daniel Vilela, foto oficial (goias.gov.br) -> daniel-vilela.jpg
+- Sandro Mabel, foto oficial (goiania.go.gov.br) -> sandro-mabel.jpg
+- Plenário da Câmara Municipal de Goiânia (goiania.go.leg.br) -> camara-goiania-plenario.jpg
 
 ==================================================
-MATÉRIA 2 - Conta de luz subiu 9,3% em 2026
+MATÉRIA 2 - Diesel R$ 2,28 abaixo: a conta vem
 ==================================================
 Links:
-- Jornal de Brasília / Folhapress (18/12/2026): https://jornaldebrasilia.com.br/noticias/economia/conta-de-luz-sobe-quase-o-dobro-da-inflacao-em-2026-apesar-de-alivios-temporarios/
-- Senado, tramitação do PL 5017/2019: https://www25.senado.leg.br/web/atividade/materias/-/materia/138714
-- Na Hora Online, custo estimado do projeto: https://www.nahoraonline.com/destaques-na-hora/2026/12/senado-vota-projeto-que-pode-encarecer-a-conta-de-luz-em-rondonia/
-- Eixos, mudanças no relatório: https://eixos.com.br/politica/congresso/relator-tira-termicas-a-gas-do-pl-5017-mas-garante-8-5-gw-de-outras-fontes/
-Fatos usados: alta média de 9,3% nas tarifas em 2026 (todas as classes), contra IPCA projetado de 5,2%; residencial: de R$ 788 para R$ 849 por MWh (+7,7%); subsídios do setor elétrico de R$ 57,1 bilhões em 12 meses até novembro; Aneel aprovou orçamento da CDE de R$ 56,4 bilhões para 2027, cerca de R$ 3,8 bilhões acima de 2026. PL 5017/2019, relator Marcos Rogério (PL-RO), nasceu tratando de desconto para irrigação; a Abrace estima R$ 10,7 bilhões por ano só no trecho das PCHs; governo não apresentou cálculo oficial; retirado da pauta em 15/12/2026, segue "pronto para deliberação do Plenário".
-Atenção: os R$ 10,7 bilhões são estimativa da Abrace (associação de grandes consumidores), não número oficial. O roteiro diz isso.
+- TV Sim Brasil, com Poder360 e Folha (22/12/2026): https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/22/petrobras-ganha-6-meses-alinhar-preco-mercado-externo
+- InvestNews (23/12/2026): https://investnews.com.br/negocios/petrobras-amplia-prazo-para-avaliar-precos-gasolina-pode-subir-em-2027/
+- Brasil em Folhas (17/12/2026), déficit de R$ 55 bi segundo Durigan: https://brasilemfolhas.com.br/2026/12/governo-federal-projeta-deficit-de-r-55-bilhoes-em-2026/
+- Sindepac / eixos (08/12/2026), mapa dos subsídios: https://www.sindepac.com.br/subsidios-combustiveis-2027-contas-abertas-sem-calendario/
+Fatos usados: em 22/12 a diretoria da Petrobras estendeu até 30/06/2027 o prazo para alinhar preços ao mercado internacional, chamando a medida de "excepcional e temporária"; diesel R$ 2,28/litro abaixo da paridade de importação (StoneX para a Abicom); subsídio de R$ 2,12/litro no diesel; tributos federais da gasolina zerados; Durigan projeta déficit de 0,4% do PIB (cerca de R$ 55 bi) em 2026, causado principalmente pelos subsídios (cerca de R$ 60 bi), e defende não prorrogá-los; Petrobras não anunciou aumento.
+Atenção: o roteiro diz que o preço "pode" subir. Não afirme que vai subir nem um valor de aumento.
 Vídeo para procurar:
-- TV Senado (YouTube): sessão de 15/12/2026, momento em que o PL 5017/2019 é retirado de pauta.
+- Entrevista coletiva de Dario Durigan sobre o resultado fiscal de 2026 (canal do Ministério da Fazenda / gov.br no YouTube); cortar a fala sobre o déficit e o fim dos subsídios.
 Fotos:
-- Marcos Rogério, foto oficial (senado.leg.br) -> marcos-rogerio.jpg
-- Medidor de energia / torre de transmissão (Agência Brasil) -> conta-de-luz.jpg
+- Dario Durigan, foto oficial (Agência Brasil / gov.br/fazenda) -> dario-durigan.jpg
+- Fachada da sede da Petrobras (Agência Brasil) -> petrobras-sede.jpg
+- Bomba de combustível em posto (Agência Brasil) -> posto-combustivel.jpg
 
 ==================================================
-MATÉRIA 3 - R$ 68,7 bi: "quase um assalto"
+MATÉRIA 3 - Correios: R$ 380 milhões só pra bancos
 ==================================================
 Links:
-- Seu Dinheiro (19/12/2026): https://seudinheiro.com/2026/politica/quase-um-assalto-lula-critica-orcamento-de-r-68-bilhoes-para-emendas-e-promete-comprar-briga-com-o-congresso-miql
-- IstoÉ: https://istoe.com.br/lula-critica-emendas-parlamentares-orcamento-2027
-- CNN Brasil, análise: https://cnnbrasil.com.br/politica/analise-emendas-podem-criar-tensao-lula-congresso
-- Terra Brasil Notícias (cortes de 30%, 20% e 10%): https://terrabrasilnoticias.com/2026/12/governo-lula-recua-no-corte-de-emendas-e-congresso-aprova-r-574-bilhoes-para-2027/
-Fatos usados: Orçamento de 2027 aprovado pelo Congresso em 17/12/2026; R$ 57,4 bilhões em emendas mais R$ 11,3 bilhões de despesas do Executivo com indicação de parlamentares = R$ 68,7 bilhões; corte proposto caiu de 30% para 20% e depois 10%; Lula, em 18/12, no Sindicato dos Metalúrgicos de São Bernardo: "É quase que um assalto. E a gente não pode aceitar isso."; disse que agora é contra o fundo partidário e o fundo eleitoral; texto vai à sanção.
-Atenção: "o governo liberou emenda pra aprovar o que quis" e "o PT recebeu fundo eleitoral em toda eleição" são falas de opinião/contexto geral; o PT de fato recebe fundo eleitoral desde que ele foi criado (2018).
+- Times Brasil (18/12/2026): https://timesbrasil.com.br/empresas-e-negocios/correios-comissoes-bancos-emprestimos-garantia-uniao/
+- CNN Brasil (16/11/2026), prejuízo e economistas: https://www.cnnbrasil.com.br/economia/money/negocios/prejuizo-dos-correios-eleva-risco-fiscal-e-onera-governo-dizem-economistas/
+Fatos usados: prejuízo anual desde 2022; R$ 8,5 bi em 2025; R$ 7,48 bi de janeiro a setembro de 2026; empréstimos de R$ 12 bi (dez/2025) e R$ 7 bi (out/2026), total R$ 19 bi, com garantia da União; comissão de 2% por empréstimo, R$ 380 milhões no total (documentos da Fazenda obtidos por O Globo); o 2º empréstimo depende de aporte de R$ 6 bi do governo em 2027; o economista Murilo Viana disse à CNN que os Correios "não sinalizam uma capacidade de pagamento razoável".
 Vídeo para procurar:
-- Canal Gov / TV PT / Agência Brasil: discurso de Lula em São Bernardo do Campo, 18/12/2026; cortar o trecho "é quase que um assalto".
+- Divulgação do balanço do 3º trimestre dos Correios (nov/2026) ou audiência do presidente dos Correios no Congresso; cortar o trecho sobre prejuízo e empréstimos.
+Fotos:
+- Fachada da sede dos Correios em Brasília (Agência Brasil) -> correios-sede.jpg
+- Agência dos Correios (Agência Brasil) -> correios-agencia.jpg
+
+==================================================
+MATÉRIA 4 - "Segunda-feira eu vou mandar": não mandou
+==================================================
+Links:
+- Terra / Estadão Conteúdo (17/12/2026), Durigan confirma recuo: https://www.terra.com.br/noticias/brasil/politica/governo-decidiu-nao-enviar-projeto-dos-supersalarios-apos-resistencia-do-congresso-diz-durigan,f483476ed4aeaa6b29c33e3c01fbaefb3kj42pq2.html
+- Times Brasil: https://timesbrasil.com.br/brasil/governo-recua-e-nao-enviara-projeto-dos-supersalarios-ao-congresso-agora-diz-durigan/
+- TV Sim Brasil (14/12/2026), a promessa: https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/14/lula-envia-congresso-projeto-contra-supersalarios
+- SBT News (15/12/2026), prazo de 60 dias: https://sbtnews.sbt.com.br/noticia/politica/com-calendario-apertado-projeto-dos-supersalarios-deve-ficar-para-2027
+- Sindifisco-MS / InfoMoney, Carta do FGV Ibre: https://www.sindifisco-ms.org.br/supersalarios-em-2025-r-243-bi-foram-pagos-acima-do-teto-a-673-mil-servidores/
+- Metrópoles, o que ficou para 2027: https://metropoles.com/brasil/maioridade-fim-da-reeleicao-e-mais-o-que-congresso-deixou-para-2027
+Fatos usados: citação de Lula na live com André Janones ("Segunda-feira eu vou mandar um projeto de lei ao Congresso para acabar com os altos salários desse País"), segundo o Estadão; em 17/12 Durigan confirmou que o governo decidiu não enviar o projeto após resistência no Congresso; teto de R$ 46.366,19; FGV Ibre: R$ 24,3 bi pagos acima do teto em 2025 a 67,3 mil servidores, sobretudo magistratura e MP; a lei do ajuste fiscal (sancionada em 24/11) deu 60 dias, sem contar o recesso, o que leva o prazo a março.
+Vídeo para procurar:
+- A live de Lula com André Janones (canais de Janones ou de Lula); cortar a frase "Segunda-feira eu vou mandar um projeto de lei...".
+- Fala de Durigan em 17/12 sobre o recuo.
 Fotos:
 - Lula, foto oficial (Agência Brasil / Planalto) -> lula.jpg
-- Plenário do Congresso na votação do Orçamento (Agência Senado / Câmara) -> congresso-orcamento.jpg
+- Dario Durigan (já listada na matéria 2) -> dario-durigan.jpg
+- Fachada do STF (Agência Brasil), para ilustrar o teto -> stf-fachada.jpg
 
 ==================================================
-MATÉRIA 4 - R$ 170 mil em viagens pra militantes
+MATÉRIA 5 - BOMBA DO DIA - Lula 4: até 41 ministérios, recorde
 ==================================================
 Links:
-- Gazeta do Povo (22/12/2026), com dados do Poder360: https://www.gazetadopovo.com.br/republica/governo-lula-gastou-r-170-mil-em-viagens-de-grupo-que-invadiu-mercados-por-kit-ceia/
-- ND+ : https://ndmais.com.br/politica/governo-lula-gastou-170-mil-viagens-do-mlb-integrantes/
-- Revista Oeste (21/12/2026): https://revistaoeste.com/no-ponto/militantes-kit-ceia-fundo-eleitoral/
-Fatos usados: quase R$ 170 mil em passagens e diárias de 7 integrantes do MLB entre jan/2023 e dez/2026, em 37 viagens, todas para Brasília (Portal da Transparência, dados até 16/12); 2026: R$ 103.562,95 em 23 viagens, mais que 2023, 2024 e 2025 somados; viagens a pedido da Presidência e dos ministérios das Cidades e da Gestão; integrantes nomeados para o Conselho das Cidades; protestos "Natal Sem Fome" em 40 supermercados de 30 cidades em 19/12; duas militantes presas no Rio por suspeita de extorsão e liberadas em 20/12 após audiência de custódia; MLB diz que as despesas são legais; Presidência defende o diálogo com movimentos sociais.
-Atenção: NÃO dizer que as militantes cometeram extorsão; foram presas por SUSPEITA e soltas. Não citar o nome delas no vídeo.
+- Metrópoles (24/12/2026): https://www.metropoles.com/brasil/lula-4-pode-chegar-a-41-ministerios-e-bater-recorde-do-governo-dilma
+- Vermelho (23/12/2026), nomes e novas pastas: https://vermelho.org.br/2026/12/23/lula-anuncia-nove-ministros-cria-nova-secretaria-e-a-pasta-da-pessoa-idosa/
+- Jovem Pan (23/12/2026), lista dos 18 ministros: https://jovempan.com.br/politica/com-benedita-e-miriam-belchior-lula-anuncia-novos-ministros-confira/
+- Agência Brasil / Radioagência: https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-anuncia-dez-novos-ministros-e-chega-18-nomes-para-novo-mandato
+Fatos usados: em 23/12 Lula anunciou nove ministros e chegou a 18 nomes; criou a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania (status de ministério, Miriam Belchior) e o Ministério dos Direitos e Proteção à Pessoa Idosa (Benedita da Silva); segundo o Metrópoles, hoje são 39 pastas e podem chegar a 41 em janeiro, o maior número desde a redemocratização (Lula 3 e Dilma 2 tiveram 39). A reportagem não informa custo das novas pastas.
+Atenção: "41 ministérios" é projeção do Metrópoles; no roteiro está como "pode chegar".
 Vídeo para procurar:
-- Telejornais (Band, Record, SBT) de 19/12/2026: imagens dos protestos do MLB em supermercados; usar só imagens gerais, sem destacar rosto de pessoa comum.
+- Anúncio dos ministros em 23/12 (canal do Planalto / CanalGov no YouTube); cortar o momento em que são anunciadas a Pessoa Idosa e a Secretaria de Projetos Estratégicos.
 Fotos:
-- Fachada do Palácio do Planalto (Agência Brasil) -> planalto.jpg
-- Print do Portal da Transparência (portaldatransparencia.gov.br, busca de viagens) -> transparencia-viagens.png
-
-==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Deputados: mais R$ 32 mil por mês
-==================================================
-Links:
-- Bahia Notícias (16/12/2026): https://www.bahianoticias.com.br/noticia/324770-motta-aumenta-verba-para-gabinetes-de-deputados-e-libera-gastos-com-recarga-de-carros-eletricos-e-assentos-especiais
-- BPMoney (17/12/2026): https://bpmoney.com.br/politica/camara-aumenta-verba-gabinete-cota-airbnb-assento-aviao/
-- Folha de Pernambuco: https://folhape.com.br/politica/camara-aumenta-verba-de-gabinete-e-amplia-uso-da-cota-para-pagar/530404
-- Serra News (21/12/2026): https://www.serranewsrj.com.br/2026/12/camara-aumenta-verba-dos-deputados.html
-- Salário mínimo, CNN Brasil: https://cnnbrasil.com.br/noticias/ministerio-do-orcamento-confirma-salario-minimo-de-r-1-743-em-2027
-Fatos usados: verba de gabinete por deputado: R$ 133.170,54 (até fev/2026) -> R$ 165.806,07 -> R$ 197.894,37 a partir de 1º/2/2027; +R$ 32.088,30 por mês (19,35%); acumulado de 48,6%; decisão de Hugo Motta e da Mesa Diretora; cota parlamentar e auxílio-moradia corrigidos pela inflação; cota passa a pagar hospedagem tipo Airbnb, assento especial em voo, transporte executivo, recarga de carro elétrico/híbrido, e condomínio/IPTU de imóvel alugado para morar em Brasília (para quem não tem apartamento funcional). Conta de R$ 180 milhões: R$ 32.088,30 x 513 deputados x 11 meses = R$ 181 milhões (teto, se todos usarem o limite). Salário mínimo de 2027 confirmado em R$ 1.743 (+R$ 122, cerca de 7,5% sobre R$ 1.621).
-Atenção: a verba é um TETO; nem todo deputado gasta tudo. O roteiro diz "se usarem o limite".
-Vídeo para procurar:
-- TV Câmara (YouTube): fala de Hugo Motta no encerramento dos trabalhos de 2026; ou imagens do plenário vazio no recesso.
-Fotos:
-- Hugo Motta, foto oficial (camara.leg.br / Agência Câmara) -> hugo-motta.jpg
-- Plenário da Câmara dos Deputados (Agência Câmara) -> plenario-camara.jpg
-- Carteira de trabalho / cédulas de real (Agência Brasil) -> salario-minimo.jpg
+- Lula (já listada) -> lula.jpg
+- Benedita da Silva, foto oficial (Câmara dos Deputados) -> benedita-da-silva.jpg
+- Miriam Belchior, foto oficial (Agência Brasil / gov.br) -> miriam-belchior.jpg
+- Esplanada dos Ministérios vista de cima (Agência Brasil) -> esplanada-ministerios.jpg

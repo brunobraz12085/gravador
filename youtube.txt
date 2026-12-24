@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 23/12/2026 (manhã)
-Matéria principal: Hugo Motta e a Mesa da Câmara aumentaram a verba de gabinete dos deputados de R$ 165,8 mil para R$ 197,9 mil por mês (+R$ 32 mil), segundo reajuste do ano, alta acumulada de 48,6%; a cota parlamentar passa a pagar Airbnb, assento especial no avião, recarga de carro elétrico e IPTU em Brasília. Enquanto isso, o salário mínimo de 2027 sobe R$ 122 (7,5%), para R$ 1.743.
+YOUTUBE - pauta gerada em 24/12/2026 (manhã)
+Matéria principal: Lula anunciou em 23/12 novas pastas para o 4º mandato (Secretaria de Projetos Estratégicos e Soberania, com status de ministério, e Ministério da Pessoa Idosa). Segundo o Metrópoles, a Esplanada pode chegar a 41 ministérios, recorde desde a redemocratização, enquanto o governo fecha 2026 no vermelho.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Gabinete de deputado: +R$ 32 mil por mês. Seu mínimo: +R$ 122
-2. Câmara aumenta verba em 48,6% e libera até Airbnb na cota
-3. Pra eles 48%, pra você 7,5%: o presente de Natal da Câmara
+1. Lula 4 pode ter 41 ministérios: recorde que nem a Dilma bateu
+2. Governo no vermelho e Lula cria mais ministério. Quem paga?
+3. 41 ministérios? O possível recorde de Lula e quem paga a conta
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Hugo Motta como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, uma pilha alta de cédulas de real ao lado de uma moedinha solitária, com uma seta vermelha enorme apontando para cima sobre a pilha. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "MAIS R$ 32 MIL".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, uma fileira de prédios iguais de ministérios estilizados, com o número "41" gigante em amarelo sobre eles e uma seta vermelha apontando para cima. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "RECORDE DE MINISTÉRIOS".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo verde escuro e metade direita em fundo vermelho vivo, cores saturadas. No lado direito, use a foto anexada de Hugo Motta como rosto recortado com contorno branco, claramente como ilustração. No lado esquerdo, sem nenhuma pessoa, uma carteira de trabalho azul com uma etiqueta "+7,5%" pequena; no lado direito, abaixo do rosto, uma etiqueta grande "+48,6%". Os elementos ficam bem separados, sem interação, claramente como montagem. Texto grande em branco com contorno preto no topo, escrito exatamente assim: "PRA ELES SOBRA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo vermelho vivo e metade direita em fundo azul escuro, cores saturadas. No lado esquerdo, use a foto anexada de Lula como rosto recortado com contorno branco, claramente como ilustração. No lado direito, sem nenhuma pessoa, uma carteira de couro vazia aberta e um gráfico vermelho caindo. Os elementos ficam bem separados, sem interação, claramente como montagem. Texto grande em branco com contorno preto no topo, escrito exatamente assim: "QUEM PAGA?".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul, amarelo e preto). Use a foto anexada de Hugo Motta como rosto recortado pequeno no canto esquerdo, com contorno vermelho, claramente como montagem ilustrativa. No lado direito, a cúpula do Congresso Nacional estilizada com ícones flutuando ao redor: um avião com poltrona de luxo, uma casinha com o símbolo de aluguel por temporada genérico (sem marca), um carregador de carro elétrico e um saco de dinheiro. Texto grande em letras brancas grossas com contorno preto, escrito exatamente assim: "FARRA NA CÂMARA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, preto e vermelho). Use as fotos anexadas como rostos recortados separados, claramente como montagem ilustrativa: Lula grande no canto direito, Benedita da Silva pequena no canto inferior esquerdo e Miriam Belchior pequena no canto superior esquerdo, cada uma dentro de um círculo com contorno branco, sem interação entre eles. No centro, a Esplanada dos Ministérios estilizada com uma placa "+2". Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "MAIS MINISTÉRIO".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-A Câmara dos Deputados aumentou de novo a verba de gabinete: a partir de fevereiro, cada deputado poderá gastar até R$ 197,9 mil por mês com assessores, R$ 32 mil a mais. No ano, a alta chega a 48,6%, e a cota parlamentar passa a pagar Airbnb, assento especial no avião, recarga de carro elétrico e IPTU em Brasília. Enquanto isso, o salário mínimo sobe 7,5%.
+O governo vai fechar 2026 no vermelho, e a resposta de Brasília foi crescer. Lula anunciou novas pastas para o novo mandato, como a Secretaria de Projetos Estratégicos e Soberania e o Ministério da Pessoa Idosa. Segundo o Metrópoles, a Esplanada pode chegar a 41 ministérios, o maior número desde a redemocratização.
 
-Também no vídeo: o orçamento de Goiás para 2027, com R$ 574 milhões em emendas dos deputados estaduais; a conta de luz que subiu 9,3% em 2026, quase o dobro da inflação, e o projeto no Senado que pode encarecer mais; os R$ 68,7 bilhões em emendas que Lula chamou de "quase um assalto"; e os quase R$ 170 mil em viagens pagas pelo governo a militantes do MLB.
+Também no vídeo: o novo Código Tributário de Goiânia, com taxa nova e fiscalização do IPTU por satélite; o diesel R$ 2,28 abaixo do preço de importação e o fim dos subsídios defendido pela Fazenda; os R$ 380 milhões em comissões pagas a bancos nos empréstimos dos Correios; e o projeto dos supersalários que Lula prometeu mandar "na segunda-feira" e o governo desistiu de enviar.
 
-Fontes: Bahia Notícias, BPMoney, Folha de Pernambuco, CNN Brasil, Folhapress/Jornal de Brasília, Senado Federal, Seu Dinheiro, IstoÉ, Gazeta do Povo, Poder360, Revista Oeste, Portal GO 020, Diário Goianiense e Goyaz.
+Fontes: Metrópoles, Jovem Pan, Agência Brasil, Vermelho, O Hoje, Jornal Opção, Diário de Goiás, Poder360, Folha de S.Paulo, InvestNews, Times Brasil, O Globo, CNN Brasil, Estadão, SBT News e FGV Ibre.
 
-#FalaBrunoBraz #Camara #HugoMotta #VerbaDeGabinete #Deputados #SalarioMinimo #DinheiroPublico #GastoPublico #Emendas #Lula #ContaDeLuz #Alego #Goias #Inhumas
+#FalaBrunoBraz #Lula #Ministerios #GastoPublico #DinheiroPublico #Supersalarios #Correios #Petrobras #Diesel #Gasolina #Goiania #IPTU #SandroMabel #Goias #Inhumas
