@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 24/12/2026 (manhã)
-Matéria principal: Lula anunciou em 23/12 novas pastas para o 4º mandato (Secretaria de Projetos Estratégicos e Soberania, com status de ministério, e Ministério da Pessoa Idosa). Segundo o Metrópoles, a Esplanada pode chegar a 41 ministérios, recorde desde a redemocratização, enquanto o governo fecha 2026 no vermelho.
+YOUTUBE - pauta gerada em 25/12/2026 (manhã)
+Matéria principal: no pronunciamento de Natal (24/12), Lula prometeu tarifa zero nos fins de semana em todo o transporte público do país em 2027. Um estudo do Ipea com o Ministério das Cidades estima de R$ 13,5 bi a R$ 15,4 bi por ano, e o pronunciamento não disse de onde vem o dinheiro.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Lula 4 pode ter 41 ministérios: recorde que nem a Dilma bateu
-2. Governo no vermelho e Lula cria mais ministério. Quem paga?
-3. 41 ministérios? O possível recorde de Lula e quem paga a conta
+1. Lula promete ônibus de graça no Natal. Só esqueceu de dizer quem paga
+2. Tarifa zero de R$ 15 bilhões por ano: de onde vem esse dinheiro?
+3. A promessa de Natal de Lula que pode sair do seu bolso
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, uma fileira de prédios iguais de ministérios estilizados, com o número "41" gigante em amarelo sobre eles e uma seta vermelha apontando para cima. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "RECORDE DE MINISTÉRIOS".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, sem nenhuma pessoa, uma catraca de ônibus com um laço vermelho de presente de Natal e uma etiqueta de preço pendurada escrita "R$ 15 BI". Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "QUEM PAGA?".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo vermelho vivo e metade direita em fundo azul escuro, cores saturadas. No lado esquerdo, use a foto anexada de Lula como rosto recortado com contorno branco, claramente como ilustração. No lado direito, sem nenhuma pessoa, uma carteira de couro vazia aberta e um gráfico vermelho caindo. Os elementos ficam bem separados, sem interação, claramente como montagem. Texto grande em branco com contorno preto no topo, escrito exatamente assim: "QUEM PAGA?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo vermelho vivo e metade direita em fundo verde escuro, cores saturadas. No lado esquerdo, use a foto anexada de Lula como rosto recortado com contorno branco, claramente como ilustração. No lado direito, sem nenhuma pessoa, um ônibus urbano estilizado e um cheque gigante com um carimbo vermelho "SEM FUNDO". Os elementos ficam bem separados, sem interação, claramente como montagem. Texto grande em branco com contorno preto no topo, escrito exatamente assim: "CHEQUE SEM FUNDO".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, preto e vermelho). Use as fotos anexadas como rostos recortados separados, claramente como montagem ilustrativa: Lula grande no canto direito, Benedita da Silva pequena no canto inferior esquerdo e Miriam Belchior pequena no canto superior esquerdo, cada uma dentro de um círculo com contorno branco, sem interação entre eles. No centro, a Esplanada dos Ministérios estilizada com uma placa "+2". Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "MAIS MINISTÉRIO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, preto e vermelho). Use a foto anexada de Lula como rosto recortado no canto direito, com contorno branco grosso, claramente como montagem ilustrativa. No lado esquerdo, sem nenhuma pessoa, um embrulho de presente de Natal aberto com notas de real saindo de dentro e uma seta vermelha apontando para uma carteira vazia. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "PRESENTE CARO".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-O governo vai fechar 2026 no vermelho, e a resposta de Brasília foi crescer. Lula anunciou novas pastas para o novo mandato, como a Secretaria de Projetos Estratégicos e Soberania e o Ministério da Pessoa Idosa. Segundo o Metrópoles, a Esplanada pode chegar a 41 ministérios, o maior número desde a redemocratização.
+Na noite de Natal, Lula foi à TV em rede nacional e prometeu tarifa zero nos fins de semana em todo o transporte público do país em 2027. Um estudo do Ipea com o Ministério das Cidades estima o custo entre R$ 13,5 bilhões e R$ 15,4 bilhões por ano, e o pronunciamento não disse de onde vem o dinheiro.
 
-Também no vídeo: o novo Código Tributário de Goiânia, com taxa nova e fiscalização do IPTU por satélite; o diesel R$ 2,28 abaixo do preço de importação e o fim dos subsídios defendido pela Fazenda; os R$ 380 milhões em comissões pagas a bancos nos empréstimos dos Correios; e o projeto dos supersalários que Lula prometeu mandar "na segunda-feira" e o governo desistiu de enviar.
+Também no vídeo: o novo salário mínimo de R$ 1.743, que dá uns R$ 4 a mais por dia; as mais de 330 penas do 8 de janeiro recalculadas por Moraes com a Lei da Dosimetria; o reajuste do auxílio-alimentação dos servidores da Assembleia de Goiás, com até R$ 3.079 pagos antes do Natal; e os R$ 68,7 bilhões em emendas no Orçamento de 2027, que o próprio Lula chamou de "quase um assalto".
 
-Fontes: Metrópoles, Jovem Pan, Agência Brasil, Vermelho, O Hoje, Jornal Opção, Diário de Goiás, Poder360, Folha de S.Paulo, InvestNews, Times Brasil, O Globo, CNN Brasil, Estadão, SBT News e FGV Ibre.
+Fontes: Agência Gov, Agência Brasil, Ipea, Metrópoles, IstoÉ, Folha de S.Paulo, Correio Braziliense, Painel Político, Jornal O Goiás, Jornal Opção, O Hoje, Diário do Grande ABC e Revista Oeste.
 
-#FalaBrunoBraz #Lula #Ministerios #GastoPublico #DinheiroPublico #Supersalarios #Correios #Petrobras #Diesel #Gasolina #Goiania #IPTU #SandroMabel #Goias #Inhumas
+#FalaBrunoBraz #Lula #TarifaZero #GastoPublico #DinheiroPublico #SalarioMinimo #Moraes #8deJaneiro #LeiDaDosimetria #Alego #Goias #Emendas #Orcamento2027 #Inhumas #PoliticaBrasileira

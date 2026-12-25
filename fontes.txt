@@ -1,86 +1,84 @@
-FONTES DA PAUTA - gerada em 24/12/2026 (manhã, quinta-feira, véspera de Natal)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão da Câmara de Inhumas foi a 49ª, em 17/12, e a última nota é de 05/12). O gancho regional é Goiânia.
-As matérias 3 e 4 são de 17 e 18/12 (passam de 48h), mas não tinham entrado em nenhuma pauta e seguem em aberto (aporte de 2027 nos Correios; prazo dos supersalários em março).
-Antes de gravar, confira: (1) se Sandro Mabel já sancionou o Código Tributário; (2) se a Petrobras anunciou reajuste ou se o governo renovou o subsídio do diesel; (3) se Lula anunciou novos ministros depois de 23/12 e se o total de 41 pastas se confirmou (é projeção do Metrópoles, não número oficial); (4) a data exata da live de Lula com Janones (a reportagem não informa; antes, Paulo Pimenta disse que o projeto iria na segunda, 14/12).
+FONTES DA PAUTA - gerada em 25/12/2026 (manhã, sexta-feira, Natal)
+Obs.: de novo não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão ordinária da Câmara foi a 49ª, em 17/12). O gancho regional é a Assembleia Legislativa de Goiás (Alego).
+A matéria 4 (emendas) é de 17 e 18/12, mas ainda não tinha entrado em pauta e segue em aberto: Lula tem até 13/01 para sancionar ou vetar o Orçamento.
+Antes de gravar, confira: (1) se Lula já sancionou ou vetou emendas no Orçamento de 2027; (2) se o governo explicou de onde vem o dinheiro da tarifa zero; (3) o número atualizado de penas recalculadas do 8/1 (muda todo dia) e se o pedido de Bolsonaro foi decidido; (4) se a Alego divulgou quantos servidores receberam o retroativo.
 
 ==================================================
-MATÉRIA 1 - Goiânia: taxa nova e IPTU por satélite
+MATÉRIA 1 - Salário mínimo R$ 1.743: R$ 4 por dia
 ==================================================
 Links:
-- O Hoje (23/12/2026), Código Tributário aprovado em definitivo: https://ohoje.com/2026/12/23/camara-de-goiania-aprova-em-definitivo-novo-codigo-tributario/
-- Diário de Goiás (15/12/2026), 1ª votação e críticas: https://diariodegoias.com.br/camara-aprova-emprestimo-de-r-590-milhoes-para-mabel-e-mudancas-nas-regras-do-iptu-em-goiania/557663/
-- Jornal Opção (23/12/2026), LOA 2027 de Goiânia: https://www.jornalopcao.com.br/camara-municipal/camara-de-goiania-aprova-loa-2027-com-orcamento-de-r-117-bilhoes-907408/
-Fatos usados: PLC 40/2026 aprovado em 2ª e última votação em 23/12/2026, segue para sanção, vale a partir de 01/01/2027; IPTU Social: teto do valor venal sobe para R$ 185 mil, isenção total exige CadÚnico, sem CadÚnico desconto de 50%; novas taxas: Projetos Urbanísticos (R$ 5,4 mil a R$ 61 mil) e publicação no Diário Oficial; uso de georreferenciamento, satélite e IA para identificar ampliações; multa limitada a 75% (exceto fraude); correção pelo IPCA no lugar da Selic. LOA 2027: R$ 11,739 bilhões; cerca de R$ 198,7 milhões em emendas impositivas, cerca de R$ 5,4 milhões por vereador.
+- Agência Brasil via Sampi (24/12/2026), decreto publicado: https://sampi.net.br/nacional/noticias/3027479/brasil-e-mundo/2026/12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado
+- Fato Paulista: https://fatopaulista.com.br/decreto-salario-minimo-1743/
+- Agência Gov (24/12/2026), pronunciamento de Natal (frase do custo de vida): https://agenciagov.ebc.com.br/noticias/202612/pronunciamento-presidente-lula-natal-2026
+Fatos usados: decreto publicado em edição extra do Diário Oficial na quarta (23/12); salário mínimo de R$ 1.621 para R$ 1.743 a partir de 01/01/2027; aumento de R$ 122 (7,5%); R$ 122 / 30 dias = cerca de R$ 4,07 por dia; frase de Lula: "Sei que o custo de vida ainda está alto".
 Vídeo para procurar:
-- Canal da Câmara Municipal de Goiânia no YouTube: sessão de 23/12/2026; cortar o anúncio da aprovação do Código Tributário (PLC 40/2026).
-- Prefeitura de Goiânia / Sefaz: alguma fala do prefeito ou do secretário de Finanças sobre o novo código.
+- Pronunciamento de Natal de Lula (24/12/2026), canal gov.br / Canal Gov no YouTube; cortar a frase "Sei que o custo de vida ainda está alto".
 Fotos:
-- Sandro Mabel, foto oficial (goiania.go.gov.br) -> sandro-mabel.jpg
-- Plenário da Câmara Municipal de Goiânia (goiania.go.leg.br) -> camara-goiania-plenario.jpg
+- Carteira de trabalho e notas de real (Agência Brasil, banco de imagens) -> salario-minimo.jpg
+- Lula, foto oficial (Agência Brasil / Ricardo Stuckert, Planalto) -> lula.jpg
 
 ==================================================
-MATÉRIA 2 - Diesel R$ 2,28 abaixo: a conta vem
+MATÉRIA 2 - 8 de janeiro: mais de 330 penas reduzidas
 ==================================================
 Links:
-- TV Sim Brasil, com Poder360 e Folha (22/12/2026): https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/22/petrobras-ganha-6-meses-alinhar-preco-mercado-externo
-- InvestNews (23/12/2026): https://investnews.com.br/negocios/petrobras-amplia-prazo-para-avaliar-precos-gasolina-pode-subir-em-2027/
-- Brasil em Folhas (17/12/2026), déficit de R$ 55 bi segundo Durigan: https://brasilemfolhas.com.br/2026/12/governo-federal-projeta-deficit-de-r-55-bilhoes-em-2026/
-- Sindepac / eixos (08/12/2026), mapa dos subsídios: https://www.sindepac.com.br/subsidios-combustiveis-2027-contas-abertas-sem-calendario/
-Fatos usados: em 22/12 a diretoria da Petrobras estendeu até 30/06/2027 o prazo para alinhar preços ao mercado internacional, chamando a medida de "excepcional e temporária"; diesel R$ 2,28/litro abaixo da paridade de importação (StoneX para a Abicom); subsídio de R$ 2,12/litro no diesel; tributos federais da gasolina zerados; Durigan projeta déficit de 0,4% do PIB (cerca de R$ 55 bi) em 2026, causado principalmente pelos subsídios (cerca de R$ 60 bi), e defende não prorrogá-los; Petrobras não anunciou aumento.
-Atenção: o roteiro diz que o preço "pode" subir. Não afirme que vai subir nem um valor de aumento.
+- Painel Político (24/12/2026): https://painelpolitico.com/moraes-reduz-penas-mais-57-condenados-8-janeiro-vespera-natal
+- Correio Braziliense (21/12/2026): https://www.correiobraziliense.com.br/politica/2026/12/7557806-lei-da-dosimetria-moraes-reduz-penas-de-134-condenados-pelo-8-de-janeiro.html
+- O Povo (22/12/2026): https://www.opovo.com.br/noticias/politica/2026/12/22/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe.html
+- Gazeta do Povo: https://www.gazetadopovo.com.br/republica/moraes-reduz-pena-mais-57-condenados-atos-8-1/
+Fatos usados: em 24/12 Moraes reduziu a pena de mais 57 condenados; 337 execuções recalculadas desde 17/12 (Folha conta 336 pessoas); Lei da Dosimetria (Lei 15.402/2026) validada pelo STF; penas de golpe e abolição violenta no mesmo contexto deixam de ser somadas; redução de 1/3 a 2/3 para quem agiu em multidão sem financiar nem liderar; exemplo: 14 anos para cerca de 9 anos e 6 meses; até 454 podem ser beneficiados; não é automático, a defesa pede; pedido de Bolsonaro (27 anos e 3 meses) sem decisão.
+Atenção: o número de penas recalculadas muda todo dia. Atualize antes de gravar se sair número novo.
 Vídeo para procurar:
-- Entrevista coletiva de Dario Durigan sobre o resultado fiscal de 2026 (canal do Ministério da Fazenda / gov.br no YouTube); cortar a fala sobre o déficit e o fim dos subsídios.
+- Sessão do plenário do STF que validou a Lei da Dosimetria (dezembro de 2026), canal TV Justiça / STF no YouTube; cortar o voto de Moraes ou a proclamação do resultado.
 Fotos:
-- Dario Durigan, foto oficial (Agência Brasil / gov.br/fazenda) -> dario-durigan.jpg
-- Fachada da sede da Petrobras (Agência Brasil) -> petrobras-sede.jpg
-- Bomba de combustível em posto (Agência Brasil) -> posto-combustivel.jpg
+- Alexandre de Moraes, foto oficial (STF / Agência Brasil) -> alexandre-de-moraes.jpg
+- Fachada do STF (Agência Brasil) -> stf-fachada.jpg
 
 ==================================================
-MATÉRIA 3 - Correios: R$ 380 milhões só pra bancos
+MATÉRIA 3 - Alego: até R$ 3.079 de auxílio no Natal
 ==================================================
 Links:
-- Times Brasil (18/12/2026): https://timesbrasil.com.br/empresas-e-negocios/correios-comissoes-bancos-emprestimos-garantia-uniao/
-- CNN Brasil (16/11/2026), prejuízo e economistas: https://www.cnnbrasil.com.br/economia/money/negocios/prejuizo-dos-correios-eleva-risco-fiscal-e-onera-governo-dizem-economistas/
-Fatos usados: prejuízo anual desde 2022; R$ 8,5 bi em 2025; R$ 7,48 bi de janeiro a setembro de 2026; empréstimos de R$ 12 bi (dez/2025) e R$ 7 bi (out/2026), total R$ 19 bi, com garantia da União; comissão de 2% por empréstimo, R$ 380 milhões no total (documentos da Fazenda obtidos por O Globo); o 2º empréstimo depende de aporte de R$ 6 bi do governo em 2027; o economista Murilo Viana disse à CNN que os Correios "não sinalizam uma capacidade de pagamento razoável".
+- Jornal O Goiás (22/12/2026), até R$ 3.079,20 pago em 23/12: https://jornalogoias.com.br/politica/assembleia-legislativa/servidores-da-alego-receberao-mais-de-r-3-mil-de-auxilio-alimentacao-antes-do-natal/
+- Jornal Opção, impacto de R$ 10 milhões e fala de Bruno Peixoto: https://www.jornalopcao.com.br/ultimas-noticias/alego-opta-por-recomposicao-do-auxilio-alimentacao-em-vez-de-bonus-natalino-medida-tera-impacto-de-r-10-milhoes-907059/
+- O Hoje (21/12/2026), o que a Alego aprovou na última sessão: https://ohoje.com/2026/12/21/alego-aprova-loa-bonus-da-educacao-reajuste-para-servidores-e-finaliza-ano-legislativo/
+- Portal da Alego, projeto de resolução: https://portal.al.go.leg.br/noticias/169540
+Fatos usados: aprovado em definitivo em 21/12 (24 votos); reajuste de 25,99% (IPCA set/2021 a dez/2025); auxílio de R$ 1.000 ganha R$ 259,90 por mês; retroativo de maio a dezembro de 2026 = R$ 2.079,20; total de até R$ 3.079,20 pago em 23/12; custo estimado de R$ 10 milhões; o bônus natalino tinha sido barrado na Justiça (a presidência do TJGO suspendeu essa decisão em 18/12, mas a Alego optou pelo reajuste); o reajuste não é incorporado automaticamente em 2027; frase de Bruno Peixoto: "Então eu poderia ter pago. Só que, ao invés de pagar, nós optamos em fazer a reposição do índice inflacionário".
+Conta usada: R$ 259,90 / 30 = R$ 8,66 por dia; R$ 1.259,90 / R$ 1.743 = 72% do salário mínimo.
 Vídeo para procurar:
-- Divulgação do balanço do 3º trimestre dos Correios (nov/2026) ou audiência do presidente dos Correios no Congresso; cortar o trecho sobre prejuízo e empréstimos.
+- Sessão extraordinária da Alego de 21/12/2026 (canal TV Alego no YouTube); cortar a fala de Bruno Peixoto explicando a troca do bônus pelo reajuste.
 Fotos:
-- Fachada da sede dos Correios em Brasília (Agência Brasil) -> correios-sede.jpg
-- Agência dos Correios (Agência Brasil) -> correios-agencia.jpg
+- Bruno Peixoto, foto oficial (portal.al.go.leg.br) -> bruno-peixoto.jpg
+- Plenário da Alego (portal.al.go.leg.br) -> alego-plenario.jpg
 
 ==================================================
-MATÉRIA 4 - "Segunda-feira eu vou mandar": não mandou
+MATÉRIA 4 - Emendas R$ 68,7 bi: "quase um assalto"
 ==================================================
 Links:
-- Terra / Estadão Conteúdo (17/12/2026), Durigan confirma recuo: https://www.terra.com.br/noticias/brasil/politica/governo-decidiu-nao-enviar-projeto-dos-supersalarios-apos-resistencia-do-congresso-diz-durigan,f483476ed4aeaa6b29c33e3c01fbaefb3kj42pq2.html
-- Times Brasil: https://timesbrasil.com.br/brasil/governo-recua-e-nao-enviara-projeto-dos-supersalarios-ao-congresso-agora-diz-durigan/
-- TV Sim Brasil (14/12/2026), a promessa: https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/14/lula-envia-congresso-projeto-contra-supersalarios
-- SBT News (15/12/2026), prazo de 60 dias: https://sbtnews.sbt.com.br/noticia/politica/com-calendario-apertado-projeto-dos-supersalarios-deve-ficar-para-2027
-- Sindifisco-MS / InfoMoney, Carta do FGV Ibre: https://www.sindifisco-ms.org.br/supersalarios-em-2025-r-243-bi-foram-pagos-acima-do-teto-a-673-mil-servidores/
-- Metrópoles, o que ficou para 2027: https://metropoles.com/brasil/maioridade-fim-da-reeleicao-e-mais-o-que-congresso-deixou-para-2027
-Fatos usados: citação de Lula na live com André Janones ("Segunda-feira eu vou mandar um projeto de lei ao Congresso para acabar com os altos salários desse País"), segundo o Estadão; em 17/12 Durigan confirmou que o governo decidiu não enviar o projeto após resistência no Congresso; teto de R$ 46.366,19; FGV Ibre: R$ 24,3 bi pagos acima do teto em 2025 a 67,3 mil servidores, sobretudo magistratura e MP; a lei do ajuste fiscal (sancionada em 24/11) deu 60 dias, sem contar o recesso, o que leva o prazo a março.
+- Metrópoles (17/12/2026), emendas recordes: https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula
+- IstoÉ, frases de Lula: https://istoe.com.br/lula-critica-emendas-parlamentares-orcamento-2027
+- Portal Regional Notícia (23/12/2026), Orçamento chega à sanção, prazo 13/01: https://www.regionalnoticia.com/noticia/8145/campo-grande/politica/orcamento-de-2027-chega-a-sancao-r-7-5-trilhoes-e-recorde-de-r-68-7-bi-em-emendas.html
+- Portal ABC (19/12/2026), alta de 12,6%: https://abcdoabc.com.br/emendas-parlamentares-sobem-12-lula-critica/
+Fatos usados: Orçamento 2027 aprovado em 17/12, R$ 7,5 trilhões; R$ 68,7 bi em emendas e verbas negociáveis (R$ 57,4 bi em emendas formais + R$ 11,3 bi nos ministérios); maior desde 2014 e cerca de 13% acima de 2026 (R$ 61 bi), segundo o Metrópoles; R$ 24,2 bi extras para promessas de Lula (R$ 16,2 bi Bolsa Família, R$ 5 bi Desenrola 3.0, R$ 1,75 bi Pé-de-Meia Universitário, R$ 1,25 bi Pix MEI); Lula em 18/12, no Sindicato dos Metalúrgicos de São Bernardo: "É quase que um assalto" e "Como é possível governar esse país?"; prazo para sanção até 13/01.
 Vídeo para procurar:
-- A live de Lula com André Janones (canais de Janones ou de Lula); cortar a frase "Segunda-feira eu vou mandar um projeto de lei...".
-- Fala de Durigan em 17/12 sobre o recuo.
+- Discurso de Lula no Sindicato dos Metalúrgicos do ABC em 18/12/2026 (filiação ao PT), canais do PT / Lula no YouTube; cortar "É quase que um assalto".
+- Sessão do Congresso de 17/12/2026 que aprovou o Orçamento (TV Senado / TV Câmara).
 Fotos:
-- Lula, foto oficial (Agência Brasil / Planalto) -> lula.jpg
-- Dario Durigan (já listada na matéria 2) -> dario-durigan.jpg
-- Fachada do STF (Agência Brasil), para ilustrar o teto -> stf-fachada.jpg
+- Lula, foto oficial (Agência Brasil) -> lula.jpg
+- Eduardo Braga, relator, foto oficial (Agência Senado) -> eduardo-braga.jpg
+- Fachada do Congresso Nacional (Agência Senado / Agência Câmara) -> congresso-fachada.jpg
 
 ==================================================
-MATÉRIA 5 - BOMBA DO DIA - Lula 4: até 41 ministérios, recorde
+MATÉRIA 5 (BOMBA DO DIA) - Tarifa zero: até R$ 15 bi por ano
 ==================================================
 Links:
-- Metrópoles (24/12/2026): https://www.metropoles.com/brasil/lula-4-pode-chegar-a-41-ministerios-e-bater-recorde-do-governo-dilma
-- Vermelho (23/12/2026), nomes e novas pastas: https://vermelho.org.br/2026/12/23/lula-anuncia-nove-ministros-cria-nova-secretaria-e-a-pasta-da-pessoa-idosa/
-- Jovem Pan (23/12/2026), lista dos 18 ministros: https://jovempan.com.br/politica/com-benedita-e-miriam-belchior-lula-anuncia-novos-ministros-confira/
-- Agência Brasil / Radioagência: https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/lula-anuncia-dez-novos-ministros-e-chega-18-nomes-para-novo-mandato
-Fatos usados: em 23/12 Lula anunciou nove ministros e chegou a 18 nomes; criou a Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania (status de ministério, Miriam Belchior) e o Ministério dos Direitos e Proteção à Pessoa Idosa (Benedita da Silva); segundo o Metrópoles, hoje são 39 pastas e podem chegar a 41 em janeiro, o maior número desde a redemocratização (Lula 3 e Dilma 2 tiveram 39). A reportagem não informa custo das novas pastas.
-Atenção: "41 ministérios" é projeção do Metrópoles; no roteiro está como "pode chegar".
+- Agência Gov (24/12/2026), texto oficial do pronunciamento: https://agenciagov.ebc.com.br/noticias/202612/pronunciamento-presidente-lula-natal-2026
+- Piranot (24/12/2026), custo pelo Ipea e financiamento: https://www.piranot.com.br/2026/12/24/noticias/politica/lula-promete-tarifa-zero-fins-semana/
+- Diário do Grande ABC (24/12/2026): https://dgabc.com.br/Noticia/4376239/lula-admite-custo-de-vida-alto-promete-alimentos-mais-baratos-e-tarifa-zero-em-2027
+- Revista Oeste (24/12/2026), crítica de que não houve estimativa de custo: https://revistaoeste.com/no-ponto/lula-usa-pronunciamento-de-natal-para-promover-o-governo/
+- Metrópoles, balanço do pronunciamento: https://metropoles.com/brasil/pronunciamento-natal-lula
+Fatos usados: pronunciamento em rede nacional na noite de 24/12; frase: "vamos implantar no próximo ano a tarifa zero nos finais de semana em todo o transporte público do país, incluindo o metrô"; estudo do Ipea com o Ministério das Cidades estima R$ 13,5 bi a R$ 15,4 bi por ano (sábados, domingos e feriados); o texto oficial não fala de contas públicas nem de onde vem o dinheiro; o governo tenta bancar parte com emendas parlamentares obrigatórias, e os prefeitos rejeitam; "governo no vermelho" é a projeção de déficit em 2026 já citada na pauta de 24/12 (Durigan).
 Vídeo para procurar:
-- Anúncio dos ministros em 23/12 (canal do Planalto / CanalGov no YouTube); cortar o momento em que são anunciadas a Pessoa Idosa e a Secretaria de Projetos Estratégicos.
+- Pronunciamento de Natal de Lula (24/12/2026), Canal Gov / gov.br no YouTube; cortar a frase da tarifa zero (e, se quiser, a do custo de vida, para a matéria 1).
 Fotos:
-- Lula (já listada) -> lula.jpg
-- Benedita da Silva, foto oficial (Câmara dos Deputados) -> benedita-da-silva.jpg
-- Miriam Belchior, foto oficial (Agência Brasil / gov.br) -> miriam-belchior.jpg
-- Esplanada dos Ministérios vista de cima (Agência Brasil) -> esplanada-ministerios.jpg
+- Lula, foto oficial (Agência Brasil) -> lula.jpg
+- Ônibus urbano com catraca (Agência Brasil) -> onibus-catraca.jpg
+- Metrô lotado (Agência Brasil) -> metro.jpg
