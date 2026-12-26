@@ -1,84 +1,85 @@
-FONTES DA PAUTA - gerada em 25/12/2026 (manhã, sexta-feira, Natal)
-Obs.: de novo não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão ordinária da Câmara foi a 49ª, em 17/12). O gancho regional é a Assembleia Legislativa de Goiás (Alego).
-A matéria 4 (emendas) é de 17 e 18/12, mas ainda não tinha entrado em pauta e segue em aberto: Lula tem até 13/01 para sancionar ou vetar o Orçamento.
-Antes de gravar, confira: (1) se Lula já sancionou ou vetou emendas no Orçamento de 2027; (2) se o governo explicou de onde vem o dinheiro da tarifa zero; (3) o número atualizado de penas recalculadas do 8/1 (muda todo dia) e se o pedido de Bolsonaro foi decidido; (4) se a Alego divulgou quantos servidores receberam o retroativo.
+FONTES DA PAUTA - gerada em 26/12/2026 (manhã, sábado)
+Obs.: de novo não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última publicação da Câmara é a pauta da 49ª sessão ordinária, de 17/12). Os ganchos regionais são Goiânia (Saneago e orçamento 2027 da Câmara).
+A matéria 3 (bets) não é fato de ontem: a MP é de setembro. O gancho novo é a frase de Lula no pronunciamento de Natal (24/12) e a reportagem da Gazeta do Povo de 25/12 sobre o prazo de 4 de março.
+Antes de gravar, confira: (1) se Fachin já decidiu o pedido de Gonet sobre a relatoria do caso Master; (2) se a AR de Goiânia já divulgou o valor da multa da Saneago; (3) se Mabel já sancionou a LOA 2027; (4) se o número de ministérios (41) foi confirmado oficialmente.
 
 ==================================================
-MATÉRIA 1 - Salário mínimo R$ 1.743: R$ 4 por dia
+MATÉRIA 1 - Saneago: obra de R$ 28 milhões atrasada
 ==================================================
 Links:
-- Agência Brasil via Sampi (24/12/2026), decreto publicado: https://sampi.net.br/nacional/noticias/3027479/brasil-e-mundo/2026/12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado
-- Fato Paulista: https://fatopaulista.com.br/decreto-salario-minimo-1743/
-- Agência Gov (24/12/2026), pronunciamento de Natal (frase do custo de vida): https://agenciagov.ebc.com.br/noticias/202612/pronunciamento-presidente-lula-natal-2026
-Fatos usados: decreto publicado em edição extra do Diário Oficial na quarta (23/12); salário mínimo de R$ 1.621 para R$ 1.743 a partir de 01/01/2027; aumento de R$ 122 (7,5%); R$ 122 / 30 dias = cerca de R$ 4,07 por dia; frase de Lula: "Sei que o custo de vida ainda está alto".
+- Jornal Opção (25/12/2026): https://www.jornalopcao.com.br/ultimas-noticias/saneago-sera-multada-por-atraso-em-obra-de-bombeamento-de-agua-em-goiania-907836/
+Fatos usados: Agência de Regulação de Goiânia (AR) vai multar a Saneago pelo atraso do Booster Etag (Quinta Avenida, Setor Leste Vila Nova); obra de mais de R$ 28 milhões, interliga os sistemas João Leite e Mauro Borges (até 4,8 mil litros por segundo); AR classificou como "infração grave" e rejeitou a defesa; Saneago culpou a empresa contratada (contrato de 2023); entrega adiada para o início de 2027; valor da multa ainda será calculado; multa anterior de R$ 2,6 milhões em dezembro pela paralisação por mais de um ano do Booster Vila Adélia e do Centro de Reservação Atlântico; em novembro, interligação de adutoras interrompeu o abastecimento em dezenas de bairros (Leste, Central e Norte); Saneago não respondeu ao jornal; pode recorrer.
 Vídeo para procurar:
-- Pronunciamento de Natal de Lula (24/12/2026), canal gov.br / Canal Gov no YouTube; cortar a frase "Sei que o custo de vida ainda está alto".
+- Não há pronunciamento. Procure no Instagram/YouTube da Saneago ou de TVs de Goiânia (TV Anhanguera, TV Record Goiás) imagens da obra na Quinta Avenida ou da falta de água de novembro em Goiânia.
 Fotos:
-- Carteira de trabalho e notas de real (Agência Brasil, banco de imagens) -> salario-minimo.jpg
+- Logo/fachada da Saneago (site oficial saneago.com.br, área de imprensa) -> saneago.jpg
+- Obra da Quinta Avenida, Setor Leste Vila Nova (imagem de imprensa da Prefeitura de Goiânia ou da Saneago) -> obra-quinta-avenida.jpg
+
+==================================================
+MATÉRIA 2 - Mabel pode mexer R$ 2,7 bi por decreto
+==================================================
+Links:
+- Jornal Opção (23/12/2026): https://www.jornalopcao.com.br/camara-municipal/camara-de-goiania-aprova-loa-2027-com-orcamento-de-r-117-bilhoes-907408/
+- Tribuna do Planalto (23/12/2026): https://tribunadoplanalto.com.br/camara-aprova-orcamento-para-2027-com-r-117-bilhoes-para-goiania-apos-disputa-por-emendas/
+- CBN Goiânia: https://cbngoiania.com.br/tarde-cbn/camara-de-goiania-aprova-orcamento-de-r-11-7-bilh-es-para-2027-1.3494692
+Fatos usados: LOA 2027 de Goiânia aprovada em definitivo na quarta (23/12); R$ 11,739 bilhões; Executivo pode abrir créditos adicionais por decreto até 23% do orçamento (dentro da mesma fonte e com disponibilidade financeira) - conta: 23% de R$ 11,739 bi = cerca de R$ 2,7 bi; vereadores tentaram reduzir o limite e não conseguiram; base defendeu como instrumento de gestão; 929 emendas impositivas, cerca de R$ 198,7 milhões, cerca de R$ 5,3 a 5,4 milhões por vereador; pelo menos metade de cada emenda vai para a saúde; das 51 emendas de texto, só 3 entraram.
+Vídeo para procurar:
+- Sessão da Câmara Municipal de Goiânia de 23/12/2026 (canal da Câmara de Goiânia no YouTube); cortar o momento da votação final da LOA 2027.
+Fotos:
+- Sandro Mabel, foto oficial (Prefeitura de Goiânia, goiania.go.gov.br) -> sandro-mabel.jpg
+- Plenário da Câmara Municipal de Goiânia (site da Câmara, goiania.go.leg.br) -> camara-goiania.jpg
+
+==================================================
+MATÉRIA 3 - Bets: proibição pode cair em 4 de março
+==================================================
+Links:
+- Gazeta do Povo (25/12/2026): https://www.gazetadopovo.com.br/vida-e-cidadania/risco-volta-bets-ameaca-recuperacao-familias-atingidas-pelo-vicio/
+- Bahia.ba, trechos do pronunciamento de Natal (24/12/2026): https://bahia.ba/politica/lula-faz-pronunciamento-de-natal-antes-do-4o-mandato-leia-trechos/
+- BP Money (17/12/2026), plano de reeditar a MP: https://bpmoney.com.br/politica/governo-lula-republicar-mp-bets-estender-veto-junho-2027/
+- Agência Senado (28/09/2026), MP 1.394/2026: https://www12.senado.leg.br/noticias/materias/2026/09/28/mp-proibe-bets-e-determina-encerramento-das-operacoes-em-30-dias
+Fatos usados: frase de Lula: "Fomos o primeiro país do mundo a proibir esse pesadelo e não vamos permitir que ele volte aos nossos lares"; MP 1.394/2026, publicada em 25/09/2026; perde a validade se não for votada até 4 de março; Congresso volta em fevereiro e tem Carnaval no meio; amostra com 1.500 familiares de apostadores: 68% relataram melhora financeira (Gazeta do Povo); governo planeja reeditar a MP em fevereiro para estender até 1º de junho (BP Money); especialistas e advogados do setor dizem que a reedição pode ser contestada na Justiça.
+Vídeo para procurar:
+- Pronunciamento de Natal de Lula (24/12/2026), Canal Gov / gov.br no YouTube; cortar a frase "Fomos o primeiro país do mundo a proibir esse pesadelo".
+Fotos:
 - Lula, foto oficial (Agência Brasil / Ricardo Stuckert, Planalto) -> lula.jpg
+- Celular com aplicativo de aposta (banco de imagens da Agência Brasil) -> bets-celular.jpg
 
 ==================================================
-MATÉRIA 2 - 8 de janeiro: mais de 330 penas reduzidas
+MATÉRIA 4 - Lula 4 terá 41 ministérios: recorde
 ==================================================
 Links:
-- Painel Político (24/12/2026): https://painelpolitico.com/moraes-reduz-penas-mais-57-condenados-8-janeiro-vespera-natal
-- Correio Braziliense (21/12/2026): https://www.correiobraziliense.com.br/politica/2026/12/7557806-lei-da-dosimetria-moraes-reduz-penas-de-134-condenados-pelo-8-de-janeiro.html
-- O Povo (22/12/2026): https://www.opovo.com.br/noticias/politica/2026/12/22/moraes-reduz-pena-de-mais-50-condenados-por-tentativa-de-golpe.html
-- Gazeta do Povo: https://www.gazetadopovo.com.br/republica/moraes-reduz-pena-mais-57-condenados-atos-8-1/
-Fatos usados: em 24/12 Moraes reduziu a pena de mais 57 condenados; 337 execuções recalculadas desde 17/12 (Folha conta 336 pessoas); Lei da Dosimetria (Lei 15.402/2026) validada pelo STF; penas de golpe e abolição violenta no mesmo contexto deixam de ser somadas; redução de 1/3 a 2/3 para quem agiu em multidão sem financiar nem liderar; exemplo: 14 anos para cerca de 9 anos e 6 meses; até 454 podem ser beneficiados; não é automático, a defesa pede; pedido de Bolsonaro (27 anos e 3 meses) sem decisão.
-Atenção: o número de penas recalculadas muda todo dia. Atualize antes de gravar se sair número novo.
+- Metrópoles (24/12/2026): https://www.metropoles.com/brasil/lula-4-pode-chegar-a-41-ministerios-e-bater-recorde-do-governo-dilma
+- Blog do Nill Júnior / Diario de Pernambuco (24/12/2026): https://nilljunior.com.br/quarto-governo-lula-pode-ter-41-ministerios-despesas-administrativas-representam-025-dos-gastos-federais/
+- TV Sim Brasil (26/12/2026): https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/26/seis-ministerios-concentram-92-por-cento-orcamento-esplanada
+- Gazeta do Povo (19/11/2026), Bolsonaro com 23 e estudo da Fazenda de 2023: https://www.gazetadopovo.com.br/republica/lula-anuncia-ministerio-dos-idosos-e-caminha-para-a-maior-esplanada-da-historia/
+Fatos usados: anúncio na quarta (23/12) da Secretaria de Projetos Estratégicos para o Desenvolvimento e Soberania (Miriam Belchior, status de ministério) e do Ministério dos Direitos e Proteção à Pessoa Idosa (Benedita da Silva); com o Ministério da Segurança Pública (Alckmin), total previsto de 41 a partir de janeiro de 2027, o maior desde a redemocratização; recorde anterior: 39 (Dilma, 2015); Bolsonaro entregou 23; especialistas (Diario de Pernambuco) dizem que o número de pastas, sozinho, não define o custo (despesas administrativas = cerca de 0,25% do gasto federal em 2025); Relatório de Gestão da Fazenda de 2023: manter áreas numa mesma estrutura custa 50% menos que desmembrar.
 Vídeo para procurar:
-- Sessão do plenário do STF que validou a Lei da Dosimetria (dezembro de 2026), canal TV Justiça / STF no YouTube; cortar o voto de Moraes ou a proclamação do resultado.
+- Anúncio dos novos ministros por Lula em 23/12/2026 (Canal Gov no YouTube ou CNN Brasil / GloboNews); cortar o trecho em que ele anuncia Benedita da Silva e o ministério da pessoa idosa.
 Fotos:
-- Alexandre de Moraes, foto oficial (STF / Agência Brasil) -> alexandre-de-moraes.jpg
+- Lula, foto oficial (Agência Brasil) -> lula.jpg (a mesma da matéria 3)
+- Benedita da Silva, foto oficial (Câmara dos Deputados) -> benedita-da-silva.jpg
+- Geraldo Alckmin, foto oficial (Agência Brasil / Planalto) -> geraldo-alckmin.jpg
+- Miriam Belchior, foto oficial (Agência Brasil / Planalto) -> miriam-belchior.jpg
+- Esplanada dos Ministérios (Agência Brasil, Marcello Casal Jr.) -> esplanada.jpg
+
+==================================================
+MATÉRIA 5 - A BOMBA DO DIA - Master, R$ 54,8 bi: PGR quer novo relator
+==================================================
+Links:
+- Metrópoles, coluna Manoela Alcântara (24/12/2026): https://www.metropoles.com/colunas/manoela-alcantara/gonet-pede-retirada-imediata-do-caso-master-das-maos-de-andre-mendonca
+- O Antagonista (25/12/2026): https://oantagonista.com.br/brasil/fachin-vai-ceder-a-gonet-e-retirar-mendonca-da-relatoria-do-caso-master/
+- Gazeta do Povo (25/12/2026): https://www.gazetadopovo.com.br/republica/fachin-analisa-pedido-de-paulo-gonet-para-assumir-relatoria-do-caso-master/
+- Exame, inquérito contra Hugo Motta: https://exame.com/brasil/stf-autoriza-inquerito-contra-hugo-motta-por-relacao-com-ex-dono-do-banco-master/
+- O Povo (21/12/2026), resposta de Motta: https://www.opovo.com.br/noticias/politica/2026/12/21/amp/motta-diz-que-inquerito-no-caso-master-comprovara-correcao-de-conduta.html
+- SBT News (16/11/2026), FGC pagou R$ 54,8 bi: https://sbtnews.sbt.com.br/noticia/economia/fgc-pagou-r-54-8-bi-um-ano-apos-a-queda-do-banco-master
+Fatos usados: Banco Master liquidado em novembro de 2025; FGC pagou cerca de R$ 54,8 bi aos credores do conglomerado (Master R$ 28,8 bi, Master de Investimento R$ 11,2 bi, Will Bank cerca de R$ 10 bi, Pleno R$ 4,6 bi, Letsbank R$ 174 mi); Mendonça autorizou em 18/12 inquérito da PF contra Hugo Motta (pedido da PF com parecer favorável da PGR) por relação com Daniel Vorcaro; Motta: a investigação "servirá para demonstrar o que venho afirmando"; em 24/12 Gonet pediu a retirada de Mendonça da relatoria e que Fachin assuma de vez, com aval do plenário; argumento: risco de questionamentos sobre imparcialidade, cita a representação de Moraes contra Mendonça (arquivada) e a suspeição de Moro; pedido alternativo: novo sorteio sem Mendonça, Moraes, Toffoli e Nunes Marques (Metrópoles); Fachin, em nota, disse que "não reivindica competências"; segundo a CNN (citada pelo Antagonista), Fachin avalia que Mendonça tem condições de seguir e deve conversar com ele no recesso.
+Atenção: nada de acusar Motta ou ministros de crime. O texto do roteiro usa "segundo a reportagem" e "isso precisa ser explicado". Se Fachin decidir antes da gravação, atualize o bloco.
+Vídeo para procurar:
+- Nota/entrevista de Hugo Motta sobre o inquérito (21 ou 22/12/2026), canal da Câmara dos Deputados ou CNN Brasil; cortar a frase sobre a investigação demonstrar a correção da conduta.
+- Imagens de arquivo do STF e de Fachin em sessão (TV Justiça no YouTube).
+Fotos:
+- Paulo Gonet, foto oficial (MPF / Agência Brasil) -> paulo-gonet.jpg
+- André Mendonça, foto oficial (STF) -> andre-mendonca.jpg
+- Edson Fachin, foto oficial (STF) -> edson-fachin.jpg
+- Hugo Motta, foto oficial (Câmara dos Deputados) -> hugo-motta.jpg
 - Fachada do STF (Agência Brasil) -> stf-fachada.jpg
-
-==================================================
-MATÉRIA 3 - Alego: até R$ 3.079 de auxílio no Natal
-==================================================
-Links:
-- Jornal O Goiás (22/12/2026), até R$ 3.079,20 pago em 23/12: https://jornalogoias.com.br/politica/assembleia-legislativa/servidores-da-alego-receberao-mais-de-r-3-mil-de-auxilio-alimentacao-antes-do-natal/
-- Jornal Opção, impacto de R$ 10 milhões e fala de Bruno Peixoto: https://www.jornalopcao.com.br/ultimas-noticias/alego-opta-por-recomposicao-do-auxilio-alimentacao-em-vez-de-bonus-natalino-medida-tera-impacto-de-r-10-milhoes-907059/
-- O Hoje (21/12/2026), o que a Alego aprovou na última sessão: https://ohoje.com/2026/12/21/alego-aprova-loa-bonus-da-educacao-reajuste-para-servidores-e-finaliza-ano-legislativo/
-- Portal da Alego, projeto de resolução: https://portal.al.go.leg.br/noticias/169540
-Fatos usados: aprovado em definitivo em 21/12 (24 votos); reajuste de 25,99% (IPCA set/2021 a dez/2025); auxílio de R$ 1.000 ganha R$ 259,90 por mês; retroativo de maio a dezembro de 2026 = R$ 2.079,20; total de até R$ 3.079,20 pago em 23/12; custo estimado de R$ 10 milhões; o bônus natalino tinha sido barrado na Justiça (a presidência do TJGO suspendeu essa decisão em 18/12, mas a Alego optou pelo reajuste); o reajuste não é incorporado automaticamente em 2027; frase de Bruno Peixoto: "Então eu poderia ter pago. Só que, ao invés de pagar, nós optamos em fazer a reposição do índice inflacionário".
-Conta usada: R$ 259,90 / 30 = R$ 8,66 por dia; R$ 1.259,90 / R$ 1.743 = 72% do salário mínimo.
-Vídeo para procurar:
-- Sessão extraordinária da Alego de 21/12/2026 (canal TV Alego no YouTube); cortar a fala de Bruno Peixoto explicando a troca do bônus pelo reajuste.
-Fotos:
-- Bruno Peixoto, foto oficial (portal.al.go.leg.br) -> bruno-peixoto.jpg
-- Plenário da Alego (portal.al.go.leg.br) -> alego-plenario.jpg
-
-==================================================
-MATÉRIA 4 - Emendas R$ 68,7 bi: "quase um assalto"
-==================================================
-Links:
-- Metrópoles (17/12/2026), emendas recordes: https://www.metropoles.com/brasil/congresso-aprova-orcamento-2027-com-emendas-recordes-e-promessas-de-lula
-- IstoÉ, frases de Lula: https://istoe.com.br/lula-critica-emendas-parlamentares-orcamento-2027
-- Portal Regional Notícia (23/12/2026), Orçamento chega à sanção, prazo 13/01: https://www.regionalnoticia.com/noticia/8145/campo-grande/politica/orcamento-de-2027-chega-a-sancao-r-7-5-trilhoes-e-recorde-de-r-68-7-bi-em-emendas.html
-- Portal ABC (19/12/2026), alta de 12,6%: https://abcdoabc.com.br/emendas-parlamentares-sobem-12-lula-critica/
-Fatos usados: Orçamento 2027 aprovado em 17/12, R$ 7,5 trilhões; R$ 68,7 bi em emendas e verbas negociáveis (R$ 57,4 bi em emendas formais + R$ 11,3 bi nos ministérios); maior desde 2014 e cerca de 13% acima de 2026 (R$ 61 bi), segundo o Metrópoles; R$ 24,2 bi extras para promessas de Lula (R$ 16,2 bi Bolsa Família, R$ 5 bi Desenrola 3.0, R$ 1,75 bi Pé-de-Meia Universitário, R$ 1,25 bi Pix MEI); Lula em 18/12, no Sindicato dos Metalúrgicos de São Bernardo: "É quase que um assalto" e "Como é possível governar esse país?"; prazo para sanção até 13/01.
-Vídeo para procurar:
-- Discurso de Lula no Sindicato dos Metalúrgicos do ABC em 18/12/2026 (filiação ao PT), canais do PT / Lula no YouTube; cortar "É quase que um assalto".
-- Sessão do Congresso de 17/12/2026 que aprovou o Orçamento (TV Senado / TV Câmara).
-Fotos:
-- Lula, foto oficial (Agência Brasil) -> lula.jpg
-- Eduardo Braga, relator, foto oficial (Agência Senado) -> eduardo-braga.jpg
-- Fachada do Congresso Nacional (Agência Senado / Agência Câmara) -> congresso-fachada.jpg
-
-==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Tarifa zero: até R$ 15 bi por ano
-==================================================
-Links:
-- Agência Gov (24/12/2026), texto oficial do pronunciamento: https://agenciagov.ebc.com.br/noticias/202612/pronunciamento-presidente-lula-natal-2026
-- Piranot (24/12/2026), custo pelo Ipea e financiamento: https://www.piranot.com.br/2026/12/24/noticias/politica/lula-promete-tarifa-zero-fins-semana/
-- Diário do Grande ABC (24/12/2026): https://dgabc.com.br/Noticia/4376239/lula-admite-custo-de-vida-alto-promete-alimentos-mais-baratos-e-tarifa-zero-em-2027
-- Revista Oeste (24/12/2026), crítica de que não houve estimativa de custo: https://revistaoeste.com/no-ponto/lula-usa-pronunciamento-de-natal-para-promover-o-governo/
-- Metrópoles, balanço do pronunciamento: https://metropoles.com/brasil/pronunciamento-natal-lula
-Fatos usados: pronunciamento em rede nacional na noite de 24/12; frase: "vamos implantar no próximo ano a tarifa zero nos finais de semana em todo o transporte público do país, incluindo o metrô"; estudo do Ipea com o Ministério das Cidades estima R$ 13,5 bi a R$ 15,4 bi por ano (sábados, domingos e feriados); o texto oficial não fala de contas públicas nem de onde vem o dinheiro; o governo tenta bancar parte com emendas parlamentares obrigatórias, e os prefeitos rejeitam; "governo no vermelho" é a projeção de déficit em 2026 já citada na pauta de 24/12 (Durigan).
-Vídeo para procurar:
-- Pronunciamento de Natal de Lula (24/12/2026), Canal Gov / gov.br no YouTube; cortar a frase da tarifa zero (e, se quiser, a do custo de vida, para a matéria 1).
-Fotos:
-- Lula, foto oficial (Agência Brasil) -> lula.jpg
-- Ônibus urbano com catraca (Agência Brasil) -> onibus-catraca.jpg
-- Metrô lotado (Agência Brasil) -> metro.jpg

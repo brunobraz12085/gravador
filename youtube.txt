@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 25/12/2026 (manhã)
-Matéria principal: no pronunciamento de Natal (24/12), Lula prometeu tarifa zero nos fins de semana em todo o transporte público do país em 2027. Um estudo do Ipea com o Ministério das Cidades estima de R$ 13,5 bi a R$ 15,4 bi por ano, e o pronunciamento não disse de onde vem o dinheiro.
+YOUTUBE - pauta gerada em 26/12/2026 (manhã)
+Matéria principal: na véspera de Natal (24/12), o procurador-geral Paulo Gonet pediu para tirar o ministro André Mendonça da relatoria do caso Banco Master no STF, seis dias depois de Mendonça autorizar a PF a investigar o presidente da Câmara, Hugo Motta. O FGC já pagou R$ 54,8 bilhões aos credores do grupo Master. Fachin ainda vai decidir.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Lula promete ônibus de graça no Natal. Só esqueceu de dizer quem paga
-2. Tarifa zero de R$ 15 bilhões por ano: de onde vem esse dinheiro?
-3. A promessa de Natal de Lula que pode sair do seu bolso
+1. Mandou investigar o chefe da Câmara. Agora querem tirá-lo do caso
+2. Caso Master de R$ 54,8 bi: por que a PGR quer trocar o relator?
+3. O pedido da véspera de Natal que pode mudar o caso Master
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado direito, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado esquerdo, sem nenhuma pessoa, uma catraca de ônibus com um laço vermelho de presente de Natal e uma etiqueta de preço pendurada escrita "R$ 15 BI". Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "QUEM PAGA?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de André Mendonça como rosto recortado no lado esquerdo e a foto anexada de Paulo Gonet como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, uma pasta de processo com a etiqueta "MASTER" e uma seta vermelha curva saindo dela. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "TIRA O RELATOR?".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo vermelho vivo e metade direita em fundo verde escuro, cores saturadas. No lado esquerdo, use a foto anexada de Lula como rosto recortado com contorno branco, claramente como ilustração. No lado direito, sem nenhuma pessoa, um ônibus urbano estilizado e um cheque gigante com um carimbo vermelho "SEM FUNDO". Os elementos ficam bem separados, sem interação, claramente como montagem. Texto grande em branco com contorno preto no topo, escrito exatamente assim: "CHEQUE SEM FUNDO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. No lado esquerdo, use a foto anexada de André Mendonça como rosto recortado com contorno branco. No lado direito, use a foto anexada de Hugo Motta como rosto recortado com contorno branco. Os dois ficam separados, sem interação, claramente como ilustração. Embaixo, no centro, um cofre de banco aberto com notas de real e uma etiqueta "R$ 54,8 BI". Texto grande em branco com contorno preto, escrito exatamente assim: "CASO MASTER".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, preto e vermelho). Use a foto anexada de Lula como rosto recortado no canto direito, com contorno branco grosso, claramente como montagem ilustrativa. No lado esquerdo, sem nenhuma pessoa, um embrulho de presente de Natal aberto com notas de real saindo de dentro e uma seta vermelha apontando para uma carteira vazia. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "PRESENTE CARO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, preto e vermelho). Use a foto anexada de Paulo Gonet como rosto recortado no canto direito, com contorno branco grosso, claramente como montagem ilustrativa. No lado esquerdo, sem nenhuma pessoa, a fachada estilizada do Supremo Tribunal Federal com um laço vermelho de presente de Natal e um ponto de interrogação gigante. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "PEDIDO DE NATAL".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-Na noite de Natal, Lula foi à TV em rede nacional e prometeu tarifa zero nos fins de semana em todo o transporte público do país em 2027. Um estudo do Ipea com o Ministério das Cidades estima o custo entre R$ 13,5 bilhões e R$ 15,4 bilhões por ano, e o pronunciamento não disse de onde vem o dinheiro.
+Na véspera de Natal, o procurador-geral da República, Paulo Gonet, pediu para tirar o ministro André Mendonça da relatoria do caso Banco Master no STF. O pedido veio seis dias depois de Mendonça autorizar a Polícia Federal a investigar o presidente da Câmara, Hugo Motta, que nega irregularidades. O FGC já pagou R$ 54,8 bilhões aos credores do grupo Master, e o presidente do STF, Edson Fachin, ainda vai decidir.
 
-Também no vídeo: o novo salário mínimo de R$ 1.743, que dá uns R$ 4 a mais por dia; as mais de 330 penas do 8 de janeiro recalculadas por Moraes com a Lei da Dosimetria; o reajuste do auxílio-alimentação dos servidores da Assembleia de Goiás, com até R$ 3.079 pagos antes do Natal; e os R$ 68,7 bilhões em emendas no Orçamento de 2027, que o próprio Lula chamou de "quase um assalto".
+Também no vídeo: a multa da Saneago pelo atraso de uma obra de água de R$ 28 milhões em Goiânia; o orçamento de 2027 de Goiânia, que deixa o prefeito remanejar até 23% por decreto, cerca de R$ 2,7 bilhões; a proibição das bets, que pode cair em 4 de março se o Congresso não votar; e os 41 ministérios do novo governo Lula, recorde desde a redemocratização.
 
-Fontes: Agência Gov, Agência Brasil, Ipea, Metrópoles, IstoÉ, Folha de S.Paulo, Correio Braziliense, Painel Político, Jornal O Goiás, Jornal Opção, O Hoje, Diário do Grande ABC e Revista Oeste.
+Fontes: Metrópoles, Exame, Gazeta do Povo, O Antagonista, O Povo, SBT News, Jornal Opção, Tribuna do Planalto, BP Money, Agência Senado e Diario de Pernambuco.
 
-#FalaBrunoBraz #Lula #TarifaZero #GastoPublico #DinheiroPublico #SalarioMinimo #Moraes #8deJaneiro #LeiDaDosimetria #Alego #Goias #Emendas #Orcamento2027 #Inhumas #PoliticaBrasileira
+#FalaBrunoBraz #CasoMaster #BancoMaster #STF #AndreMendonca #PauloGonet #HugoMotta #Lula #Ministerios #Bets #Saneago #Goiania #Goias #Inhumas #PoliticaBrasileira
