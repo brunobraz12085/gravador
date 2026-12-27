@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 26/12/2026 (manhã)
-Matéria principal: na véspera de Natal (24/12), o procurador-geral Paulo Gonet pediu para tirar o ministro André Mendonça da relatoria do caso Banco Master no STF, seis dias depois de Mendonça autorizar a PF a investigar o presidente da Câmara, Hugo Motta. O FGC já pagou R$ 54,8 bilhões aos credores do grupo Master. Fachin ainda vai decidir.
+YOUTUBE - pauta gerada em 27/12/2026 (manhã)
+Matéria principal: o festival da posse de Lula (5/1/2027, Esplanada dos Ministérios) tem patrocínio captado pela Embratur de até R$ 45 milhões; a J&F, dos irmãos Batista, assinou R$ 10 milhões e a Amil, R$ 5 milhões. A estrutura dos palcos sai do governo federal, do GDF e de empresas, e o custo total ainda é desconhecido. No Natal, uma juíza federal deu 72 horas para a EBC explicar como vai evitar manifestações antissemitas no show de Roger Waters.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Mandou investigar o chefe da Câmara. Agora querem tirá-lo do caso
-2. Caso Master de R$ 54,8 bi: por que a PGR quer trocar o relator?
-3. O pedido da véspera de Natal que pode mudar o caso Master
+1. J&F põe R$ 10 milhões na festa da posse de Lula. Quem paga o resto?
+2. Posse de Lula: festa de até R$ 45 milhões e custo total sem resposta
+3. Lulapalooza: patrocínio milionário, dinheiro público e juíza no meio
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,21 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de André Mendonça como rosto recortado no lado esquerdo e a foto anexada de Paulo Gonet como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, uma pasta de processo com a etiqueta "MASTER" e uma seta vermelha curva saindo dela. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "TIRA O RELATOR?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Joesley Batista como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, um palco de show iluminado com uma pilha de notas de real e uma etiqueta "R$ 10 MI". Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "QUEM PAGA A FESTA?".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo azul escuro e metade direita em fundo vermelho vivo, cores saturadas. No lado esquerdo, use a foto anexada de André Mendonça como rosto recortado com contorno branco. No lado direito, use a foto anexada de Hugo Motta como rosto recortado com contorno branco. Os dois ficam separados, sem interação, claramente como ilustração. Embaixo, no centro, um cofre de banco aberto com notas de real e uma etiqueta "R$ 54,8 BI". Texto grande em branco com contorno preto, escrito exatamente assim: "CASO MASTER".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo vermelho vivo e metade direita em fundo preto, cores saturadas. No lado esquerdo, use a foto anexada de Lula como rosto recortado com contorno branco. No lado direito, sem nenhuma pessoa, uma Esplanada dos Ministérios estilizada com holofotes, caixas de som e fogos de artifício. Embaixo, no centro, um cofre aberto com notas de real e uma etiqueta "R$ 45 MI". Texto grande em branco com contorno preto, escrito exatamente assim: "FESTA MILIONÁRIA".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, preto e vermelho). Use a foto anexada de Paulo Gonet como rosto recortado no canto direito, com contorno branco grosso, claramente como montagem ilustrativa. No lado esquerdo, sem nenhuma pessoa, a fachada estilizada do Supremo Tribunal Federal com um laço vermelho de presente de Natal e um ponto de interrogação gigante. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "PEDIDO DE NATAL".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, preto e vermelho). Use a foto anexada de Lula como rosto recortado no canto direito, com contorno branco grosso, claramente como montagem ilustrativa. No lado esquerdo, sem nenhuma pessoa, um palco de show com telão gigante, uma faixa de "PATROCÍNIO" e um grande ponto de interrogação vermelho sobre um recibo em branco. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "LULAPALOOZA".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-Na véspera de Natal, o procurador-geral da República, Paulo Gonet, pediu para tirar o ministro André Mendonça da relatoria do caso Banco Master no STF. O pedido veio seis dias depois de Mendonça autorizar a Polícia Federal a investigar o presidente da Câmara, Hugo Motta, que nega irregularidades. O FGC já pagou R$ 54,8 bilhões aos credores do grupo Master, e o presidente do STF, Edson Fachin, ainda vai decidir.
+A posse de Lula, no dia 5 de janeiro, vem com um festival na Esplanada dos Ministérios. A Embratur busca até R$ 45 milhões em patrocínio, e a J&F, dos irmãos Batista, já assinou R$ 10 milhões, com mais R$ 5 milhões da Amil. Segundo o Planalto, a estrutura dos palcos sai do governo federal, do GDF e de empresas, e o custo total ainda é desconhecido. No Natal, uma juíza federal deu 72 horas para a EBC explicar como vai evitar manifestações antissemitas no show de Roger Waters.
 
-Também no vídeo: a multa da Saneago pelo atraso de uma obra de água de R$ 28 milhões em Goiânia; o orçamento de 2027 de Goiânia, que deixa o prefeito remanejar até 23% por decreto, cerca de R$ 2,7 bilhões; a proibição das bets, que pode cair em 4 de março se o Congresso não votar; e os 41 ministérios do novo governo Lula, recorde desde a redemocratização.
+Também no vídeo: a lei aprovada em Goiânia que exige CPF de quem manda comida ou presente por entrega, com multa de até R$ 50 mil; o IPVA 2027 em Goiás, com alta média de 1,43% e desconto até 15 de janeiro; Lula chamando um crítico de "imbecil" em live com Janones; e a folha do Judiciário federal, que cresce 16,5% acima da inflação, mais que o dobro do Executivo.
 
-Fontes: Metrópoles, Exame, Gazeta do Povo, O Antagonista, O Povo, SBT News, Jornal Opção, Tribuna do Planalto, BP Money, Agência Senado e Diario de Pernambuco.
+Fontes: Estadão/Terra, Seu Dinheiro, Gazeta do Paraná, Gazeta do Povo, Crusoé, O Globo, O Antagonista, O Sul, Jornal Opção, Portal 6 e O Popular.
 
-#FalaBrunoBraz #CasoMaster #BancoMaster #STF #AndreMendonca #PauloGonet #HugoMotta #Lula #Ministerios #Bets #Saneago #Goiania #Goias #Inhumas #PoliticaBrasileira
+#FalaBrunoBraz #Lula #PosseDeLula #Lulapalooza #JF #Embratur #RogerWaters #Janones #Judiciario #IPVA2027 #Goiania #Goias #Inhumas #GastosPublicos #PoliticaBrasileira
