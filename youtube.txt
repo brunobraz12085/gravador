@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 27/12/2026 (manhã)
-Matéria principal: o festival da posse de Lula (5/1/2027, Esplanada dos Ministérios) tem patrocínio captado pela Embratur de até R$ 45 milhões; a J&F, dos irmãos Batista, assinou R$ 10 milhões e a Amil, R$ 5 milhões. A estrutura dos palcos sai do governo federal, do GDF e de empresas, e o custo total ainda é desconhecido. No Natal, uma juíza federal deu 72 horas para a EBC explicar como vai evitar manifestações antissemitas no show de Roger Waters.
+YOUTUBE - pauta gerada em 28/12/2026 (manhã)
+Matéria principal: o Orçamento da União de 2027, aprovado pelo Congresso em 17/12, traz R$ 57,4 bilhões em emendas parlamentares e, somando outras indicações dos parlamentares, cerca de R$ 68,7 bilhões, 12,6% acima de 2026 e recorde. A bancada de Goiás tem cerca de R$ 641 milhões. Especialistas alertam para o uso eleitoral antes das eleições municipais de 2028, e o TCU não avaliou se consegue acompanhar tudo.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. J&F põe R$ 10 milhões na festa da posse de Lula. Quem paga o resto?
-2. Posse de Lula: festa de até R$ 45 milhões e custo total sem resposta
-3. Lulapalooza: patrocínio milionário, dinheiro público e juíza no meio
+1. R$ 68,7 bilhões em emendas: o recorde do Congresso pra 2027
+2. Emendas batem recorde antes da eleição. Quem fiscaliza esse dinheiro?
+3. Congresso vai mexer em R$ 68 bilhões em 2027. E Goiás leva R$ 641 mi
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,21 +14,24 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Joesley Batista como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, um palco de show iluminado com uma pilha de notas de real e uma etiqueta "R$ 10 MI". Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "QUEM PAGA A FESTA?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. No centro, o prédio do Congresso Nacional estilizado, com uma montanha de notas de real transbordando pelas cúpulas e uma etiqueta "R$ 68,7 BI". Use a foto anexada de Hugo Motta como rosto recortado no lado esquerdo e a foto anexada de Davi Alcolumbre como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "RECORDE DE EMENDAS".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo vermelho vivo e metade direita em fundo preto, cores saturadas. No lado esquerdo, use a foto anexada de Lula como rosto recortado com contorno branco. No lado direito, sem nenhuma pessoa, uma Esplanada dos Ministérios estilizada com holofotes, caixas de som e fogos de artifício. Embaixo, no centro, um cofre aberto com notas de real e uma etiqueta "R$ 45 MI". Texto grande em branco com contorno preto, escrito exatamente assim: "FESTA MILIONÁRIA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo vermelho vivo e metade direita em fundo preto, cores saturadas. No lado esquerdo, sem nenhuma pessoa, um cofre aberto com notas de real voando em direção a uma urna eletrônica estilizada. No lado direito, uma lupa gigante com um ponto de interrogação vermelho dentro, sobre um mapa do Brasil. Nenhuma pessoa na imagem. Texto grande em branco com contorno preto no centro, escrito exatamente assim: "QUEM FISCALIZA?".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, preto e vermelho). Use a foto anexada de Lula como rosto recortado no canto direito, com contorno branco grosso, claramente como montagem ilustrativa. No lado esquerdo, sem nenhuma pessoa, um palco de show com telão gigante, uma faixa de "PATROCÍNIO" e um grande ponto de interrogação vermelho sobre um recibo em branco. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "LULAPALOOZA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (amarelo, verde e preto). No lado esquerdo, o mapa do estado de Goiás em destaque, com um saco de dinheiro e uma etiqueta "R$ 641 MI". No lado direito, sem nenhuma pessoa, a cúpula do Congresso Nacional com uma seta vermelha grande apontando para baixo, em direção ao mapa. Nenhuma pessoa na imagem. Texto grande em letras amarelas grossas com contorno preto, escrito exatamente assim: "DINHEIRO DE QUEM?".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-A posse de Lula, no dia 5 de janeiro, vem com um festival na Esplanada dos Ministérios. A Embratur busca até R$ 45 milhões em patrocínio, e a J&F, dos irmãos Batista, já assinou R$ 10 milhões, com mais R$ 5 milhões da Amil. Segundo o Planalto, a estrutura dos palcos sai do governo federal, do GDF e de empresas, e o custo total ainda é desconhecido. No Natal, uma juíza federal deu 72 horas para a EBC explicar como vai evitar manifestações antissemitas no show de Roger Waters.
+O Orçamento da União de 2027 bateu recorde de emendas parlamentares: R$ 57,4 bilhões, e cerca de R$ 68,7 bilhões somando outras indicações de deputados e senadores, 12,6% a mais que em 2026. A bancada de Goiás tem cerca de R$ 641 milhões. Com eleição para prefeito em 2028, especialistas alertam para o risco de uso eleitoral, e o TCU não avaliou se consegue fiscalizar tudo. (Fonte: Jornal Opção, com dados do Relatório Geral do PLOA 2027.)
 
-Também no vídeo: a lei aprovada em Goiânia que exige CPF de quem manda comida ou presente por entrega, com multa de até R$ 50 mil; o IPVA 2027 em Goiás, com alta média de 1,43% e desconto até 15 de janeiro; Lula chamando um crítico de "imbecil" em live com Janones; e a folha do Judiciário federal, que cresce 16,5% acima da inflação, mais que o dobro do Executivo.
+Também no vídeo: o prazo do Habite-se em Goiânia, que termina nesta quarta (30/12) (Diário de Goiás); a pesquisa encomendada pela Secom sobre a saída do governador do Piauí para o MEC (Gazeta do Povo, citando O Globo); a tarifa zero de Lula, que prevê R$ 12 bilhões enquanto o Ipea calcula até R$ 15,4 bilhões, e os supersalários que ficaram para depois (CNN Brasil); e o levantamento que mostra que quase 80% das decisões do STF em 2026 foram individuais (CNN Brasil).
 
-Fontes: Estadão/Terra, Seu Dinheiro, Gazeta do Paraná, Gazeta do Povo, Crusoé, O Globo, O Antagonista, O Sul, Jornal Opção, Portal 6 e O Popular.
+Fala Bruno Braz: política sem rodeio, direto de Inhumas, Goiás. Se inscreva no canal e ative o sininho para não perder a pauta do dia.
 
-#FalaBrunoBraz #Lula #PosseDeLula #Lulapalooza #JF #Embratur #RogerWaters #Janones #Judiciario #IPVA2027 #Goiania #Goias #Inhumas #GastosPublicos #PoliticaBrasileira
+==================================================
+HASHTAGS
+==================================================
+#FalaBrunoBraz #Emendas #Orçamento2027 #Congresso #DinheiroPúblico #Goiás #Goiânia #Inhumas #STF #TarifaZero #Supersalários #Lula #Política #Brasil

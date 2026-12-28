@@ -1,76 +1,71 @@
-FONTES DA PAUTA - gerada em 27/12/2026 (manhã, domingo)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (recesso de fim de ano). Os ganchos regionais são Goiânia (lei das entregas) e Goiás (IPVA 2027).
-Assuntos de ontem (Master, ministérios, bets, Saneago, LOA de Goiânia) não foram repetidos.
-Antes de gravar, confira: (1) se Mabel já sancionou ou vetou a lei das entregas; (2) se a EBC já respondeu à juíza sobre o show de Roger Waters; (3) se a Embratur divulgou novos patrocinadores (resultado do edital previsto para 30/12); (4) se Lula sancionou o reajuste de 21,6% dos servidores da Câmara.
+FONTES DA PAUTA - gerada em 28/12/2026 (manhã, segunda-feira)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão publicada no site da Câmara é de 17/12; recesso de fim de ano). O gancho regional é Goiânia (Habite-se) e a bancada goiana nas emendas.
+Assuntos de ontem (festa da posse, lei das entregas, IPVA 2027, Lula x jornalista, folha do Judiciário) não foram repetidos.
+Antes de gravar, confira: (1) se a Prefeitura de Goiânia prorrogou de novo o prazo do Habite-se; (2) se a Secom ou o Planalto divulgaram valor e instituto da pesquisa sobre Fonteles; (3) se Mendonça devolveu a vista no julgamento sobre decisões individuais no STF; (4) se Lula sancionou o Orçamento de 2027 (pode mudar o valor das emendas).
 
 ==================================================
-MATÉRIA 1 - Presente com CPF: multa até R$ 50 mil
+MATÉRIA 1 - Habite-se em Goiânia: prazo acaba dia 30
 ==================================================
 Links:
-- Jornal Opção (26/12/2026): https://jornalopcao.com.br/ultimas-noticias/goiania-podera-exigir-identificacao-de-remetentes-em-entregas-de-alimentos-e-presentes-multas-em-caso-de-descumprimento-podem-chegar-a-r-50-mil-908088
-Fatos usados: PL 322/2025, do vereador Lucas Kitão (Mobiliza), aprovado em votação definitiva na quarta (23/12); quem contrata entrega de alimentos, bebidas ou presentes informa nome, CPF, endereço e telefone; plataformas e cooperativas guardam os dados por pelo menos 5 anos; destinatário recebe código/QR Code; motivação: casos de envenenamento com comida enviada por entrega; advertência primeiro, depois multa de R$ 5 mil (micro e pequenas), R$ 20 mil (médias) e R$ 50 mil (grandes); entrega pessoal sem fim comercial fica de fora; emenda do vereador Cabo Senna protege o entregador; aguarda sanção ou veto de Sandro Mabel; vigência 90 dias após publicação.
+- Diário de Goiás (27/12/2026): https://diariodegoias.com.br/habite-se-em-goiania-prazo-para-garantir-dispensa-termina-nesta-quarta-feira-30/560634/
+Fatos usados: a partir de 4/1/2027 os cartórios de Registro de Imóveis de Goiânia exigem a Certidão de Conclusão de Obras (Sefic) e a Certidão de Dados Cadastrais do Imóvel (Sefaz) para averbar construções; regra de transição para pedidos de alteração cadastral protocolados na Sefaz até 30/12/2026; exceção federal (art. 247-A da Lei 6.015/1973): residência unifamiliar térrea, concluída há mais de 5 anos, em área predominantemente de baixa renda, analisada pelo cartório; a exigência já foi adiada duas vezes (1º/9 e 3/11/2026). Base: LC municipal 364/2023 (Código de Obras), art. 919 do Código de Normas do Foro Extrajudicial (Provimento 182/2026). A matéria não informa taxas nem multas.
 Vídeo para procurar:
-- Sessão da Câmara Municipal de Goiânia de 23/12/2026 (canal da Câmara no YouTube): cortar a votação do PL 322/2025 ou a fala do vereador Lucas Kitão defendendo o projeto.
+- Não há pronunciamento. Procure no Instagram da Prefeitura de Goiânia ou da Secretaria da Fazenda de Goiânia vídeo explicando o Habite-se/regra de transição, ou reportagem da TV Anhanguera sobre o assunto.
 Fotos:
-- Vereador Lucas Kitão, foto oficial (site da Câmara de Goiânia, goiania.go.leg.br) -> lucas-kitao.jpg
-- Sandro Mabel, foto oficial (Prefeitura de Goiânia, goiania.go.gov.br) -> sandro-mabel.jpg
+- Fachada do Paço Municipal de Goiânia ou logo da Prefeitura (goiania.go.gov.br, área de imprensa) -> prefeitura-goiania.jpg
 
 ==================================================
-MATÉRIA 2 - IPVA 2027 em Goiás: alta média de 1,43%
+MATÉRIA 2 - Secom faz pesquisa sobre saída de governador
 ==================================================
 Links:
-- Jornal Opção: https://www.jornalopcao.com.br/ultimas-noticias/ipva-2027-em-goias-veja-como-consultar-o-valor-do-seu-veiculo-e-calcular-o-imposto-907236/
-- Portal 6 (25/12/2026): https://portal6.com.br/2026/12/25/goias-divulga-tabela-do-ipva-2027-com-os-valores-de-referencia-para-carros-e-picapes/
-- O Popular: https://opopular.com.br/economia/ipva-tem-alta-media-de-1-43-em-goias-veja-como-consultar-quanto-voce-vai-pagar-em-2027-1.3494394
-Fatos usados: Instrução Normativa 231/SRE com os valores venais; alta média de 1,43% (Fipe), contra 2,7% no ano anterior; cerca de 2 milhões de veículos; 8% de desconto à vista até 15/01/2027, acumulável com Nota Fiscal Goiana (5% a 10%); parcelamento em até 9 vezes (placas 1 e 2) ou 10 vezes (demais); exemplo da reportagem: carro de R$ 100 mil com alíquota de 3,75% = R$ 3.750 antes de descontos.
+- Gazeta do Povo (26/12/2026): https://www.gazetadopovo.com.br/republica/lula-pesquisa-saida-governador-piaui-para-assumir-mec/
+- Contexto (Fonteles cotado para o MEC): https://www.opovo.com.br/noticias/politica/2026/12/21/cotado-para-mec-fonteles-lidera-ranking-governadores-com-726-de-aprovacao-aponta-pesquisa.html
+Fatos usados: segundo coluna de Malu Gaspar (O Globo), citada pela Gazeta do Povo, a Secom encomendou pesquisa sobre a saída do governador Rafael Fonteles (PT-PI) para assumir o MEC; resultado com ligeira maioria contrária à renúncia; aliados de Fonteles fizeram outra pesquisa com resultado favorável à ida para Brasília; valor e instituto não informados. Cuidado ao gravar: é informação de coluna; não afirmar valor nem irregularidade.
 Vídeo para procurar:
-- Não há pronunciamento. Procure no Instagram/YouTube da Secretaria da Economia de Goiás (Economia GO) vídeo explicando o IPVA 2027 ou matéria da TV Anhanguera sobre a tabela.
+- Fala de Lula ou de Rafael Fonteles sobre a ida para o MEC (canal do Governo do Piauí ou entrevistas de dezembro/2026): cortar um trecho curto em que o assunto MEC é citado.
 Fotos:
-- Fachada ou logo da Secretaria da Economia de Goiás (goias.gov.br/economia, área de imprensa) -> economia-goias.jpg
+- Rafael Fonteles, foto oficial (Governo do Piauí, pi.gov.br) -> rafael-fonteles.jpg
+- Lula, foto oficial (Agência Brasil ou gov.br/planalto) -> lula.jpg
 
 ==================================================
-MATÉRIA 3 - "Imbecil": Lula ataca crítico em live
+MATÉRIA 3 - Tarifa zero: conta pode faltar R$ 3,4 bilhões
 ==================================================
 Links:
-- Gazeta do Povo (26/12/2026): https://www.gazetadopovo.com.br/republica/lula-ataca-jornalista-questionou-exercito-janones/
-Fatos usados: live de sábado (26/12) com o deputado André Janones (Rede-MG); canal de WhatsApp "Exército do Lula", tocado por Janones com apoio do presidente; Demétrio Magnoli disse na GloboNews que o canal sugere milícia digital não institucional; Lula, sem citar o nome: "é um imbecil. Deve ser um miliciano da comunicação, só pode ser"; já tinha chamado o crítico de imbecil em live anterior; Janones sugeriu que apoiadores processem jornalistas que usarem "milícia digital"; juristas veem risco de assédio judicial; STF considerou a prática inconstitucional em 2024.
+- CNN Brasil (27/12/2026): https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/
+- A Crítica / Agência Estado (15/12/2026), estudo do Ipea: https://acritica.net/economia/tarifa-zero-fins-de-semana-custo-ipea-15-bilhoes/
+Fatos usados: tarifa zero em ônibus e metrôs aos fins de semana em todo o país, reafirmada por Lula no pronunciamento de fim de ano; PEC do governo destina cerca de R$ 12 bilhões de emendas parlamentares; Ipea estima custo de R$ 13,5 a R$ 15,4 bilhões por ano (só fins de semana; a NTU, das empresas de ônibus, fala em R$ 20 bi); divisão entre União, estados e municípios indefinida; prefeitos e parlamentares resistem ao uso das emendas; o projeto dos supersalários não foi enviado em 2026 por resistência no Congresso, após reunião de Alckmin, Hugo Motta e Paulo Pimenta. A diferença de "até R$ 3,4 bi" é conta nossa (15,4 - 12).
 Vídeo para procurar:
-- A live de Lula com Janones de 26/12/2026 (canais de Lula ou de André Janones no YouTube/Instagram): cortar o trecho "é um imbecil. Deve ser um miliciano da comunicação".
-- Comentário de Demétrio Magnoli na GloboNews sobre o "Exército do Lula" (só um trecho curto, citando a fonte).
+- Pronunciamento de fim de ano de Lula (24/12/2026, canal do Planalto/CanalGov no YouTube): cortar o trecho em que ele fala da tarifa zero.
 Fotos:
-- Lula, foto oficial (Agência Brasil ou Planalto, gov.br/planalto) -> lula.jpg
-- André Janones, foto oficial (Câmara dos Deputados, camara.leg.br) -> andre-janones.jpg
+- Lula, foto oficial (Agência Brasil) -> lula.jpg (a mesma da matéria 2)
+- Foto de ônibus do transporte coletivo (Agência Brasil, banco de imagens) -> onibus.jpg
 
 ==================================================
-MATÉRIA 4 - Folha do Judiciário sobe 16,5% acima da inflação
+MATÉRIA 4 - STF: 80% das decisões de um ministro só
 ==================================================
 Links:
-- O Globo (26/12/2026): https://oglobo.globo.com/economia/noticia/2026/12/26/gasto-com-servidores-cresce-em-ritmo-mais-acelerado-no-judiciario-e-no-legislativo-que-no-executivo.ghtml
-- O Antagonista (26/12/2026): https://oantagonista.com.br/brasil/gasto-com-servidores-do-judiciario-cresce-mais-que-o-dobro-do-executivo/
-- O Sul / Agência Globo (26/12/2026): https://www.osul.com.br/gasto-com-servidores-cresce-em-ritmo-mais-acelerado-no-judiciario-e-no-legislativo-que-no-executivo/
-Fatos usados: gasto com pessoal (ativos, aposentados, pensionistas e encargos) no Orçamento da União, crescimento real 2022-2027: Judiciário 16,5%, MPU 19,4%, Legislativo 11,2%, Executivo 7,6%; Judiciário de R$ 41,8 bi (2022) para R$ 61,7 bi (Orçamento 2027); Congresso derrubou parcialmente vetos de Lula a reajustes do Judiciário, Senado, TCU e MPU; Câmara aprovou reajuste acumulado de 21,6% até 2030 para seus servidores (vai à sanção); emenda constitucional limita, em certas condições, o crescimento da despesa com pessoal a partir de 2027.
+- CNN Brasil (27/12/2026): https://www.cnnbrasil.com.br/politica/guerra-de-liminares-80-das-decisoes-do-stf-foram-individuais-em-2026/
+- Band (Fux x Dino sobre Dallagnol): https://www.band.com.br/politica/fux-suspende-decisao-de-dino-e-libera-diplomacao-de-dallagnol-ao-senado
+Fatos usados: até 25/12, 120.860 decisões, sendo 96.437 monocráticas (79,8%) e 24.423 colegiadas; Presidência (Fachin) 39.872; Moraes 9.038; Dino 6.571; Nunes Marques 6.341; 47.116 monocráticas negaram seguimento a recursos; Dino suspendeu a diplomação de Deltan Dallagnol (Novo-PR) como senador e Fux derrubou a decisão; Gilmar Mendes apresentou questão de ordem (plenário virtual desde 21/12) para impedir que um ministro derrube sozinho decisão de colega; placar 2 a 1 (Zanin acompanhou Gilmar, Fux contra); Mendonça pediu vista.
 Vídeo para procurar:
-- Sessão do Congresso de dezembro de 2026 que derrubou os vetos aos reajustes (TV Senado/TV Câmara no YouTube): cortar o painel com o resultado da votação.
+- Discurso de Fachin no encerramento do ano judiciário (18/12/2026, canal do STF no YouTube): cortar o trecho do "ano de asperezas" e da defesa da colegialidade.
 Fotos:
-- Fachada do STF (Agência Brasil ou portal do STF, stf.jus.br) -> stf-fachada.jpg
-- Plenário do Congresso Nacional (Agência Senado) -> congresso-plenario.jpg
+- Fachada do STF (Agência Brasil / portal.stf.jus.br) -> stf-fachada.jpg
+- Luiz Fux, foto oficial (portal do STF) -> luiz-fux.jpg
+- Flávio Dino, foto oficial (portal do STF) -> flavio-dino.jpg
+- Gilmar Mendes, foto oficial (portal do STF) -> gilmar-mendes.jpg
 
 ==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Festa da posse: J&F põe R$ 10 milhões
+MATÉRIA 5 (BOMBA DO DIA) - Emendas batem recorde: R$ 68,7 bilhões em 2027
 ==================================================
 Links:
-- Terra/Estadão (19/12/2026): https://www.terra.com.br/economia/jf-e-amil-assinam-contratos-de-r-15-milhoes-para-patrocinar-festival-da-posse-de-lula,a577e5358b6db25b82a712e6ba7b8ad1fzjlb0f7.html
-- Seu Dinheiro (20/12/2026): https://www.seudinheiro.com/2026/empresas/amil-e-jf-desembolsam-r-15-milhoes-para-patrocinar-festival-de-posse-de-lula-entenda-o-que-as-empresas-ganham-sama/
-- Gazeta do Paraná (22/12/2026): https://gazetadoparana.com.br/publico/posse-de-lula-sem-caches-festival-busca-r-45-milhoes-e-tera-estrutura-custeada-com-dinheiro-publico
-- Gazeta do Povo (26/12/2026), decisão sobre a EBC e Roger Waters: https://www.gazetadopovo.com.br/republica/justica-ebc-explicar-antissemitismo-show-roger-waters-posse-lula/
-- Crusoé (27/11/2026), Magno Malta pede ao TCU barrar verba pública: https://crusoe.com.br/diario/magno-malta-pede-ao-tcu-que-barre-verba-publica-para-festival-da-posse-de-lula/
-Fatos usados: posse em 5/1/2027 (primeira fora de 1º de janeiro, por mudança na Constituição); "Festival Cultural 2027" na Esplanada, mais de 70 atrações, público estimado de 500 mil; Embratur capta patrocínios: 13 cotas, até R$ 45 milhões; J&F (irmãos Batista) R$ 10 milhões e Amil R$ 5 milhões, contratos 74/2026 e 75/2026; contrapartidas: nome em palco, área VIP, posts e ações com influenciadores; segundo o Planalto, estrutura dos palcos paga pelo governo federal, GDF e empresas; R$ 15 milhões do Orçamento destinados ao Ministério da Cultura podem ser usados na posse, mas a pasta diz esperar não usar; custo total desconhecido (Gazeta do Paraná); Janja disse que artistas não cobram cachê; juíza federal Ivana Barba Pacheco (JF-SP), em 25/12, deu 72 horas para a EBC explicar como vai prevenir manifestações antissemitas no show de Roger Waters, em ação da Associação Aviva18; a decisão não suspende o show.
+- Jornal Opção (26-27/12/2026): https://www.jornalopcao.com.br/ultimas-noticias/congresso-bate-recorde-de-emendas-e-reforca-poder-de-barganha-eleitoral-com-dinheiro-publico-907453/
+- Apoio (custos aprovados pelo Senado em dezembro): https://www.otempo.com.br/politica/congresso/2026/12/17/senado-aprova-em-minutos-cinco-projetos-que-podem-custar-r-520-milhoes-aos-cofres-publicos-em-2027
+Fatos usados: Orçamento de 2027 aprovado pelo Congresso em 17/12; R$ 57,4 bi em emendas individuais, de bancada e de comissão; mais R$ 11,3 bi em programações por indicação parlamentar sob gestão do Executivo; total de cerca de R$ 68,7 bi, 12,6% acima dos cerca de R$ 61 bi de 2026 (fonte: Relatório Geral do PLOA 2027); com corte de 10%, cerca de R$ 51,7 bi; bancada goiana com cerca de R$ 641 milhões (R$ 602,7 mi em emendas de bancada); execução até novembro/2026: R$ 29,63 bi pagos; TCU diz ter intensificado o acompanhamento, mas não avaliou o impacto do aumento sobre a capacidade de controle; advogados ouvidos alertam para o uso eleitoral (eleições municipais de 2028). "Mais de R$ 300 por brasileiro" é conta nossa (R$ 68,7 bi / cerca de 213 milhões de habitantes).
 Vídeo para procurar:
-- Fala de Janja anunciando que os artistas não cobrarão cachê (redes do Planalto ou da primeira-dama).
-- Anúncio oficial das atrações do festival (canal do Planalto/gov.br no YouTube): cortar o trecho com o palco na Esplanada.
+- Sessão do Congresso Nacional de 17/12/2026 que aprovou o Orçamento de 2027 (canais TV Câmara / TV Senado no YouTube): cortar o momento do anúncio do resultado da votação.
 Fotos:
-- Lula, foto oficial (Agência Brasil) -> lula.jpg
-- Janja Lula da Silva, foto oficial (Agência Brasil) -> janja.jpg
-- Esplanada dos Ministérios vista de cima (Agência Brasil) -> esplanada.jpg
-- Joesley Batista, foto de imprensa (Agência Brasil, se houver) -> joesley-batista.jpg
-- Logo da Embratur (embratur.com.br, área de imprensa) -> embratur.jpg
+- Fachada do Congresso Nacional (Agência Senado ou Agência Brasil) -> congresso-nacional.jpg
+- Hugo Motta, presidente da Câmara, foto oficial (camara.leg.br) -> hugo-motta.jpg
+- Davi Alcolumbre, presidente do Senado, foto oficial (senado.leg.br) -> davi-alcolumbre.jpg
+- Deputado Daniel Agrobom (PSD-GO), foto oficial (camara.leg.br) -> daniel-agrobom.jpg
