@@ -1,71 +1,77 @@
-FONTES DA PAUTA - gerada em 28/12/2026 (manhã, segunda-feira)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão publicada no site da Câmara é de 17/12; recesso de fim de ano). O gancho regional é Goiânia (Habite-se) e a bancada goiana nas emendas.
-Assuntos de ontem (festa da posse, lei das entregas, IPVA 2027, Lula x jornalista, folha do Judiciário) não foram repetidos.
-Antes de gravar, confira: (1) se a Prefeitura de Goiânia prorrogou de novo o prazo do Habite-se; (2) se a Secom ou o Planalto divulgaram valor e instituto da pesquisa sobre Fonteles; (3) se Mendonça devolveu a vista no julgamento sobre decisões individuais no STF; (4) se Lula sancionou o Orçamento de 2027 (pode mudar o valor das emendas).
+FONTES DA PAUTA - gerada em 29/12/2026 (manhã, terça-feira)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão ordinária da Câmara foi em 17/12; recesso). O gancho regional é Goiás (Alego, estrutura do governo estadual e Saneago).
+Assuntos de ontem (Habite-se em Goiânia, pesquisa da Secom sobre Fonteles, tarifa zero, decisões individuais no STF, recorde de emendas) não foram repetidos.
+Antes de gravar, confira: (1) se a AGR já respondeu ao pedido da Saneago de adiar a redução da tarifa para março; (2) o que aconteceu na reunião de emergência do Conselho de Segurança da ONU sobre Cuba nesta terça (29) e se houve novos ataques; (3) se algum deputado citado na matéria das faltas se manifestou.
 
 ==================================================
-MATÉRIA 1 - Habite-se em Goiânia: prazo acaba dia 30
+MATÉRIA 1 - Alego: 442 faltas em 2026
 ==================================================
 Links:
-- Diário de Goiás (27/12/2026): https://diariodegoias.com.br/habite-se-em-goiania-prazo-para-garantir-dispensa-termina-nesta-quarta-feira-30/560634/
-Fatos usados: a partir de 4/1/2027 os cartórios de Registro de Imóveis de Goiânia exigem a Certidão de Conclusão de Obras (Sefic) e a Certidão de Dados Cadastrais do Imóvel (Sefaz) para averbar construções; regra de transição para pedidos de alteração cadastral protocolados na Sefaz até 30/12/2026; exceção federal (art. 247-A da Lei 6.015/1973): residência unifamiliar térrea, concluída há mais de 5 anos, em área predominantemente de baixa renda, analisada pelo cartório; a exigência já foi adiada duas vezes (1º/9 e 3/11/2026). Base: LC municipal 364/2023 (Código de Obras), art. 919 do Código de Normas do Foro Extrajudicial (Provimento 182/2026). A matéria não informa taxas nem multas.
+- Jornal Ogoiás (27/12/2026): https://jornalogoias.com.br/politica/assembleia-legislativa/deputados-estaduais-faltas-sessoes-alego-2026-ranking
+Fatos usados: 442 faltas dos 44 deputados em 2026 (217 justificadas, 225 sem justificativa), sem contar licenças e afastamentos para cargos no governo; Paulo Cezar (MDB) 38 faltas (15 sem justificativa); Mauro Rubem (PT) 24 faltas, 22 sem justificativa (maior número de injustificadas); Delegado Eduardo Prado (PL) 22 (12 justificadas); Anderson Teodoro (PRD) 22 (14 justificadas); Bia de Lima (PT) 17, nenhuma justificada; Issy Quinan (MDB) sem faltas. Dados do Sistema de Consulta Legislativa da Alego, consultado em 26/12. A matéria não informa salário nem desconto.
 Vídeo para procurar:
-- Não há pronunciamento. Procure no Instagram da Prefeitura de Goiânia ou da Secretaria da Fazenda de Goiânia vídeo explicando o Habite-se/regra de transição, ou reportagem da TV Anhanguera sobre o assunto.
+- Canal da Alego no YouTube (TV Alego): uma sessão plenária de dezembro/2026 com o plenário vazio ou com chamada de presença. Cortar 5 a 10 segundos de imagem do plenário (sem fala de deputado específico).
 Fotos:
-- Fachada do Paço Municipal de Goiânia ou logo da Prefeitura (goiania.go.gov.br, área de imprensa) -> prefeitura-goiania.jpg
+- Fachada ou plenário da Assembleia Legislativa de Goiás (portal.al.go.leg.br, área de imprensa) -> alego-plenario.jpg
+- Mauro Rubem, foto oficial (portal.al.go.leg.br, página do deputado) -> mauro-rubem.jpg
+- Paulo Cezar, foto oficial (portal.al.go.leg.br) -> paulo-cezar.jpg
+- Issy Quinan, foto oficial (portal.al.go.leg.br) -> issy-quinan.jpg
 
 ==================================================
-MATÉRIA 2 - Secom faz pesquisa sobre saída de governador
+MATÉRIA 2 - Goiás: teto de R$ 954 milhões pra cargos
 ==================================================
 Links:
-- Gazeta do Povo (26/12/2026): https://www.gazetadopovo.com.br/republica/lula-pesquisa-saida-governador-piaui-para-assumir-mec/
-- Contexto (Fonteles cotado para o MEC): https://www.opovo.com.br/noticias/politica/2026/12/21/cotado-para-mec-fonteles-lidera-ranking-governadores-com-726-de-aprovacao-aponta-pesquisa.html
-Fatos usados: segundo coluna de Malu Gaspar (O Globo), citada pela Gazeta do Povo, a Secom encomendou pesquisa sobre a saída do governador Rafael Fonteles (PT-PI) para assumir o MEC; resultado com ligeira maioria contrária à renúncia; aliados de Fonteles fizeram outra pesquisa com resultado favorável à ida para Brasília; valor e instituto não informados. Cuidado ao gravar: é informação de coluna; não afirmar valor nem irregularidade.
+- Atlas Público (5/12/2026), sobre a Lei estadual 24.664, de 4/12/2026: https://atlaspublico.com.br/estados/go/noticias/lei-de-goias-cria-seis-secretarias-extingue-tres-e-fixa-em-108041
+- Contexto, secretariado de 2027 (Mais Goiás, 23/12/2026): https://www.maisgoias.com.br/blogs/poder-em-jogo/daniel-vilela-anuncia-42-nomes-que-vao-compor-seu-governo-em-2027-confira-os-curriculos/
+Fatos usados: lei aprovada pela Alego em dois turnos em 2/12 e publicada em 4/12; efeitos a partir de 6/1/2027; cria 6 secretarias (Articulação Federativa; Assuntos Metropolitanos; Enfrentamento à Violência contra a Mulher; Governança e Prioridades; Minas e Energia; Trabalho e Habitação) e extingue 3 (Infraestrutura, Retomada, Secretaria-Geral de Governo); limite de R$ 954.002.052,12 por ano para cargos em comissão, funções comissionadas e gratificações (teto, não gasto efetivo); Relações Institucionais vira Secretaria de Governo e coordena as emendas parlamentares estaduais. Cuidado: a matéria não compara o teto com o gasto atual; não dizer que "aumentou".
 Vídeo para procurar:
-- Fala de Lula ou de Rafael Fonteles sobre a ida para o MEC (canal do Governo do Piauí ou entrevistas de dezembro/2026): cortar um trecho curto em que o assunto MEC é citado.
+- Daniel Vilela anunciando o secretariado de 2027 (canal do Governo de Goiás ou redes do governador, 21-23/12/2026): cortar o trecho em que fala das novas secretarias.
 Fotos:
-- Rafael Fonteles, foto oficial (Governo do Piauí, pi.gov.br) -> rafael-fonteles.jpg
-- Lula, foto oficial (Agência Brasil ou gov.br/planalto) -> lula.jpg
+- Daniel Vilela, foto oficial (goias.gov.br, área de imprensa) -> daniel-vilela.jpg
+- Palácio Pedro Ludovico Teixeira (sede do governo, goias.gov.br) -> palacio-governo-goias.jpg
 
 ==================================================
-MATÉRIA 3 - Tarifa zero: conta pode faltar R$ 3,4 bilhões
+MATÉRIA 3 - Cotão: R$ 232 milhões e até Airbnb
 ==================================================
 Links:
-- CNN Brasil (27/12/2026): https://www.cnnbrasil.com.br/politica/tarifa-zero-marco-da-ia-e-supersalarios-as-prioridades-do-governo-no-congresso-em-2027/
-- A Crítica / Agência Estado (15/12/2026), estudo do Ipea: https://acritica.net/economia/tarifa-zero-fins-de-semana-custo-ipea-15-bilhoes/
-Fatos usados: tarifa zero em ônibus e metrôs aos fins de semana em todo o país, reafirmada por Lula no pronunciamento de fim de ano; PEC do governo destina cerca de R$ 12 bilhões de emendas parlamentares; Ipea estima custo de R$ 13,5 a R$ 15,4 bilhões por ano (só fins de semana; a NTU, das empresas de ônibus, fala em R$ 20 bi); divisão entre União, estados e municípios indefinida; prefeitos e parlamentares resistem ao uso das emendas; o projeto dos supersalários não foi enviado em 2026 por resistência no Congresso, após reunião de Alckmin, Hugo Motta e Paulo Pimenta. A diferença de "até R$ 3,4 bi" é conta nossa (15,4 - 12).
+- A Tarde, com dados do Estadão (27/12/2026): https://atarde.com.br/politica/cota-parlamentar-custa-r-232-milhoes-em-2026-e-vai-pagar-mais-em-2027-1413963
+- Revista Oeste (mesmo levantamento): https://revistaoeste.com/politica/deputados-gastam-r-232-milhoes-da-cota-parlamentar-em-2026/
+- Metrópoles (29/12/2026), cotão do Senado para IA: https://www.metropoles.com/brasil/senado-libera-uso-do-cotao-para-gastos-com-inteligencia-artificial
+Fatos usados: deputados federais gastaram R$ 232,2 milhões da cota em 2026, R$ 8,7 milhões a mais que em 2025, média de R$ 453 mil por deputado; R$ 80 milhões (34,5%) em divulgação do mandato, principalmente impulsionamento e anúncios; Câmara ampliou usos em 16/12, valendo a partir de fevereiro/2027 (Airbnb, assento especial em avião, recarga de carro elétrico e híbrido, transporte executivo); no Senado, Davi Alcolumbre autorizou até R$ 9,1 mil por mês do cotão para IA e nuvem (ex.: ChatGPT), 25% da menor cota (R$ 36,6 mil), sem nota fiscal para empresa estrangeira (fatura + comprovante). "Mais de cinco salários mínimos" usa o mínimo de R$ 1.743 de 2027 (9.100 / 1.743 = 5,2).
 Vídeo para procurar:
-- Pronunciamento de fim de ano de Lula (24/12/2026, canal do Planalto/CanalGov no YouTube): cortar o trecho em que ele fala da tarifa zero.
+- Não há pronunciamento. Procure no canal da Câmara (TV Câmara) ou do Senado (TV Senado) imagens do plenário vazio no recesso, ou reportagem do Estadão/Metrópoles em vídeo sobre o cotão.
 Fotos:
-- Lula, foto oficial (Agência Brasil) -> lula.jpg (a mesma da matéria 2)
-- Foto de ônibus do transporte coletivo (Agência Brasil, banco de imagens) -> onibus.jpg
-
-==================================================
-MATÉRIA 4 - STF: 80% das decisões de um ministro só
-==================================================
-Links:
-- CNN Brasil (27/12/2026): https://www.cnnbrasil.com.br/politica/guerra-de-liminares-80-das-decisoes-do-stf-foram-individuais-em-2026/
-- Band (Fux x Dino sobre Dallagnol): https://www.band.com.br/politica/fux-suspende-decisao-de-dino-e-libera-diplomacao-de-dallagnol-ao-senado
-Fatos usados: até 25/12, 120.860 decisões, sendo 96.437 monocráticas (79,8%) e 24.423 colegiadas; Presidência (Fachin) 39.872; Moraes 9.038; Dino 6.571; Nunes Marques 6.341; 47.116 monocráticas negaram seguimento a recursos; Dino suspendeu a diplomação de Deltan Dallagnol (Novo-PR) como senador e Fux derrubou a decisão; Gilmar Mendes apresentou questão de ordem (plenário virtual desde 21/12) para impedir que um ministro derrube sozinho decisão de colega; placar 2 a 1 (Zanin acompanhou Gilmar, Fux contra); Mendonça pediu vista.
-Vídeo para procurar:
-- Discurso de Fachin no encerramento do ano judiciário (18/12/2026, canal do STF no YouTube): cortar o trecho do "ano de asperezas" e da defesa da colegialidade.
-Fotos:
-- Fachada do STF (Agência Brasil / portal.stf.jus.br) -> stf-fachada.jpg
-- Luiz Fux, foto oficial (portal do STF) -> luiz-fux.jpg
-- Flávio Dino, foto oficial (portal do STF) -> flavio-dino.jpg
-- Gilmar Mendes, foto oficial (portal do STF) -> gilmar-mendes.jpg
-
-==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Emendas batem recorde: R$ 68,7 bilhões em 2027
-==================================================
-Links:
-- Jornal Opção (26-27/12/2026): https://www.jornalopcao.com.br/ultimas-noticias/congresso-bate-recorde-de-emendas-e-reforca-poder-de-barganha-eleitoral-com-dinheiro-publico-907453/
-- Apoio (custos aprovados pelo Senado em dezembro): https://www.otempo.com.br/politica/congresso/2026/12/17/senado-aprova-em-minutos-cinco-projetos-que-podem-custar-r-520-milhoes-aos-cofres-publicos-em-2027
-Fatos usados: Orçamento de 2027 aprovado pelo Congresso em 17/12; R$ 57,4 bi em emendas individuais, de bancada e de comissão; mais R$ 11,3 bi em programações por indicação parlamentar sob gestão do Executivo; total de cerca de R$ 68,7 bi, 12,6% acima dos cerca de R$ 61 bi de 2026 (fonte: Relatório Geral do PLOA 2027); com corte de 10%, cerca de R$ 51,7 bi; bancada goiana com cerca de R$ 641 milhões (R$ 602,7 mi em emendas de bancada); execução até novembro/2026: R$ 29,63 bi pagos; TCU diz ter intensificado o acompanhamento, mas não avaliou o impacto do aumento sobre a capacidade de controle; advogados ouvidos alertam para o uso eleitoral (eleições municipais de 2028). "Mais de R$ 300 por brasileiro" é conta nossa (R$ 68,7 bi / cerca de 213 milhões de habitantes).
-Vídeo para procurar:
-- Sessão do Congresso Nacional de 17/12/2026 que aprovou o Orçamento de 2027 (canais TV Câmara / TV Senado no YouTube): cortar o momento do anúncio do resultado da votação.
-Fotos:
-- Fachada do Congresso Nacional (Agência Senado ou Agência Brasil) -> congresso-nacional.jpg
+- Davi Alcolumbre, foto oficial (Agência Senado, senado.leg.br) -> davi-alcolumbre.jpg
 - Hugo Motta, presidente da Câmara, foto oficial (camara.leg.br) -> hugo-motta.jpg
-- Davi Alcolumbre, presidente do Senado, foto oficial (senado.leg.br) -> davi-alcolumbre.jpg
-- Deputado Daniel Agrobom (PSD-GO), foto oficial (camara.leg.br) -> daniel-agrobom.jpg
+- Fachada do Congresso Nacional (Agência Brasil ou Agência Senado) -> congresso-nacional.jpg
+
+==================================================
+MATÉRIA 4 - Água 8,6% mais barata? Saneago quer adiar
+==================================================
+Links:
+- Diário Goianiense (28/12/2026): https://www.diariogoianiense.com.br/noticia/saneago-quer-adiar-reducao-de-8-63-na-tarifa-de-agua-em-goias-para-2027
+Fatos usados: AGR aprovou em novembro redução de 8,6398% nas tarifas de água e esgoto da Saneago e da BRK Ambiental a partir de 1/1/2027, retirando PIS/Pasep e Cofins (fim previsto pela EC 132/2023); em 23/12 a Receita Federal e o Comitê Gestor do IBS anunciaram o adiamento dos novos tributos, e PIS/Cofins seguem em janeiro e fevereiro; a Saneago vai solicitar às agências que a nova tabela valha a partir de 1/3/2027 (ainda depende de aprovação); tarifa de referência da água de R$ 5,2282/m³ para R$ 4,7765/m³; custo mínimo fixo de R$ 142,06 para R$ 129,79.
+Vídeo para procurar:
+- Não há pronunciamento. Procure no Instagram da AGR ou da Saneago, ou reportagem da TV Anhanguera/TV Record Goiás sobre a redução da tarifa de água.
+Fotos:
+- Logo/sede da Saneago (saneago.com.br, área de imprensa) -> saneago.jpg
+- Logo da AGR (agr.go.gov.br) -> agr-goias.jpg
+
+==================================================
+MATÉRIA 5 (BOMBA DO DIA) - Cuba deve R$ 6,2 bilhões e Lula defende
+==================================================
+Links:
+- Gazeta do Povo (28/12/2026), dívida de Cuba: https://www.gazetadopovo.com.br/economia/ataque-dos-eua-a-cuba-expoe-divida-bilionaria-de-havana-com-o-brasil/
+- CNN Brasil (28/12/2026), nota do Itamaraty: https://www.cnnbrasil.com.br/politica/governo-brasileiro-diz-que-ataque-dos-eua-contra-cuba-e-flagrante-violacao-do-direito-internacional/
+- Gazeta do Povo (28/12/2026), carta de Lula à ONU: https://www.gazetadopovo.com.br/republica/lula-sobe-o-tom-e-cobra-reacao-urgente-da-onu-sobre-ataque-dos-eua-contra-cuba/
+- Metrópoles (28/12/2026): https://www.metropoles.com/brasil/lula-critica-paralisia-da-onu-e-cobra-acao-apos-ataque-dos-eua-a-cuba
+- CNN Brasil, reunião de emergência do Conselho de Segurança nesta terça (29): https://www.cnnbrasil.com.br/politica/em-apoio-a-cuba-brasil-deve-participar-de-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-nesta-terca-29/
+Fatos usados: ataque dos EUA começou por volta das 4h (Brasília) de segunda (28/12) e atingiu alvos em Havana; Trump disse ter destruído instalações militares e um estaleiro onde Cuba construiria drones de ataque; o governo cubano nega; Itamaraty: "flagrante violação do direito internacional e da Carta das Nações Unidas", e pediu o fim do bloqueio; carta de Lula ao Conselho de Segurança chama as ações de "inaceitáveis". Dívida (Gazeta do Povo, dados até novembro/2026): cerca de US$ 1,09 bilhão (R$ 6,19 bilhões, sem correção), US$ 705 milhões vencidos e não pagos, segundo maior devedor soberano inadimplente atrás da Venezuela; financiamentos do BNDES a obras como o Porto de Mariel (Odebrecht); o Fundo de Garantia à Exportação, abastecido pelo Tesouro, ressarciu o BNDES em US$ 395 milhões (cerca de R$ 2,2 bi no câmbio implícito da matéria). Cuidado: não falar em mortos nem detalhes do ataque além disso sem conferir as notícias da manhã.
+Vídeo para procurar:
+- Trecho da leitura/divulgação da carta de Lula ou de entrevista do chanceler Mauro Vieira sobre Cuba (CanalGov ou canal do Itamaraty, 28-29/12).
+- Imagens da reunião do Conselho de Segurança da ONU (UN Web TV, 29/12), cortar a fala do representante brasileiro.
+Fotos:
+- Lula, foto oficial (Agência Brasil ou gov.br/planalto) -> lula.jpg
+- Donald Trump, retrato oficial (whitehouse.gov) -> trump.jpg
+- Miguel Díaz-Canel, foto de agência pública (Agência Brasil, de visita oficial) -> diaz-canel.jpg
+- Porto de Mariel (Agência Brasil, arquivo) -> porto-mariel.jpg
