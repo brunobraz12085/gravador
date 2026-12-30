@@ -1,77 +1,80 @@
-FONTES DA PAUTA - gerada em 29/12/2026 (manhã, terça-feira)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a última sessão ordinária da Câmara foi em 17/12; recesso). O gancho regional é Goiás (Alego, estrutura do governo estadual e Saneago).
-Assuntos de ontem (Habite-se em Goiânia, pesquisa da Secom sobre Fonteles, tarifa zero, decisões individuais no STF, recorde de emendas) não foram repetidos.
-Antes de gravar, confira: (1) se a AGR já respondeu ao pedido da Saneago de adiar a redução da tarifa para março; (2) o que aconteceu na reunião de emergência do Conselho de Segurança da ONU sobre Cuba nesta terça (29) e se houve novos ataques; (3) se algum deputado citado na matéria das faltas se manifestou.
+FONTES DA PAUTA - gerada em 30/12/2026 (manhã, quarta-feira)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a Câmara está em recesso desde a última sessão, em 17/12). Inhumas entra como serviço na matéria da Tarifa Social e como cobrança na matéria das emendas estaduais.
+Assuntos de ontem (faltas na Alego, novas secretarias de Goiás, cotão/Airbnb/IA, Saneago, Cuba) não foram repetidos. A matéria do Congresso fala de verba de gabinete e auxílio-moradia, não do cotão.
+Antes de gravar, confira: (1) se o Ministério da Cultura ou a Secom divulgou o custo da posse depois do dia 29; (2) se a Equatorial ou a Aneel prorrogou o prazo da Tarifa Social (31/12); (3) se o governador já sancionou a LOA 2027.
 
 ==================================================
-MATÉRIA 1 - Alego: 442 faltas em 2026
+MATÉRIA 1 - Tarifa social: 190 mil podem perder desconto
 ==================================================
 Links:
-- Jornal Ogoiás (27/12/2026): https://jornalogoias.com.br/politica/assembleia-legislativa/deputados-estaduais-faltas-sessoes-alego-2026-ranking
-Fatos usados: 442 faltas dos 44 deputados em 2026 (217 justificadas, 225 sem justificativa), sem contar licenças e afastamentos para cargos no governo; Paulo Cezar (MDB) 38 faltas (15 sem justificativa); Mauro Rubem (PT) 24 faltas, 22 sem justificativa (maior número de injustificadas); Delegado Eduardo Prado (PL) 22 (12 justificadas); Anderson Teodoro (PRD) 22 (14 justificadas); Bia de Lima (PT) 17, nenhuma justificada; Issy Quinan (MDB) sem faltas. Dados do Sistema de Consulta Legislativa da Alego, consultado em 26/12. A matéria não informa salário nem desconto.
+- Jornal Opção (21/11/2026): https://www.jornalopcao.com.br/social/tarifa-social-de-energia-190-mil-familias-em-goias-podem-perder-beneficio-28-mil-estao-em-goiania-898726/
+- Jornal Opção (31/08/2026), orientações da Equatorial: https://www.jornalopcao.com.br/ultimas-noticias/quase-200-mil-familias-em-goias-podem-perder-desconto-na-conta-de-luz-em-2027-veja-como-evitar-863542/
+Fatos usados: cerca de 190 mil famílias em Goiás podem perder a Tarifa Social, 28 mil em Goiânia; desconto de até cerca de R$ 90/mês; dados da conta precisam coincidir com CadÚnico/BPC; prazo 31/12/2026, perda a partir de 1/1/2027 (regra da Aneel); regularizar no CRAS e trocar titularidade na Equatorial (0800 062 0196). Citação de Hugo Leandro (Equatorial): "Se não atualizar até o dia 31 de dezembro, elas perderão, a partir de 1º de janeiro, esse benefício". Cuidado: a frase "muita repartição pode não abrir amanhã" é alerta genérico; o Estado decretou ponto facultativo em 31/12, mas o horário do CRAS de Inhumas não foi confirmado.
 Vídeo para procurar:
-- Canal da Alego no YouTube (TV Alego): uma sessão plenária de dezembro/2026 com o plenário vazio ou com chamada de presença. Cortar 5 a 10 segundos de imagem do plenário (sem fala de deputado específico).
+- Reportagem da TV Anhanguera ou TV Record Goiás sobre a Tarifa Social (novembro/dezembro 2026), ou vídeo da Equatorial Goiás no Instagram com o passo a passo. Cortar 5 a 10s da explicação.
 Fotos:
-- Fachada ou plenário da Assembleia Legislativa de Goiás (portal.al.go.leg.br, área de imprensa) -> alego-plenario.jpg
-- Mauro Rubem, foto oficial (portal.al.go.leg.br, página do deputado) -> mauro-rubem.jpg
-- Paulo Cezar, foto oficial (portal.al.go.leg.br) -> paulo-cezar.jpg
-- Issy Quinan, foto oficial (portal.al.go.leg.br) -> issy-quinan.jpg
+- Logo/fachada da Equatorial Goiás (área de imprensa da empresa) -> equatorial-goias.jpg
+- Fachada de um CRAS (prefeitura de Inhumas ou Goiânia, área de imprensa) -> cras.jpg
 
 ==================================================
-MATÉRIA 2 - Goiás: teto de R$ 954 milhões pra cargos
+MATÉRIA 2 - Orçamento de Goiás: R$ 14 milhões por deputado
 ==================================================
 Links:
-- Atlas Público (5/12/2026), sobre a Lei estadual 24.664, de 4/12/2026: https://atlaspublico.com.br/estados/go/noticias/lei-de-goias-cria-seis-secretarias-extingue-tres-e-fixa-em-108041
-- Contexto, secretariado de 2027 (Mais Goiás, 23/12/2026): https://www.maisgoias.com.br/blogs/poder-em-jogo/daniel-vilela-anuncia-42-nomes-que-vao-compor-seu-governo-em-2027-confira-os-curriculos/
-Fatos usados: lei aprovada pela Alego em dois turnos em 2/12 e publicada em 4/12; efeitos a partir de 6/1/2027; cria 6 secretarias (Articulação Federativa; Assuntos Metropolitanos; Enfrentamento à Violência contra a Mulher; Governança e Prioridades; Minas e Energia; Trabalho e Habitação) e extingue 3 (Infraestrutura, Retomada, Secretaria-Geral de Governo); limite de R$ 954.002.052,12 por ano para cargos em comissão, funções comissionadas e gratificações (teto, não gasto efetivo); Relações Institucionais vira Secretaria de Governo e coordena as emendas parlamentares estaduais. Cuidado: a matéria não compara o teto com o gasto atual; não dizer que "aumentou".
+- Mais Goiás (22/12/2026): https://www.maisgoias.com.br/politica/goias-aprova-orcamento-de-r-543-bilhoes-para-2027-emendas-sao-rejeitadas/
+- Portal GO 020: https://portalgo020.com.br/2026/12/deputados-aprovam-orcamento-de-r-543-bilhoes-para-goias-em-2027.html
+- O Hoje (21/12/2026): https://ohoje.com/2026/12/21/alego-aprova-loa-bonus-da-educacao-reajuste-para-servidores-e-finaliza-ano-legislativo/
+Fatos usados: LOA 2027 (PL 19810/2026) aprovada em segunda votação na noite de 21/12; R$ 54,3 bilhões; 29 votos a favor e 1 contra (Antônio Gomide, PT); relator Wagner Camargo Neto (Solidariedade); emendas não impositivas rejeitadas na Comissão de Tributação, seguindo o líder do governo Talles Barreto (União Brasil), com justificativa de incerteza econômica (governo admite suplementações ao longo do ano); emendas impositivas mantidas, cerca de R$ 573,9 milhões, quase R$ 14 milhões para cada um dos 41 deputados. Segue para sanção.
 Vídeo para procurar:
-- Daniel Vilela anunciando o secretariado de 2027 (canal do Governo de Goiás ou redes do governador, 21-23/12/2026): cortar o trecho em que fala das novas secretarias.
+- Canal da Alego no YouTube (TV Alego), sessão de 21/12/2026: cortar o momento da votação/anúncio do resultado da LOA.
 Fotos:
-- Daniel Vilela, foto oficial (goias.gov.br, área de imprensa) -> daniel-vilela.jpg
-- Palácio Pedro Ludovico Teixeira (sede do governo, goias.gov.br) -> palacio-governo-goias.jpg
+- Plenário da Assembleia Legislativa de Goiás (portal.al.go.leg.br, imprensa) -> alego-plenario.jpg
+- Talles Barreto, foto oficial (portal.al.go.leg.br) -> talles-barreto.jpg
+- Antônio Gomide, foto oficial (portal.al.go.leg.br) -> antonio-gomide.jpg
 
 ==================================================
-MATÉRIA 3 - Cotão: R$ 232 milhões e até Airbnb
+MATÉRIA 3 - Governo no vermelho: R$ 47 bilhões
 ==================================================
 Links:
-- A Tarde, com dados do Estadão (27/12/2026): https://atarde.com.br/politica/cota-parlamentar-custa-r-232-milhoes-em-2026-e-vai-pagar-mais-em-2027-1413963
-- Revista Oeste (mesmo levantamento): https://revistaoeste.com/politica/deputados-gastam-r-232-milhoes-da-cota-parlamentar-em-2026/
-- Metrópoles (29/12/2026), cotão do Senado para IA: https://www.metropoles.com/brasil/senado-libera-uso-do-cotao-para-gastos-com-inteligencia-artificial
-Fatos usados: deputados federais gastaram R$ 232,2 milhões da cota em 2026, R$ 8,7 milhões a mais que em 2025, média de R$ 453 mil por deputado; R$ 80 milhões (34,5%) em divulgação do mandato, principalmente impulsionamento e anúncios; Câmara ampliou usos em 16/12, valendo a partir de fevereiro/2027 (Airbnb, assento especial em avião, recarga de carro elétrico e híbrido, transporte executivo); no Senado, Davi Alcolumbre autorizou até R$ 9,1 mil por mês do cotão para IA e nuvem (ex.: ChatGPT), 25% da menor cota (R$ 36,6 mil), sem nota fiscal para empresa estrangeira (fatura + comprovante). "Mais de cinco salários mínimos" usa o mínimo de R$ 1.743 de 2027 (9.100 / 1.743 = 5,2).
+- Portal IN, com conteúdo da Agência Brasil (29/12/2026): https://www.portalin.com.br/business/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro/
+- Procure a matéria original na Agência Brasil (agenciabrasil.ebc.com.br, 29/12, resultado do Tesouro de novembro).
+Fatos usados: entrevista coletiva do secretário do Tesouro, Daniel Cardoso Leal, em 29/12; déficit primário do Governo Central de R$ 47 bilhões de janeiro a novembro; R$ 23,8 bi em 12 meses (0,18% do PIB); subsídios/desonerações desde março por causa do conflito no Oriente Médio; R$ 52,1 bi pagos até 27/12 (89% da dotação de R$ 58,4 bi), 93% no diesel; citações: "Se você tirar todas as medidas de contenção do preço dos combustíveis, teria, sim, um superávit primário positivo este ano" e "É necessário, em algum momento, pensar numa retirada desses subsídios ou subvenções aos combustíveis"; sem data; decisão fica para a futura equipe econômica; déficit estrutural caiu de cerca de 2% para 0,5% do PIB; meta ainda não atingida, expectativa para 2027.
 Vídeo para procurar:
-- Não há pronunciamento. Procure no canal da Câmara (TV Câmara) ou do Senado (TV Senado) imagens do plenário vazio no recesso, ou reportagem do Estadão/Metrópoles em vídeo sobre o cotão.
+- Coletiva do Tesouro Nacional de 29/12/2026 (canal do Ministério da Fazenda ou Tesouro no YouTube): cortar a fala de Daniel Leal sobre retirar os subsídios.
 Fotos:
-- Davi Alcolumbre, foto oficial (Agência Senado, senado.leg.br) -> davi-alcolumbre.jpg
-- Hugo Motta, presidente da Câmara, foto oficial (camara.leg.br) -> hugo-motta.jpg
-- Fachada do Congresso Nacional (Agência Brasil ou Agência Senado) -> congresso-nacional.jpg
+- Daniel Leal, secretário do Tesouro (gov.br/tesouro ou Agência Brasil) -> daniel-leal.jpg
+- Bomba de combustível / posto (Agência Brasil, arquivo) -> posto-diesel.jpg
 
 ==================================================
-MATÉRIA 4 - Água 8,6% mais barata? Saneago quer adiar
+MATÉRIA 4 - Congresso: verba de gabinete sobe 19%
 ==================================================
 Links:
-- Diário Goianiense (28/12/2026): https://www.diariogoianiense.com.br/noticia/saneago-quer-adiar-reducao-de-8-63-na-tarifa-de-agua-em-goias-para-2027
-Fatos usados: AGR aprovou em novembro redução de 8,6398% nas tarifas de água e esgoto da Saneago e da BRK Ambiental a partir de 1/1/2027, retirando PIS/Pasep e Cofins (fim previsto pela EC 132/2023); em 23/12 a Receita Federal e o Comitê Gestor do IBS anunciaram o adiamento dos novos tributos, e PIS/Cofins seguem em janeiro e fevereiro; a Saneago vai solicitar às agências que a nova tabela valha a partir de 1/3/2027 (ainda depende de aprovação); tarifa de referência da água de R$ 5,2282/m³ para R$ 4,7765/m³; custo mínimo fixo de R$ 142,06 para R$ 129,79.
+- Band (17/12/2026): https://www.band.com.br/politica/camara-aumenta-verba-de-gabinete-libera-airbnb-e-assento-vip-em-aviao
+- Estação da Notícia, com dados do portal iG (29/12/2026): https://estacaodanoticia.com/congresso-amplia-gastos-em-r-184-milhoes/
+- ND Mais, com dados do UOL (29/12/2026): https://ndmais.com.br/politica/auxilio-moradia-parlamentares-aumento-2027/
+- Gazeta do Povo, reajuste de fevereiro (21/02/2026): https://www.gazetadopovo.com.br/economia/camara-dos-deputados-aumenta-verba-de-gabinete/
+Fatos usados: atos das mesas (Hugo Motta e Davi Alcolumbre) em dezembro, valendo a partir de fevereiro/2027; verba de gabinete de R$ 165.806,07 para R$ 197.894,37 por mês (19,3%-19,4%); segundo o iG, acumulado de 48,6% em 2026 (base R$ 133.170,54); custo de até R$ 181 milhões entre fev e dez/2027; total das medidas R$ 184,2 milhões; auxílio-moradia deputado de R$ 4.253 para cerca de R$ 8.104,52 (IGP-M), senador de R$ 5.500 para cerca de R$ 10.480,80 (IPCA), cerca de 90%; Senado sem reajuste desde jan/2015; só 3 dos 81 senadores recebem; Câmara fala em recomposição da inflação. Salário mínimo 2027: R$ 1.743, alta de 7,5% (decreto de Lula).
+Atenção: a Gazeta do Povo de fevereiro cita a verba indo para cerca de R$ 151 mil, enquanto Band/iG citam R$ 165.806 como valor atual. Por isso o roteiro atribui o "quase 49%" ao iG.
 Vídeo para procurar:
-- Não há pronunciamento. Procure no Instagram da AGR ou da Saneago, ou reportagem da TV Anhanguera/TV Record Goiás sobre a redução da tarifa de água.
+- Não há pronunciamento. Use imagens do plenário da Câmara (TV Câmara) ou fala de Hugo Motta defendendo reajustes (InfoMoney/SBT News citam entrevista dele dizendo "Não foi um trem da alegria", sobre servidores, fevereiro/2026).
 Fotos:
-- Logo/sede da Saneago (saneago.com.br, área de imprensa) -> saneago.jpg
-- Logo da AGR (agr.go.gov.br) -> agr-goias.jpg
+- Hugo Motta, foto oficial (camara.leg.br) -> hugo-motta.jpg
+- Davi Alcolumbre, foto oficial (Agência Senado) -> davi-alcolumbre.jpg
+- Congresso Nacional (Agência Brasil ou Agência Senado) -> congresso-nacional.jpg
 
 ==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Cuba deve R$ 6,2 bilhões e Lula defende
+MATÉRIA 5 (BOMBA DO DIA) - Posse do Lula: custo só depois da festa
 ==================================================
 Links:
-- Gazeta do Povo (28/12/2026), dívida de Cuba: https://www.gazetadopovo.com.br/economia/ataque-dos-eua-a-cuba-expoe-divida-bilionaria-de-havana-com-o-brasil/
-- CNN Brasil (28/12/2026), nota do Itamaraty: https://www.cnnbrasil.com.br/politica/governo-brasileiro-diz-que-ataque-dos-eua-contra-cuba-e-flagrante-violacao-do-direito-internacional/
-- Gazeta do Povo (28/12/2026), carta de Lula à ONU: https://www.gazetadopovo.com.br/republica/lula-sobe-o-tom-e-cobra-reacao-urgente-da-onu-sobre-ataque-dos-eua-contra-cuba/
-- Metrópoles (28/12/2026): https://www.metropoles.com/brasil/lula-critica-paralisia-da-onu-e-cobra-acao-apos-ataque-dos-eua-a-cuba
-- CNN Brasil, reunião de emergência do Conselho de Segurança nesta terça (29): https://www.cnnbrasil.com.br/politica/em-apoio-a-cuba-brasil-deve-participar-de-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-nesta-terca-29/
-Fatos usados: ataque dos EUA começou por volta das 4h (Brasília) de segunda (28/12) e atingiu alvos em Havana; Trump disse ter destruído instalações militares e um estaleiro onde Cuba construiria drones de ataque; o governo cubano nega; Itamaraty: "flagrante violação do direito internacional e da Carta das Nações Unidas", e pediu o fim do bloqueio; carta de Lula ao Conselho de Segurança chama as ações de "inaceitáveis". Dívida (Gazeta do Povo, dados até novembro/2026): cerca de US$ 1,09 bilhão (R$ 6,19 bilhões, sem correção), US$ 705 milhões vencidos e não pagos, segundo maior devedor soberano inadimplente atrás da Venezuela; financiamentos do BNDES a obras como o Porto de Mariel (Odebrecht); o Fundo de Garantia à Exportação, abastecido pelo Tesouro, ressarciu o BNDES em US$ 395 milhões (cerca de R$ 2,2 bi no câmbio implícito da matéria). Cuidado: não falar em mortos nem detalhes do ataque além disso sem conferir as notícias da manhã.
+- Bnews (29/12/2026), com informações da coluna de Andreza Matais (Metrópoles): https://www.bnews.com.br/noticias/politica/governo-federal-adia-entrega-de-informacoes-sobre-gastos-para-posse-de-lula.html
+- Isso é Notícia (mesmo assunto): https://www.issoenoticia.com.br/politica-e-poder/governo-adia-entrega-de-informacoes-sobre-custo-da-posse-de-lula/936530
+- Seu Dinheiro (20/12/2026), patrocínio J&F e Amil: https://www.seudinheiro.com/2026/empresas/amil-e-jf-desembolsam-r-15-milhoes-para-patrocinar-festival-de-posse-de-lula-entenda-o-que-as-empresas-ganham-sama/
+- Money Times: https://www.moneytimes.com.br/jf-e-amil-assinam-patrocinio-de-r-15-milhoes-para-festival-da-posse-de-lula/
+Fatos usados: posse em 5/1/2027 em Brasília; pedido via LAI em 24/11 por Guilherme Kilter (Novo-PR, deputado federal eleito) e o advogado João Henrique Taborda Coimbra, sobre cachês, estrutura, publicidade e segurança; enviado em 11/12 da Presidência ao MinC; em 28/12 o MinC pediu nova prorrogação ("complexidade para elaborar a resposta"); segundo adiamento, resposta remarcada para 14/1. Festival Cultural 2027: J&F R$ 10 milhões (cota "Apresenta") e Amil R$ 5 milhões (cota "Experiência"), total R$ 15 milhões; Embratur capta e administra; edital com 13 cotas, potencial de até R$ 45 milhões; contrapartidas: nome em palco, área VIP do backstage, publicações e ações com influenciadores; dinheiro privado para hospedagem/logística dos artistas; MinC e GDF bancam a estrutura dos palcos com recursos públicos; governo destinou R$ 15 milhões do Orçamento ao MinC, que diz pretender não usar; Janja afirmou que os músicos não cobrarão cachê. Cuidado: as matérias não apontam irregularidade; o roteiro só cobra explicação.
 Vídeo para procurar:
-- Trecho da leitura/divulgação da carta de Lula ou de entrevista do chanceler Mauro Vieira sobre Cuba (CanalGov ou canal do Itamaraty, 28-29/12).
-- Imagens da reunião do Conselho de Segurança da ONU (UN Web TV, 29/12), cortar a fala do representante brasileiro.
+- Fala de Janja ou da ministra Margareth Menezes sobre o festival da posse (CanalGov ou redes oficiais, dezembro/2026): cortar o trecho sobre artistas sem cachê.
+- Se houver, vídeo de Guilherme Kilter nas redes falando do pedido de LAI.
 Fotos:
 - Lula, foto oficial (Agência Brasil ou gov.br/planalto) -> lula.jpg
-- Donald Trump, retrato oficial (whitehouse.gov) -> trump.jpg
-- Miguel Díaz-Canel, foto de agência pública (Agência Brasil, de visita oficial) -> diaz-canel.jpg
-- Porto de Mariel (Agência Brasil, arquivo) -> porto-mariel.jpg
+- Margareth Menezes, ministra da Cultura (gov.br/cultura) -> margareth-menezes.jpg
+- Guilherme Kilter (foto oficial de campanha/redes ou Câmara após a posse) -> guilherme-kilter.jpg
+- Esplanada dos Ministérios (Agência Brasil, arquivo) -> esplanada.jpg

@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 29/12/2026 (manhã)
-Matéria principal: depois do ataque dos EUA a alvos em Havana (28/12), o governo Lula condenou a ação ("flagrante violação do direito internacional", segundo o Itamaraty) e Lula cobrou a ONU por carta. Segundo a Gazeta do Povo, Cuba deve ao Brasil cerca de US$ 1,09 bilhão (R$ 6,19 bi), US$ 705 milhões já vencidos, e o fundo abastecido pelo Tesouro já cobriu US$ 395 milhões ao BNDES.
+YOUTUBE - pauta gerada em 30/12/2026 (manhã)
+Matéria principal: o Ministério da Cultura adiou pela segunda vez a resposta ao pedido via Lei de Acesso à Informação sobre o custo da posse de Lula (5/1). A resposta ficou para 14/1, depois da festa. O festival da posse tem R$ 15 milhões de patrocínio da J&F (R$ 10 mi) e da Amil (R$ 5 mi), captados pela Embratur, e a estrutura dos palcos é paga pelo MinC e pelo GDF.
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Cuba deve R$ 6 bilhões ao Brasil, e Lula corre pra defender
-2. Calote de Cuba: o dinheiro do seu imposto que não voltou
-3. EUA atacam Cuba e Lula vai à ONU. E os R$ 6 bi do BNDES?
+1. Quanto custa a posse do Lula? Governo só conta depois da festa
+2. Posse do Lula: J&F paga R$ 10 milhões e o custo segue em segredo
+3. Festa de Lula com dinheiro da J&F, e a conta fica pra depois
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,24 +14,24 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. No centro, a bandeira de Cuba rasgada ao meio com notas de real caindo por dentro do rasgo e uma etiqueta "R$ 6 BI". Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Miguel Díaz-Canel como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "CALOTE DE CUBA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, sem nenhuma pessoa, um palco de show com luzes e confete e um envelope lacrado escrito "CUSTO" com um cadeado. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "CONTA ESCONDIDA".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, dividida ao meio: metade esquerda em fundo verde e amarelo e metade direita em fundo vermelho escuro, cores saturadas. No lado esquerdo, sem nenhuma pessoa, um cofre aberto e vazio com o símbolo do real. No lado direito, sem nenhuma pessoa, um porto com contêineres e guindastes e uma seta vermelha grande saindo do cofre em direção ao porto. Nenhuma pessoa na imagem. Texto grande em branco com contorno preto no centro, escrito exatamente assim: "SEU DINHEIRO SUMIU".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores saturadas (verde, amarelo e vermelho). Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Margareth Menezes como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, um calendário com o dia 5 de janeiro circulado em verde e o dia 14 de janeiro circulado em vermelho, ligados por uma seta. Texto grande em branco com contorno preto embaixo, escrito exatamente assim: "SÓ DEPOIS DA FESTA".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul, vermelho e amarelo). Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Donald Trump como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, o mapa de Cuba estilizado com um grande ponto de interrogação vermelho e notas de dólar. Texto grande em letras amarelas grossas com contorno preto embaixo, escrito exatamente assim: "QUEM PAGA ISSO?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul escuro, amarelo e vermelho). Sem nenhuma pessoa na imagem. No centro, um palco de show na Esplanada dos Ministérios à noite, com uma maleta aberta cheia de notas de real em primeiro plano e uma etiqueta "R$ 15 MI". Um grande ponto de interrogação vermelho no canto direito. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "QUEM PAGA A FESTA?".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-Os Estados Unidos atacaram alvos em Havana e o governo Lula saiu em defesa de Cuba: o Itamaraty falou em "flagrante violação do direito internacional" e Lula cobrou o Conselho de Segurança da ONU. Só que Cuba deve ao Brasil cerca de US$ 1,09 bilhão, mais de R$ 6 bilhões, com US$ 705 milhões vencidos, e um fundo abastecido pelo Tesouro já cobriu US$ 395 milhões ao BNDES. (Fontes: Gazeta do Povo, CNN Brasil e Metrópoles.)
+Quanto vai custar a posse do Lula, marcada para 5 de janeiro? O pedido foi feito pela Lei de Acesso à Informação em novembro, e o Ministério da Cultura adiou a resposta pela segunda vez: agora só em 14 de janeiro, depois da festa. Enquanto isso, o festival da posse recebe R$ 15 milhões de patrocínio da J&F e da Amil, captados pela Embratur, e os palcos ficam por conta do MinC e do GDF. (Fontes: coluna de Andreza Matais no Metrópoles, via Bnews, e Seu Dinheiro.)
 
-Também no vídeo: as 442 faltas dos deputados da Assembleia de Goiás em 2026 (Jornal Ogoiás); a lei que cria seis secretarias no governo de Goiás e fixa teto de R$ 954 milhões por ano para cargos e gratificações (Atlas Público); os R$ 232 milhões da cota parlamentar, que agora vai pagar até Airbnb, e o cotão do Senado para inteligência artificial (Estadão/A Tarde e Metrópoles); e o pedido da Saneago para adiar a redução de 8,6% na conta de água (Diário Goianiense).
+Também no vídeo: o prazo de 31 de dezembro para 190 mil famílias goianas não perderem a Tarifa Social de energia (Jornal Opção); o orçamento de Goiás para 2027, com quase R$ 14 milhões em emendas impositivas por deputado estadual (Mais Goiás); o rombo de R$ 47 bilhões nas contas do governo federal e os R$ 52 bilhões em subsídios aos combustíveis (Agência Brasil); e o aumento de 19% na verba de gabinete dos deputados e de quase 90% no auxílio-moradia (Band, iG e UOL).
 
 Fala Bruno Braz: política sem rodeio, direto de Inhumas, Goiás. Se inscreva no canal e ative o sininho para não perder a pauta do dia.
 
 ==================================================
 HASHTAGS
 ==================================================
-#FalaBrunoBraz #Cuba #Lula #BNDES #DinheiroPúblico #Itamaraty #CotaParlamentar #Congresso #Alego #Goiás #Saneago #ContaDeÁgua #Inhumas #Política #Brasil
+#FalaBrunoBraz #PosseDoLula #Lula #Transparência #DinheiroPúblico #JF #Congresso #HugoMotta #Alego #Goiás #TarifaSocial #ContaDeLuz #Inhumas #Política #Brasil
