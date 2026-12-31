@@ -1,80 +1,76 @@
-FONTES DA PAUTA - gerada em 30/12/2026 (manhã, quarta-feira)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (a Câmara está em recesso desde a última sessão, em 17/12). Inhumas entra como serviço na matéria da Tarifa Social e como cobrança na matéria das emendas estaduais.
-Assuntos de ontem (faltas na Alego, novas secretarias de Goiás, cotão/Airbnb/IA, Saneago, Cuba) não foram repetidos. A matéria do Congresso fala de verba de gabinete e auxílio-moradia, não do cotão.
-Antes de gravar, confira: (1) se o Ministério da Cultura ou a Secom divulgou o custo da posse depois do dia 29; (2) se a Equatorial ou a Aneel prorrogou o prazo da Tarifa Social (31/12); (3) se o governador já sancionou a LOA 2027.
+FONTES DA PAUTA - gerada em 31/12/2026 (manhã, quinta-feira)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (Câmara em recesso). Inhumas entra na matéria das linhas de ônibus (aparece como ponto de embarque em itinerários da Auto Viação Goianésia) e como alerta na matéria do IPTU de Goiânia.
+Assuntos de ontem (Tarifa Social, orçamento da Alego, déficit do Tesouro, verba de gabinete, custo da posse) não foram repetidos. A Bomba de hoje é sobre o decreto novo da gasolina (31/12), não sobre o déficit.
+Antes de gravar, confira: (1) se a AGR já decidiu o pedido das 17 linhas; (2) se a Petrobras ou a ANP divulgou repasse do novo PIS/Cofins nos postos; (3) se o Mabel já sancionou o novo Código Tributário de Goiânia.
 
 ==================================================
-MATÉRIA 1 - Tarifa social: 190 mil podem perder desconto
+MATÉRIA 1 - IPTU em Goiânia: drone vai fiscalizar casa
 ==================================================
 Links:
-- Jornal Opção (21/11/2026): https://www.jornalopcao.com.br/social/tarifa-social-de-energia-190-mil-familias-em-goias-podem-perder-beneficio-28-mil-estao-em-goiania-898726/
-- Jornal Opção (31/08/2026), orientações da Equatorial: https://www.jornalopcao.com.br/ultimas-noticias/quase-200-mil-familias-em-goias-podem-perder-desconto-na-conta-de-luz-em-2027-veja-como-evitar-863542/
-Fatos usados: cerca de 190 mil famílias em Goiás podem perder a Tarifa Social, 28 mil em Goiânia; desconto de até cerca de R$ 90/mês; dados da conta precisam coincidir com CadÚnico/BPC; prazo 31/12/2026, perda a partir de 1/1/2027 (regra da Aneel); regularizar no CRAS e trocar titularidade na Equatorial (0800 062 0196). Citação de Hugo Leandro (Equatorial): "Se não atualizar até o dia 31 de dezembro, elas perderão, a partir de 1º de janeiro, esse benefício". Cuidado: a frase "muita repartição pode não abrir amanhã" é alerta genérico; o Estado decretou ponto facultativo em 31/12, mas o horário do CRAS de Inhumas não foi confirmado.
+- Jornal Opção: https://www.jornalopcao.com.br/goiania/mais-de-100-mil-contribuintes-pagam-iptu-a-mais-e-outros-300-mil-a-menos-em-goiania-diz-mabel-ao-defender-mudancas-no-codigo-tributario-908573/
+Fatos usados: PLC 40/2026 (novo Código Tributário) protocolado em 17/11, aprovado em definitivo na Câmara de Goiânia em 23/12. Mabel: "cento e poucos mil contribuintes que pagam a mais que deveriam pagar" e "outros 300 mil que pagam a menos porque ampliaram suas casas e tal e não declararam isso". Uso de IA, satélite, drones e cruzamento com cartórios e concessionárias; ajustes graduais. Críticas do vereador Lucas Kitão (Mobiliza): fim do desconto de 50% do IPTU para imóvel em construção, taxa para aprovação de projetos, ampliação do ISS. A matéria não traz data de vigência.
 Vídeo para procurar:
-- Reportagem da TV Anhanguera ou TV Record Goiás sobre a Tarifa Social (novembro/dezembro 2026), ou vídeo da Equatorial Goiás no Instagram com o passo a passo. Cortar 5 a 10s da explicação.
+- Entrevista recente do Sandro Mabel sobre o Código Tributário (Instagram da Prefeitura de Goiânia ou TV Anhanguera/Record Goiás). Cortar a fala dos "300 mil que pagam a menos".
+- Canal da Câmara de Goiânia no YouTube, sessão de 23/12/2026: momento da votação final do PLC 40/2026.
 Fotos:
-- Logo/fachada da Equatorial Goiás (área de imprensa da empresa) -> equatorial-goias.jpg
-- Fachada de um CRAS (prefeitura de Inhumas ou Goiânia, área de imprensa) -> cras.jpg
+- Sandro Mabel, foto oficial (goiania.go.gov.br, imprensa) -> sandro-mabel.jpg
+- Lucas Kitão, foto oficial (goiania.go.leg.br) -> lucas-kitao.jpg
 
 ==================================================
-MATÉRIA 2 - Orçamento de Goiás: R$ 14 milhões por deputado
+MATÉRIA 2 - Banco do Brasil: lucro cai 66,5%
 ==================================================
 Links:
-- Mais Goiás (22/12/2026): https://www.maisgoias.com.br/politica/goias-aprova-orcamento-de-r-543-bilhoes-para-2027-emendas-sao-rejeitadas/
-- Portal GO 020: https://portalgo020.com.br/2026/12/deputados-aprovam-orcamento-de-r-543-bilhoes-para-goias-em-2027.html
-- O Hoje (21/12/2026): https://ohoje.com/2026/12/21/alego-aprova-loa-bonus-da-educacao-reajuste-para-servidores-e-finaliza-ano-legislativo/
-Fatos usados: LOA 2027 (PL 19810/2026) aprovada em segunda votação na noite de 21/12; R$ 54,3 bilhões; 29 votos a favor e 1 contra (Antônio Gomide, PT); relator Wagner Camargo Neto (Solidariedade); emendas não impositivas rejeitadas na Comissão de Tributação, seguindo o líder do governo Talles Barreto (União Brasil), com justificativa de incerteza econômica (governo admite suplementações ao longo do ano); emendas impositivas mantidas, cerca de R$ 573,9 milhões, quase R$ 14 milhões para cada um dos 41 deputados. Segue para sanção.
+- O Tempo (29/12/2026): https://www.otempo.com.br/economia/2026/12/29/lula-troca-comando-do-banco-do-brasil-e-quer-reorganizacao-dos-bancos-publicos
+- Metrópoles: https://www.metropoles.com/brasil/banco-do-brasil-lula-oficializa-troca-no-comando-e-indica-rossano-maranhao
+- Gazeta do Povo: https://www.gazetadopovo.com.br/economia/lula-indica-rossano-maranhao-para-presidir-banco-do-brasil/
+Fatos usados: Lula comunicou a troca a Tarciana Medeiros em reunião na segunda (28/12); Rossano Maranhão (presidiu o BB de 2004 a 2006) assume. Lucro líquido ajustado do 3º tri/2026 caiu 66,5%, para R$ 1,3 bi, por perdas com crédito, sobretudo no agro. Lula quer atuação mais conjunta dos 5 bancos federais (BB, Caixa, BNDES, BNB, Basa); mudanças devem chegar à Caixa. Auxiliares dizem que a escolha foi "operacional", sem indicação política.
 Vídeo para procurar:
-- Canal da Alego no YouTube (TV Alego), sessão de 21/12/2026: cortar o momento da votação/anúncio do resultado da LOA.
+- Divulgação de resultado do BB do 3º trimestre de 2026 (canal de RI do Banco do Brasil no YouTube): cortar o trecho em que a diretoria comenta a inadimplência no agro.
 Fotos:
-- Plenário da Assembleia Legislativa de Goiás (portal.al.go.leg.br, imprensa) -> alego-plenario.jpg
-- Talles Barreto, foto oficial (portal.al.go.leg.br) -> talles-barreto.jpg
-- Antônio Gomide, foto oficial (portal.al.go.leg.br) -> antonio-gomide.jpg
+- Rossano Maranhão (Agência Brasil ou acervo do BB) -> rossano-maranhao.jpg
+- Tarciana Medeiros (Agência Brasil) -> tarciana-medeiros.jpg
+- Lula (Agência Brasil / Ricardo Stuckert, Planalto) -> lula.jpg
 
 ==================================================
-MATÉRIA 3 - Governo no vermelho: R$ 47 bilhões
+MATÉRIA 3 - Goiás pode perder 17 linhas de ônibus
 ==================================================
 Links:
-- Portal IN, com conteúdo da Agência Brasil (29/12/2026): https://www.portalin.com.br/business/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro/
-- Procure a matéria original na Agência Brasil (agenciabrasil.ebc.com.br, 29/12, resultado do Tesouro de novembro).
-Fatos usados: entrevista coletiva do secretário do Tesouro, Daniel Cardoso Leal, em 29/12; déficit primário do Governo Central de R$ 47 bilhões de janeiro a novembro; R$ 23,8 bi em 12 meses (0,18% do PIB); subsídios/desonerações desde março por causa do conflito no Oriente Médio; R$ 52,1 bi pagos até 27/12 (89% da dotação de R$ 58,4 bi), 93% no diesel; citações: "Se você tirar todas as medidas de contenção do preço dos combustíveis, teria, sim, um superávit primário positivo este ano" e "É necessário, em algum momento, pensar numa retirada desses subsídios ou subvenções aos combustíveis"; sem data; decisão fica para a futura equipe econômica; déficit estrutural caiu de cerca de 2% para 0,5% do PIB; meta ainda não atingida, expectativa para 2027.
+- Transmissão Política (27/12/2026): https://transmissaopolitica.com.br/cidades/2026/12/27/goias-pode-perder-17-linhas-de-onibus-intermunicipais/
+- TudoIn (28/12/2026), "Pedido de empresa ameaça ônibus intermunicipais em Inhumas": https://tudoin.com.br/pedido-de-empresa-ameaca-onibus-intermunicipais-em-inhumas/ (não consegui abrir; conferir o texto antes de gravar)
+Fatos usados: Auto Viação Goianésia pediu à AGR renúncia de 17 linhas (16 convencionais e 1 semiurbana), cerca de 77% das 22 linhas da empresa; processo 2026-4356, em atualização da AGR de 23/12. 18 municípios nas extremidades, 448.341 habitantes, 9 com menos de 10 mil. Inclui Trindade, Goianésia, Jaraguá, Pirenópolis, Itapuranga, Ceres, Anicuns, Crixás, Barro Alto, Aruanã, Nazário, Vila Propício, Americano do Brasil, Novo Brasil, Avelinópolis, Morro Agudo de Goiás, Córrego do Ouro e Adelândia. Inhumas aparece como ponto de embarque em itinerários (a matéria não confirma linha com ponta em Inhumas). Em outros pedidos a empresa alegou baixa procura, prejuízo e transporte irregular. Pedido ainda sem decisão.
 Vídeo para procurar:
-- Coletiva do Tesouro Nacional de 29/12/2026 (canal do Ministério da Fazenda ou Tesouro no YouTube): cortar a fala de Daniel Leal sobre retirar os subsídios.
+- Reportagem de TV goiana sobre linhas intermunicipais suspensas pela AGR em 2026. Cortar imagens de rodoviária / passageiros esperando.
 Fotos:
-- Daniel Leal, secretário do Tesouro (gov.br/tesouro ou Agência Brasil) -> daniel-leal.jpg
-- Bomba de combustível / posto (Agência Brasil, arquivo) -> posto-diesel.jpg
+- Rodoviária de Inhumas (gravar você mesmo, é o melhor) -> rodoviaria-inhumas.jpg
+- Logo/fachada da AGR (goias.gov.br/agr) -> agr.jpg
 
 ==================================================
-MATÉRIA 4 - Congresso: verba de gabinete sobe 19%
+MATÉRIA 4 - Netflix e YouTube: cobrança de até 3%
 ==================================================
 Links:
-- Band (17/12/2026): https://www.band.com.br/politica/camara-aumenta-verba-de-gabinete-libera-airbnb-e-assento-vip-em-aviao
-- Estação da Notícia, com dados do portal iG (29/12/2026): https://estacaodanoticia.com/congresso-amplia-gastos-em-r-184-milhoes/
-- ND Mais, com dados do UOL (29/12/2026): https://ndmais.com.br/politica/auxilio-moradia-parlamentares-aumento-2027/
-- Gazeta do Povo, reajuste de fevereiro (21/02/2026): https://www.gazetadopovo.com.br/economia/camara-dos-deputados-aumenta-verba-de-gabinete/
-Fatos usados: atos das mesas (Hugo Motta e Davi Alcolumbre) em dezembro, valendo a partir de fevereiro/2027; verba de gabinete de R$ 165.806,07 para R$ 197.894,37 por mês (19,3%-19,4%); segundo o iG, acumulado de 48,6% em 2026 (base R$ 133.170,54); custo de até R$ 181 milhões entre fev e dez/2027; total das medidas R$ 184,2 milhões; auxílio-moradia deputado de R$ 4.253 para cerca de R$ 8.104,52 (IGP-M), senador de R$ 5.500 para cerca de R$ 10.480,80 (IPCA), cerca de 90%; Senado sem reajuste desde jan/2015; só 3 dos 81 senadores recebem; Câmara fala em recomposição da inflação. Salário mínimo 2027: R$ 1.743, alta de 7,5% (decreto de Lula).
-Atenção: a Gazeta do Povo de fevereiro cita a verba indo para cerca de R$ 151 mil, enquanto Band/iG citam R$ 165.806 como valor atual. Por isso o roteiro atribui o "quase 49%" ao iG.
+- CNN Brasil: https://www.cnnbrasil.com.br/politica/lula-sanciona-lei-do-streaming-com-vetos-a-cota-nacional-e-a-deducao-para-formacao-profissional/
+- Diário do Grande ABC (30/12/2026): https://dgabc.com.br/Noticia/4377164/nova-lei-sancionada-por-lula-tributa-netflix-youtube-e-tiktok-no-brasil
+- Real News: https://realnews.com.br/lula-lei-streaming-condecine-vetos/
+Fatos usados: Lei 15.616/2026, sancionada em 29/12 com vetos. Condecine sobre receita bruta no Brasil (inclui publicidade): até 3% para streaming de catálogo (Netflix, Prime Video), até 0,8% para plataformas de compartilhamento (YouTube, TikTok); isenção abaixo de R$ 4,8 mi/ano; abatimento de até 60% para quem licenciar obra brasileira independente. Simulação da Ancine: R$ 2,29 bi/ano com 3% cheio, cerca de R$ 1,39 bi com teto de 0,8% para compartilhamento. Destino: Fundo Setorial do Audiovisual. Cota nacional de 2% subindo até 10%. Vale um ano após a publicação. A lei não fixa aumento de assinatura.
 Vídeo para procurar:
-- Não há pronunciamento. Use imagens do plenário da Câmara (TV Câmara) ou fala de Hugo Motta defendendo reajustes (InfoMoney/SBT News citam entrevista dele dizendo "Não foi um trem da alegria", sobre servidores, fevereiro/2026).
+- TV Senado, votação do PL do streaming em 9/12/2026: cortar o anúncio do resultado.
 Fotos:
-- Hugo Motta, foto oficial (camara.leg.br) -> hugo-motta.jpg
-- Davi Alcolumbre, foto oficial (Agência Senado) -> davi-alcolumbre.jpg
-- Congresso Nacional (Agência Brasil ou Agência Senado) -> congresso-nacional.jpg
+- Lula (Agência Brasil) -> lula.jpg
+- Senador Nelsinho Trad, relator/autor citado (Agência Senado) -> nelsinho-trad.jpg
+- Logos não são pessoas: use ícones genéricos de "streaming" em vez de logos de marcas.
 
 ==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Posse do Lula: custo só depois da festa
+MATÉRIA 5 (BOMBA DO DIA) - Gasolina: imposto volta amanhã, R$ 0,10 por litro
 ==================================================
 Links:
-- Bnews (29/12/2026), com informações da coluna de Andreza Matais (Metrópoles): https://www.bnews.com.br/noticias/politica/governo-federal-adia-entrega-de-informacoes-sobre-gastos-para-posse-de-lula.html
-- Isso é Notícia (mesmo assunto): https://www.issoenoticia.com.br/politica-e-poder/governo-adia-entrega-de-informacoes-sobre-custo-da-posse-de-lula/936530
-- Seu Dinheiro (20/12/2026), patrocínio J&F e Amil: https://www.seudinheiro.com/2026/empresas/amil-e-jf-desembolsam-r-15-milhoes-para-patrocinar-festival-de-posse-de-lula-entenda-o-que-as-empresas-ganham-sama/
-- Money Times: https://www.moneytimes.com.br/jf-e-amil-assinam-patrocinio-de-r-15-milhoes-para-festival-da-posse-de-lula/
-Fatos usados: posse em 5/1/2027 em Brasília; pedido via LAI em 24/11 por Guilherme Kilter (Novo-PR, deputado federal eleito) e o advogado João Henrique Taborda Coimbra, sobre cachês, estrutura, publicidade e segurança; enviado em 11/12 da Presidência ao MinC; em 28/12 o MinC pediu nova prorrogação ("complexidade para elaborar a resposta"); segundo adiamento, resposta remarcada para 14/1. Festival Cultural 2027: J&F R$ 10 milhões (cota "Apresenta") e Amil R$ 5 milhões (cota "Experiência"), total R$ 15 milhões; Embratur capta e administra; edital com 13 cotas, potencial de até R$ 45 milhões; contrapartidas: nome em palco, área VIP do backstage, publicações e ações com influenciadores; dinheiro privado para hospedagem/logística dos artistas; MinC e GDF bancam a estrutura dos palcos com recursos públicos; governo destinou R$ 15 milhões do Orçamento ao MinC, que diz pretender não usar; Janja afirmou que os músicos não cobrarão cachê. Cuidado: as matérias não apontam irregularidade; o roteiro só cobra explicação.
+- Atlas Público (31/12/2026), Decreto 13.226: https://atlaspublico.com.br/noticias/decreto-fixa-pis-pasep-e-cofins-sobre-gasolina-em-rs-17-81-116350
+- Agora RN (30/12/2026): https://agorarn.com.br/economia/gasolina-pode-subir-1-janeiro-2027/
+- BNews RN: https://www.bnewsrn.com.br/noticias/geral/gasolina-pode-ficar-mais-cara-a-partir-de-janeiro-com-retomada-de-imposto-federal.html
+- Exame (ICMS 2027): https://exame.com/economia/estados-aprovam-aumento-do-icms-sobre-gasolina-diesel-e-gas-de-cozinha-a-partir-de-2027/
+Fatos usados: Decreto 13.226, assinado em 30/12 e publicado no DOU de 31/12: PIS/Pasep R$ 17,81/m³ e Cofins R$ 82,21/m³ sobre gasolina de 1 a 31/1/2027, total de R$ 0,10 por litro (conta: 100,02 / 1000); Cide segue zerada até 31/1. Repasse estimado na bomba: cerca de R$ 0,07/l (Agora RN/BNews). Durigan: "Não fico confortável com esse nível de subsídio e acho que, em algum momento, tem que ter a redução gradativa"; custo dos subsídios estimado por ele em cerca de R$ 60 bi em 2026. ICMS (Confaz, convênios 127 e 128/2026) a partir de 1/2/2027: gasolina R$ 1,57 -> R$ 1,64/l; diesel R$ 1,17 -> R$ 1,30/l; GLP R$ 1,47 -> R$ 1,54/kg (cerca de R$ 0,91 a mais no botijão de 13 kg).
 Vídeo para procurar:
-- Fala de Janja ou da ministra Margareth Menezes sobre o festival da posse (CanalGov ou redes oficiais, dezembro/2026): cortar o trecho sobre artistas sem cachê.
-- Se houver, vídeo de Guilherme Kilter nas redes falando do pedido de LAI.
+- Entrevista de Dario Durigan sobre subsídio aos combustíveis (canal do Ministério da Fazenda ou GloboNews, por volta de 17/12/2026): cortar a frase "não fico confortável com esse nível de subsídio".
+- Imagens de bomba de combustível: gravar num posto de Inhumas mostrando o preço de hoje (bom gancho pra comparar depois).
 Fotos:
-- Lula, foto oficial (Agência Brasil ou gov.br/planalto) -> lula.jpg
-- Margareth Menezes, ministra da Cultura (gov.br/cultura) -> margareth-menezes.jpg
-- Guilherme Kilter (foto oficial de campanha/redes ou Câmara após a posse) -> guilherme-kilter.jpg
-- Esplanada dos Ministérios (Agência Brasil, arquivo) -> esplanada.jpg
+- Dario Durigan (Agência Brasil / Ministério da Fazenda) -> dario-durigan.jpg
+- Lula (Agência Brasil) -> lula.jpg

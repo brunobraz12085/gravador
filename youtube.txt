@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 30/12/2026 (manhã)
-Matéria principal: o Ministério da Cultura adiou pela segunda vez a resposta ao pedido via Lei de Acesso à Informação sobre o custo da posse de Lula (5/1). A resposta ficou para 14/1, depois da festa. O festival da posse tem R$ 15 milhões de patrocínio da J&F (R$ 10 mi) e da Amil (R$ 5 mi), captados pela Embratur, e a estrutura dos palcos é paga pelo MinC e pelo GDF.
+YOUTUBE - pauta gerada em 31/12/2026 (manhã)
+Matéria principal: o Decreto 13.226, publicado no Diário Oficial de 31/12, volta a cobrar PIS e Cofins sobre a gasolina a partir de 1º de janeiro: R$ 0,10 por litro, com repasse estimado de R$ 0,07 na bomba. Em 1º de fevereiro, o ICMS dos estados também sobe (gasolina, diesel e gás de cozinha).
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Quanto custa a posse do Lula? Governo só conta depois da festa
-2. Posse do Lula: J&F paga R$ 10 milhões e o custo segue em segredo
-3. Festa de Lula com dinheiro da J&F, e a conta fica pra depois
+1. Gasolina mais cara AMANHÃ: Lula volta com imposto no Ano Novo
+2. Decreto saiu hoje: gasolina sobe em janeiro e de novo em fevereiro
+3. O presente de Ano Novo do governo chega na bomba de gasolina
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,24 +14,24 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, sem nenhuma pessoa, um palco de show com luzes e confete e um envelope lacrado escrito "CUSTO" com um cadeado. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "CONTA ESCONDIDA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, sem nenhuma pessoa, uma bomba de gasolina com o visor de preço subindo e uma seta vermelha grossa apontando para cima, com fogos de Ano Novo ao fundo. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "SOBE AMANHÃ".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores saturadas (verde, amarelo e vermelho). Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Margareth Menezes como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, um calendário com o dia 5 de janeiro circulado em verde e o dia 14 de janeiro circulado em vermelho, ligados por uma seta. Texto grande em branco com contorno preto embaixo, escrito exatamente assim: "SÓ DEPOIS DA FESTA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores saturadas (verde, amarelo e vermelho). Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Dario Durigan como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, um bico de bomba de combustível pingando moedas de real. Texto grande em branco com contorno preto embaixo, escrito exatamente assim: "IMPOSTO DE VOLTA".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul escuro, amarelo e vermelho). Sem nenhuma pessoa na imagem. No centro, um palco de show na Esplanada dos Ministérios à noite, com uma maleta aberta cheia de notas de real em primeiro plano e uma etiqueta "R$ 15 MI". Um grande ponto de interrogação vermelho no canto direito. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "QUEM PAGA A FESTA?".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul escuro, amarelo e vermelho). Sem nenhuma pessoa na imagem. No centro, um laço de presente de Ano Novo amarrado em volta de uma bomba de gasolina, com uma etiqueta de presente escrita "R$ 0,10" e um calendário com 1º de janeiro circulado em vermelho. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "PRESENTE DE GREGO".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-Quanto vai custar a posse do Lula, marcada para 5 de janeiro? O pedido foi feito pela Lei de Acesso à Informação em novembro, e o Ministério da Cultura adiou a resposta pela segunda vez: agora só em 14 de janeiro, depois da festa. Enquanto isso, o festival da posse recebe R$ 15 milhões de patrocínio da J&F e da Amil, captados pela Embratur, e os palcos ficam por conta do MinC e do GDF. (Fontes: coluna de Andreza Matais no Metrópoles, via Bnews, e Seu Dinheiro.)
+A gasolina vai ficar mais cara já no primeiro dia de 2027. O Decreto 13.226, publicado no Diário Oficial de 31 de dezembro, volta a cobrar PIS e Cofins: R$ 0,10 por litro, com repasse estimado de R$ 0,07 na bomba. E em 1º de fevereiro sobe o ICMS dos estados sobre gasolina, diesel e gás de cozinha. (Fontes: Diário Oficial via Atlas Público, Agora RN e Exame.)
 
-Também no vídeo: o prazo de 31 de dezembro para 190 mil famílias goianas não perderem a Tarifa Social de energia (Jornal Opção); o orçamento de Goiás para 2027, com quase R$ 14 milhões em emendas impositivas por deputado estadual (Mais Goiás); o rombo de R$ 47 bilhões nas contas do governo federal e os R$ 52 bilhões em subsídios aos combustíveis (Agência Brasil); e o aumento de 19% na verba de gabinete dos deputados e de quase 90% no auxílio-moradia (Band, iG e UOL).
+Também no vídeo: o novo Código Tributário de Goiânia e a fiscalização do IPTU por drone e satélite (Jornal Opção); a troca no comando do Banco do Brasil depois da queda de 66,5% no lucro (O Tempo e Metrópoles); o pedido para acabar com 17 linhas de ônibus intermunicipais em Goiás (Transmissão Política e TudoIn); e a nova lei que cobra até 3% de plataformas como Netflix, YouTube e TikTok (CNN Brasil e Diário do Grande ABC).
 
 Fala Bruno Braz: política sem rodeio, direto de Inhumas, Goiás. Se inscreva no canal e ative o sininho para não perder a pauta do dia.
 
 ==================================================
 HASHTAGS
 ==================================================
-#FalaBrunoBraz #PosseDoLula #Lula #Transparência #DinheiroPúblico #JF #Congresso #HugoMotta #Alego #Goiás #TarifaSocial #ContaDeLuz #Inhumas #Política #Brasil
+#FalaBrunoBraz #Gasolina #Combustível #Imposto #Lula #ICMS #AnoNovo #BancoDoBrasil #Streaming #Netflix #IPTU #Goiânia #Goiás #Inhumas #Política
