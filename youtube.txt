@@ -1,12 +1,12 @@
-YOUTUBE - pauta gerada em 31/12/2026 (manhã)
-Matéria principal: o Decreto 13.226, publicado no Diário Oficial de 31/12, volta a cobrar PIS e Cofins sobre a gasolina a partir de 1º de janeiro: R$ 0,10 por litro, com repasse estimado de R$ 0,07 na bomba. Em 1º de fevereiro, o ICMS dos estados também sobe (gasolina, diesel e gás de cozinha).
+YOUTUBE - pauta gerada em 01/01/2027 (manhã)
+Matéria principal: Lula nomeou Marco Aurélio de Carvalho, advogado do filho dele, Fábio Luís (Lulinha), em inquéritos no STF, para o Ministério da Justiça do quarto mandato (confirmado em 30/12; posse em 5/1).
 
 ==================================================
 TÍTULOS (escolha 1)
 ==================================================
-1. Gasolina mais cara AMANHÃ: Lula volta com imposto no Ano Novo
-2. Decreto saiu hoje: gasolina sobe em janeiro e de novo em fevereiro
-3. O presente de Ano Novo do governo chega na bomba de gasolina
+1. Lula escolhe o ADVOGADO DO FILHO para ministro da Justiça
+2. O advogado do Lulinha virou ministro da Justiça. E agora?
+3. Lula põe o advogado do Lulinha no comando da Justiça
 
 ==================================================
 PROMPTS DE THUMBNAIL (Gemini / Nano Banana)
@@ -14,24 +14,24 @@ Anexe as fotos oficiais indicadas antes de colar o prompt.
 ==================================================
 
 PROMPT 1
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, sem nenhuma pessoa, uma bomba de gasolina com o visor de preço subindo e uma seta vermelha grossa apontando para cima, com fogos de Ano Novo ao fundo. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "SOBE AMANHÃ".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política brasileira, cores fortes (vermelho, amarelo e preto), alto contraste. Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Marco Aurélio de Carvalho como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, uma balança da Justiça dourada pendendo para um lado. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "ADVOGADO DO FILHO".
 
 PROMPT 2
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores saturadas (verde, amarelo e vermelho). Use a foto anexada de Lula como rosto recortado no lado esquerdo e a foto anexada de Dario Durigan como rosto recortado no lado direito, cada um com contorno branco grosso, bem separados, claramente como montagem ilustrativa e não como uma cena real. No centro, entre os dois, um bico de bomba de combustível pingando moedas de real. Texto grande em branco com contorno preto embaixo, escrito exatamente assim: "IMPOSTO DE VOLTA".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores saturadas (azul escuro, branco e vermelho). Use a foto anexada de Marco Aurélio de Carvalho como rosto recortado grande no lado direito, com contorno branco grosso, claramente como montagem ilustrativa. No lado esquerdo, sem nenhuma pessoa, um martelo de juiz sobre uma pasta de processo com a etiqueta "INQUÉRITO" e um selo vermelho de ponto de interrogação. Texto grande em branco com contorno preto embaixo, escrito exatamente assim: "MINISTRO DA JUSTIÇA?".
 
 PROMPT 3
-Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (azul escuro, amarelo e vermelho). Sem nenhuma pessoa na imagem. No centro, um laço de presente de Ano Novo amarrado em volta de uma bomba de gasolina, com uma etiqueta de presente escrita "R$ 0,10" e um calendário com 1º de janeiro circulado em vermelho. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "PRESENTE DE GREGO".
+Crie uma thumbnail de YouTube 16:9 no estilo capa de canal de política, cores fortes (verde, amarelo e vermelho). Use a foto anexada de Lula como rosto recortado no lado esquerdo, com contorno branco grosso, claramente como montagem ilustrativa e não como uma cena real. No lado direito, sem nenhuma pessoa, a fachada do prédio do Ministério da Justiça em Brasília com uma grande placa de "RESERVADO" na porta e uma seta vermelha apontando para ela. Texto grande em letras amarelas grossas com contorno preto no topo, escrito exatamente assim: "COISA DE FAMÍLIA".
 
 ==================================================
 DESCRIÇÃO DO VÍDEO
 ==================================================
-A gasolina vai ficar mais cara já no primeiro dia de 2027. O Decreto 13.226, publicado no Diário Oficial de 31 de dezembro, volta a cobrar PIS e Cofins: R$ 0,10 por litro, com repasse estimado de R$ 0,07 na bomba. E em 1º de fevereiro sobe o ICMS dos estados sobre gasolina, diesel e gás de cozinha. (Fontes: Diário Oficial via Atlas Público, Agora RN e Exame.)
+O novo ministro da Justiça do Lula é Marco Aurélio de Carvalho, fundador do grupo Prerrogativas e advogado do Lulinha, filho do presidente, em inquéritos no STF. A escolha foi confirmada em 30 de dezembro e levanta dúvidas sobre conflito de interesse. (Fontes: Gazeta do Povo, Estadão/Terra e JOTA.)
 
-Também no vídeo: o novo Código Tributário de Goiânia e a fiscalização do IPTU por drone e satélite (Jornal Opção); a troca no comando do Banco do Brasil depois da queda de 66,5% no lucro (O Tempo e Metrópoles); o pedido para acabar com 17 linhas de ônibus intermunicipais em Goiás (Transmissão Política e TudoIn); e a nova lei que cobra até 3% de plataformas como Netflix, YouTube e TikTok (CNN Brasil e Diário do Grande ABC).
+Também no vídeo: a MP que reduz de 43,79% para 41,68% a fatia dos prêmios das loterias, no dia da Mega da Virada (Migalhas e Metrópoles); Goiânia com a maior inflação entre as capitais em 2026, 6,29% pelo IPCA-15 (IBGE, via O Hoje); o ICMS de Goiás cobrado em cima do IBS e da CBS a partir de hoje (Jornal Opção e Migalhas); e o ministério completo do Lula 4, com 41 pastas e derrotados nas urnas (Agência Brasil).
 
 Fala Bruno Braz: política sem rodeio, direto de Inhumas, Goiás. Se inscreva no canal e ative o sininho para não perder a pauta do dia.
 
 ==================================================
 HASHTAGS
 ==================================================
-#FalaBrunoBraz #Gasolina #Combustível #Imposto #Lula #ICMS #AnoNovo #BancoDoBrasil #Streaming #Netflix #IPTU #Goiânia #Goiás #Inhumas #Política
+#FalaBrunoBraz #Lula #Lulinha #MinistérioDaJustiça #Lula4 #MegaDaVirada #Loterias #Inflação #ICMS #ReformaTributária #Goiânia #Goiás #Inhumas #Política #Brasil

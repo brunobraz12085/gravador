@@ -1,76 +1,77 @@
-FONTES DA PAUTA - gerada em 31/12/2026 (manhã, quinta-feira)
-Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (Câmara em recesso). Inhumas entra na matéria das linhas de ônibus (aparece como ponto de embarque em itinerários da Auto Viação Goianésia) e como alerta na matéria do IPTU de Goiânia.
-Assuntos de ontem (Tarifa Social, orçamento da Alego, déficit do Tesouro, verba de gabinete, custo da posse) não foram repetidos. A Bomba de hoje é sobre o decreto novo da gasolina (31/12), não sobre o déficit.
-Antes de gravar, confira: (1) se a AGR já decidiu o pedido das 17 linhas; (2) se a Petrobras ou a ANP divulgou repasse do novo PIS/Cofins nos postos; (3) se o Mabel já sancionou o novo Código Tributário de Goiânia.
+FONTES DA PAUTA - gerada em 01/01/2027 (manhã, sexta-feira)
+Obs.: não encontrei fato político novo e verificado da Prefeitura ou da Câmara de Inhumas nas últimas 48h (recesso de fim de ano). Inhumas entra como gancho nas matérias da inflação de Goiânia e do ICMS de Goiás.
+Assuntos das pautas anteriores (gasolina, IPTU de Goiânia, Banco do Brasil, ônibus, streaming, verbas e auxílio-moradia do Congresso, emendas, salário mínimo, idoso de Inhumas, custo da posse) não foram repetidos.
+Antes de gravar, confira: (1) o resultado da Mega da Virada (sorteio hoje, 1º/1, às 11h) e se a Caixa pagou pela regra antiga; (2) se a Acieg recorreu da decisão do ICMS ou se a Sefaz-GO publicou alguma norma nova; (3) se o governo ou o Marco Aurélio de Carvalho comentou a crítica de conflito de interesse e se ele já deixou formalmente a defesa do Lulinha; (4) onde fica a Polícia Federal depois da criação do Ministério da Segurança Pública (NÃO afirmar no vídeo que ele comanda a PF).
 
 ==================================================
-MATÉRIA 1 - IPTU em Goiânia: drone vai fiscalizar casa
+MATÉRIA 1 - Mega: fatia dos prêmios cai pra 41,68%
 ==================================================
 Links:
-- Jornal Opção: https://www.jornalopcao.com.br/goiania/mais-de-100-mil-contribuintes-pagam-iptu-a-mais-e-outros-300-mil-a-menos-em-goiania-diz-mabel-ao-defender-mudancas-no-codigo-tributario-908573/
-Fatos usados: PLC 40/2026 (novo Código Tributário) protocolado em 17/11, aprovado em definitivo na Câmara de Goiânia em 23/12. Mabel: "cento e poucos mil contribuintes que pagam a mais que deveriam pagar" e "outros 300 mil que pagam a menos porque ampliaram suas casas e tal e não declararam isso". Uso de IA, satélite, drones e cruzamento com cartórios e concessionárias; ajustes graduais. Críticas do vereador Lucas Kitão (Mobiliza): fim do desconto de 50% do IPTU para imóvel em construção, taxa para aprovação de projetos, ampliação do ISS. A matéria não traz data de vigência.
+- Migalhas (29/12/2026): https://www.migalhas.com.br/quentes/471234/entenda-como-mp-pode-reduzir-premio-da-mega-da-virada-em-r-40-milhoes
+- Metrópoles, coluna Manoela Alcântara (30/12/2026): https://www.metropoles.com/colunas/manoela-alcantara/mega-da-virada-caixa-e-agu-descartam-mudanca-nas-regras-de-premiacao
+- Portal 6 (horário do sorteio): https://portal6.com.br/2026/12/31/resultado-da-mega-da-virada-2026-numeros-so-serao-sorteados-nesta-sexta-feira-1o-as-11h/
+Fatos usados: MP 1.407, de 10/12/2026, muda a Lei 13.756/18. Fatia de prêmios (incluindo IR) cai de 43,79% para 41,68%; esporte sobe de 7,05% para 8,33%; Embratur ganha 0,83% (nova). Cálculo do Migalhas (não oficial): cerca de R$ 40,6 milhões a menos no prêmio principal se a regra nova valesse para a Virada. Ação popular extinta na 1ª instância (18/12) e pedido urgente negado no TRF-1 (24/12). Em 30/12, Caixa e AGU disseram em nota conjunta que o prêmio deste ano segue as regras vigentes em 3/11, quando as apostas abriram. MP ainda depende do Congresso.
 Vídeo para procurar:
-- Entrevista recente do Sandro Mabel sobre o Código Tributário (Instagram da Prefeitura de Goiânia ou TV Anhanguera/Record Goiás). Cortar a fala dos "300 mil que pagam a menos".
-- Canal da Câmara de Goiânia no YouTube, sessão de 23/12/2026: momento da votação final do PLC 40/2026.
+- Transmissão oficial do sorteio da Mega da Virada (canal da Caixa no YouTube, 1º/1): cortar o momento em que o prêmio é anunciado.
 Fotos:
-- Sandro Mabel, foto oficial (goiania.go.gov.br, imprensa) -> sandro-mabel.jpg
-- Lucas Kitão, foto oficial (goiania.go.leg.br) -> lucas-kitao.jpg
+- Fachada ou logotipo da Caixa / volante da Mega-Sena (Agência Brasil, banco de imagens) -> caixa-mega-sena.jpg
+- Presidente da Embratur (foto oficial, gov.br/embratur) -> presidente-embratur.jpg
 
 ==================================================
-MATÉRIA 2 - Banco do Brasil: lucro cai 66,5%
+MATÉRIA 2 - Goiânia: maior inflação das capitais, 6,29%
 ==================================================
 Links:
-- O Tempo (29/12/2026): https://www.otempo.com.br/economia/2026/12/29/lula-troca-comando-do-banco-do-brasil-e-quer-reorganizacao-dos-bancos-publicos
-- Metrópoles: https://www.metropoles.com/brasil/banco-do-brasil-lula-oficializa-troca-no-comando-e-indica-rossano-maranhao
-- Gazeta do Povo: https://www.gazetadopovo.com.br/economia/lula-indica-rossano-maranhao-para-presidir-banco-do-brasil/
-Fatos usados: Lula comunicou a troca a Tarciana Medeiros em reunião na segunda (28/12); Rossano Maranhão (presidiu o BB de 2004 a 2006) assume. Lucro líquido ajustado do 3º tri/2026 caiu 66,5%, para R$ 1,3 bi, por perdas com crédito, sobretudo no agro. Lula quer atuação mais conjunta dos 5 bancos federais (BB, Caixa, BNDES, BNB, Basa); mudanças devem chegar à Caixa. Auxiliares dizem que a escolha foi "operacional", sem indicação política.
+- O Hoje (25/12/2026): https://ohoje.com/2026/12/25/goiania-fecha-2026-com-a-maior-inflacao-do-pais-aponta-ibge/
+- CBN Goiânia: https://www.cbngoiania.com.br/cbn-goiania/goiania-lidera-a-inflac-o-no-pais-em-2026-com-alta-de-6-29-1.3495032 (não consegui abrir; conferir)
+Fatos usados: IPCA-15 de dezembro (IBGE). Goiânia: 1,14% no mês e 6,29% no ano, maior entre as áreas pesquisadas. Brasil: 0,67% no mês e 5,08% no ano. Maior alta para um dezembro na série de Goiânia. Destaques: cebola 18,49%, etanol 13,21%, tomate 10,65%, gasolina 5,32%, carnes 2,87%.
+Atenção: é a PRÉVIA (IPCA-15). O IPCA oficial de dezembro sai em janeiro.
 Vídeo para procurar:
-- Divulgação de resultado do BB do 3º trimestre de 2026 (canal de RI do Banco do Brasil no YouTube): cortar o trecho em que a diretoria comenta a inadimplência no agro.
+- Reportagem da TV Anhanguera ou Record Goiás sobre preço da cebola e do tomate na Ceasa-GO: cortar imagens da feira.
 Fotos:
-- Rossano Maranhão (Agência Brasil ou acervo do BB) -> rossano-maranhao.jpg
-- Tarciana Medeiros (Agência Brasil) -> tarciana-medeiros.jpg
+- Imagens da Ceasa-GO ou de supermercado (Agência Cora / goias.gov.br) -> ceasa-goias.jpg
+
+==================================================
+MATÉRIA 3 - Goiás: imposto sobre imposto a partir de hoje
+==================================================
+Links:
+- Jornal Opção (17/12/2026): https://www.jornalopcao.com.br/ultimas-noticias/reforma-tributaria-acieg-projeta-aumento-de-6-na-carga-do-icms-em-goias-e-preve-alta-nos-precos-de-produtos-e-servicos-906006/
+- Migalhas (17/12/2026): https://www.migalhas.com.br/quentes/470791/juiz-nega-excluir-ibs-e-cbs-da-base-de-calculo-do-icms
+- JOTA (23/12/2026): https://www.jota.info/coberturas-especiais/pulso-da-reforma/juiz-mantem-ibs-e-cbs-na-base-de-calculo-do-icms-em-goias
+Fatos usados: Goiás inclui IBS e CBS na base de cálculo do ICMS a partir de 1º/1/2027. Acieg estima cerca de 6% a mais sobre a carga atual de ICMS (não são 6 pontos percentuais). Alexandre Limiro (Câmara Temática da Reforma Tributária da Acieg): "Com certeza vai ser repassado ao consumidor final". Juiz Vinícius Caldas da Gama e Abreu (2ª Vara da Fazenda Pública Estadual de Goiânia) negou liminar no mandado de segurança coletivo 985843-27.2026.8.09.0051. PGE-GO estima perda de R$ 851 milhões se a Acieg vencer. Acieg avalia recorrer.
+Vídeo para procurar:
+- Entrevista da Acieg sobre o tema (Instagram da Acieg ou TV Anhanguera/Jornal Opção): cortar a fala do repasse ao consumidor.
+Fotos:
+- Daniel Vilela, governador (foto oficial, goias.gov.br) -> daniel-vilela.jpg
+- Logotipo/sede da Acieg (acieg.com.br) -> acieg.jpg
+
+==================================================
+MATÉRIA 4 - Lula 4: 41 ministérios e derrotado vira ministro
+==================================================
+Links:
+- Agência Brasil (30-31/12/2026): https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa
+- Reprodução com a lista completa: https://mercadoeconsumo.com.br/31/12/2026/noticias/lula-anuncia-mais-21-nomes-para-compor-ministerio-veja-lista-completa/
+Fatos usados: Lula anunciou 21 nomes na quarta (30/12) e fechou os 41 ministérios; posse em 5/1. João Campos (PSB), derrotado ao governo de Pernambuco, vai para Ciência e Tecnologia. Paulo Pimenta (PT), derrotado ao Senado no RS, vai para a Previdência. Centrão: PP (Aguinaldo Ribeiro, Cláudio Cajado), União (Pedro Lucas Fernandes, Moses Rodrigues), Republicanos (Murilo Galdino, Anderson Pomini), PSD (Domingos Neto), MDB (Renan Filho, Jáder Filho). Marina Silva fora; Jorge Viana no Meio Ambiente.
+Vídeo para procurar:
+- Anúncio dos ministros (canal do Planalto / CanalGov, 30/12): cortar o trecho com os nomes de João Campos e Paulo Pimenta.
+Fotos:
 - Lula (Agência Brasil / Ricardo Stuckert, Planalto) -> lula.jpg
+- João Campos (Agência Brasil ou Prefeitura do Recife) -> joao-campos.jpg
+- Paulo Pimenta (Câmara dos Deputados, foto oficial) -> paulo-pimenta.jpg
 
 ==================================================
-MATÉRIA 3 - Goiás pode perder 17 linhas de ônibus
+MATÉRIA 5 (BOMBA) - Ministro da Justiça: o advogado do Lulinha
 ==================================================
 Links:
-- Transmissão Política (27/12/2026): https://transmissaopolitica.com.br/cidades/2026/12/27/goias-pode-perder-17-linhas-de-onibus-intermunicipais/
-- TudoIn (28/12/2026), "Pedido de empresa ameaça ônibus intermunicipais em Inhumas": https://tudoin.com.br/pedido-de-empresa-ameaca-onibus-intermunicipais-em-inhumas/ (não consegui abrir; conferir o texto antes de gravar)
-Fatos usados: Auto Viação Goianésia pediu à AGR renúncia de 17 linhas (16 convencionais e 1 semiurbana), cerca de 77% das 22 linhas da empresa; processo 2026-4356, em atualização da AGR de 23/12. 18 municípios nas extremidades, 448.341 habitantes, 9 com menos de 10 mil. Inclui Trindade, Goianésia, Jaraguá, Pirenópolis, Itapuranga, Ceres, Anicuns, Crixás, Barro Alto, Aruanã, Nazário, Vila Propício, Americano do Brasil, Novo Brasil, Avelinópolis, Morro Agudo de Goiás, Córrego do Ouro e Adelândia. Inhumas aparece como ponto de embarque em itinerários (a matéria não confirma linha com ponta em Inhumas). Em outros pedidos a empresa alegou baixa procura, prejuízo e transporte irregular. Pedido ainda sem decisão.
+- Gazeta do Povo (31/12/2026): https://www.gazetadopovo.com.br/republica/lula-nomeia-advogado-do-proprio-filho-para-chefiar-o-ministerio-da-justica/
+- Terra / Estadão-Broadcast (23/12/2026): https://www.terra.com.br/noticias/brasil/politica/advogado-de-lulinha-sera-ministro-da-justica-no-governo-lula-4,32482d7f4b4b518a06fa1e12e72395ed5m0jv7dp.html
+- JOTA (29/12/2026): https://www.jota.info/executivo/saiba-quem-e-marco-aurelio-de-carvalho-escolhido-por-lula-para-o-ministerio-da-justica
+- NSC Total: https://www.nsctotal.com.br/politica/marco-aurelio-de-carvalho-advogado-de-lulinha-vai-ser-ministro-da-justica-no-governo-lula
+Fatos usados: Lula confirmou a nomeação em 30/12. Carvalho fundou o grupo Prerrogativas, coordenou a campanha de Lula em SP e é advogado de Fábio Luís (Lulinha) em inquéritos no STF; um deles apura suspeita de influência para favorecer empresa de cannabis medicinal no Ministério da Saúde; relator André Mendonça prorrogou diligências por 60 dias (Gazeta do Povo). Segundo o Estadão, a pasta perde funções para o novo Ministério da Segurança Pública (Alckmin) e fica com reforma do Judiciário e Abin; ele terá de deixar o escritório. JOTA: missão de cuidar da relação com o STF e da reforma do Judiciário. Carta de cerca de 70 juristas em apoio a ele.
+Cuidado: Lulinha não foi denunciado nem condenado. Não dizer que o ministro comanda a PF.
 Vídeo para procurar:
-- Reportagem de TV goiana sobre linhas intermunicipais suspensas pela AGR em 2026. Cortar imagens de rodoviária / passageiros esperando.
+- Anúncio do ministério no Planalto (30/12) com o nome de Marco Aurélio de Carvalho.
+- Alguma entrevista recente de Marco Aurélio de Carvalho (GloboNews, CNN Brasil ou canal do Prerrogativas): cortar ele se apresentando ou falando da reforma do Judiciário.
 Fotos:
-- Rodoviária de Inhumas (gravar você mesmo, é o melhor) -> rodoviaria-inhumas.jpg
-- Logo/fachada da AGR (goias.gov.br/agr) -> agr.jpg
-
-==================================================
-MATÉRIA 4 - Netflix e YouTube: cobrança de até 3%
-==================================================
-Links:
-- CNN Brasil: https://www.cnnbrasil.com.br/politica/lula-sanciona-lei-do-streaming-com-vetos-a-cota-nacional-e-a-deducao-para-formacao-profissional/
-- Diário do Grande ABC (30/12/2026): https://dgabc.com.br/Noticia/4377164/nova-lei-sancionada-por-lula-tributa-netflix-youtube-e-tiktok-no-brasil
-- Real News: https://realnews.com.br/lula-lei-streaming-condecine-vetos/
-Fatos usados: Lei 15.616/2026, sancionada em 29/12 com vetos. Condecine sobre receita bruta no Brasil (inclui publicidade): até 3% para streaming de catálogo (Netflix, Prime Video), até 0,8% para plataformas de compartilhamento (YouTube, TikTok); isenção abaixo de R$ 4,8 mi/ano; abatimento de até 60% para quem licenciar obra brasileira independente. Simulação da Ancine: R$ 2,29 bi/ano com 3% cheio, cerca de R$ 1,39 bi com teto de 0,8% para compartilhamento. Destino: Fundo Setorial do Audiovisual. Cota nacional de 2% subindo até 10%. Vale um ano após a publicação. A lei não fixa aumento de assinatura.
-Vídeo para procurar:
-- TV Senado, votação do PL do streaming em 9/12/2026: cortar o anúncio do resultado.
-Fotos:
-- Lula (Agência Brasil) -> lula.jpg
-- Senador Nelsinho Trad, relator/autor citado (Agência Senado) -> nelsinho-trad.jpg
-- Logos não são pessoas: use ícones genéricos de "streaming" em vez de logos de marcas.
-
-==================================================
-MATÉRIA 5 (BOMBA DO DIA) - Gasolina: imposto volta amanhã, R$ 0,10 por litro
-==================================================
-Links:
-- Atlas Público (31/12/2026), Decreto 13.226: https://atlaspublico.com.br/noticias/decreto-fixa-pis-pasep-e-cofins-sobre-gasolina-em-rs-17-81-116350
-- Agora RN (30/12/2026): https://agorarn.com.br/economia/gasolina-pode-subir-1-janeiro-2027/
-- BNews RN: https://www.bnewsrn.com.br/noticias/geral/gasolina-pode-ficar-mais-cara-a-partir-de-janeiro-com-retomada-de-imposto-federal.html
-- Exame (ICMS 2027): https://exame.com/economia/estados-aprovam-aumento-do-icms-sobre-gasolina-diesel-e-gas-de-cozinha-a-partir-de-2027/
-Fatos usados: Decreto 13.226, assinado em 30/12 e publicado no DOU de 31/12: PIS/Pasep R$ 17,81/m³ e Cofins R$ 82,21/m³ sobre gasolina de 1 a 31/1/2027, total de R$ 0,10 por litro (conta: 100,02 / 1000); Cide segue zerada até 31/1. Repasse estimado na bomba: cerca de R$ 0,07/l (Agora RN/BNews). Durigan: "Não fico confortável com esse nível de subsídio e acho que, em algum momento, tem que ter a redução gradativa"; custo dos subsídios estimado por ele em cerca de R$ 60 bi em 2026. ICMS (Confaz, convênios 127 e 128/2026) a partir de 1/2/2027: gasolina R$ 1,57 -> R$ 1,64/l; diesel R$ 1,17 -> R$ 1,30/l; GLP R$ 1,47 -> R$ 1,54/kg (cerca de R$ 0,91 a mais no botijão de 13 kg).
-Vídeo para procurar:
-- Entrevista de Dario Durigan sobre subsídio aos combustíveis (canal do Ministério da Fazenda ou GloboNews, por volta de 17/12/2026): cortar a frase "não fico confortável com esse nível de subsídio".
-- Imagens de bomba de combustível: gravar num posto de Inhumas mostrando o preço de hoje (bom gancho pra comparar depois).
-Fotos:
-- Dario Durigan (Agência Brasil / Ministério da Fazenda) -> dario-durigan.jpg
-- Lula (Agência Brasil) -> lula.jpg
+- Marco Aurélio de Carvalho (Agência Brasil ou Agência Senado, em audiência pública) -> marco-aurelio-de-carvalho.jpg
+- Lula (Agência Brasil / Ricardo Stuckert, Planalto) -> lula.jpg
+- André Mendonça (STF, foto oficial - Rosinei Coutinho/SCO/STF) -> andre-mendonca.jpg
